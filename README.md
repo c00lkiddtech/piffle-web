@@ -1,22 +1,25 @@
 # Piffle Web
 
-A web port of Piffle (by Hipster Whale) built with a custom JS/Canvas 2D engine.  
+A web port of [Piffle](https://apps.apple.com/app/piffle/id1094912377) by Hipster Whale, built with a custom JS/Canvas 2D engine.  
 Port by **c00lkiddtech**.
 
-## Setup
+## Play
 
-1. Obtain `com.hipsterwhale.piffle-*.ipa` and place it on your Desktop.
-2. Unzip the IPA (rename to `.zip`, extract) to get `Payload/Piffle.app/`.
-3. Run the extractor:
-   ```bash
-   ./tools/build.sh /path/to/Payload/Piffle.app
-   ```
-   This populates `web/gamedata/` with real textures, audio, and level data.
-4. Serve the game:
-   ```bash
-   npm run dev
-   ```
-   Then open http://localhost:8080
+Just serve the `web/` folder — no build step needed.
+
+```bash
+npx serve web
+```
+
+Then open http://localhost:3000
+
+Or with Python:
+
+```bash
+cd web && python3 -m http.server 8080
+```
+
+Then open http://localhost:8080
 
 ## Structure
 
@@ -34,11 +37,11 @@ web/
       physics.js      ball physics
       game.js         game state machine
       ui.js           menu / level select screens
-  gamedata/           populated by build.sh (gitignored)
-    textures/
-    audio/
-    text/
-tools/
-  extract.py          UnityPy asset extractor
-  build.sh            venv + extractor runner
+  gamedata/
+    textures/         extracted game textures
+    text/             levelBake level data (500+ levels)
 ```
+
+## Credits
+
+Original game by [Hipster Whale](https://hipsterwhale.com). All assets are property of their respective owners.
