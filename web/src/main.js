@@ -19,7 +19,6 @@ function resize() {
   resize();
   window.addEventListener('resize', () => { resize(); if (game) game._resize?.(); });
 
-  // Loading splash
   const ctx2 = canvas.getContext('2d');
   ctx2.fillStyle = '#1a1a2e';
   ctx2.fillRect(0, 0, canvas.width, canvas.height);
@@ -28,7 +27,6 @@ function resize() {
   ctx2.textAlign = 'center';
   ctx2.fillText('Loading Piffle…', canvas.width / 2, canvas.height / 2);
 
-  // Load images — use real extracted textures
   _imgs = await loadImages([
     { name: 'ball',    path: 'gamedata/textures/Circle.png' },
     { name: 'block',   path: 'gamedata/textures/RoundedSquare.png' },
@@ -37,14 +35,21 @@ function resize() {
     { name: 'bomb',    path: 'gamedata/textures/ThickCross.png' },
   ]);
 
-  // Load level database (500 levels)
-  db = await loadLevelDB(path => fetch(path), 500);
-  console.log(`Loaded ${db.levels.length} levels`);
+  // Fetch manifest then load all level files
+  let levelPaths = [];
+  try {
+    const r = await fetch('levels-manifest.json');
+    if (r.ok) levelPaths = await r.json();
+  } catch (e) {
+    console.warn('[main] manifest fetch failed:', e);
+  }
+
+  db = await loadLevelDB(levelPaths);
+  console.log(`Loaded ${db.length} levels`);
 
   ui   = new UI(canvas);
   game = new PiffleGame(canvas);
 
-  // Input
   canvas.addEventListener('pointermove', e => {
     e.preventDefault();
     if (gameActive) game.onPointerMove(e.clientX, e.clientY);
@@ -70,7 +75,7 @@ function resize() {
 })();
 
 async function startLevel(n) {
-  const lvl = db.levels[n];
+  const lvl = db.buildLevel(n);
   if (!lvl) { console.warn('no level', n); return; }
   game.startLevel(lvl);
   ui.showPlaying();
@@ -94,6 +99,6 @@ function loop(now) {
       ui.showMenu();
     }
   } else {
-    ui.draw(_imgs, now, db ? db.levels.length : 0, { playLevel: n => startLevel(n) });
+    ui.draw(_imgs, now, db ? db.length : 0, { playLevel: n => startLevel(n) });
   }
 }

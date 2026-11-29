@@ -38,7 +38,7 @@
     function updateBar() {
       const pct = total ? Math.round(fetched / total * 100) : 0;
       document.getElementById('bar').style.width = pct + '%';
-      document.getElementById('status').textContent = ;
+      document.getElementById('status').textContent = fetched + '/' + total + ' assets';
     }
     window.__piffleReady = function() {
       document.getElementById('loading').style.display = 'none';
