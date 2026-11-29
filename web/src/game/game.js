@@ -203,15 +203,24 @@ export class PiffleGame {
         if (!block) continue;
         const bx = c * L.cellW + 3, by = L.gridTop + r * L.cellH + 3;
         const bw = L.cellW - 6, bh = L.cellH - 6;
-        R.drawRect(bx, by, bw, bh, block.color, '#fff4', 1, 6);
-        const hpStr = String(block.hp);
-        R.drawText(hpStr, bx + bw/2, by + bh/2, {
-          font: `bold ${Math.min(bh*0.4, 18)}px sans-serif`,
-          fill: '#fff', stroke: '#0004', strokeWidth: 3,
-          align: 'center', baseline: 'middle'
-        });
-        if (block.isBomb) {
-          R.drawText('💣', bx + bw - 10, by + 10, { font: '14px sans-serif', fill: '#fff', align: 'right', baseline: 'top' });
+        const cx = bx + bw / 2, cy = by + bh / 2;
+        const cr = Math.min(bw, bh) / 2 - 2;
+        if (block.isBallPickup) {
+          // draw as a circle (ball pickup)
+          const ballImg = imgs.get('ball');
+          if (ballImg) R.drawImageCentered(ballImg, cx, cy, cr*2, cr*2);
+          else R.drawCircle(cx, cy, cr, '#7ee8fa', '#fff', 2);
+        } else {
+          R.drawRect(bx, by, bw, bh, block.color, '#fff4', 1, 6);
+          const hpStr = String(block.hp);
+          R.drawText(hpStr, cx, cy, {
+            font: `bold ${Math.min(bh*0.4, 18)}px sans-serif`,
+            fill: '#fff', stroke: '#0004', strokeWidth: 3,
+            align: 'center', baseline: 'middle'
+          });
+          if (block.isBomb) {
+            R.drawText('💣', bx + bw - 10, by + 10, { font: '14px sans-serif', fill: '#fff', align: 'right', baseline: 'top' });
+          }
         }
       }
     }

@@ -31,12 +31,14 @@ export class LevelDB {
       const cmd = p[0];
 
       if (cmd === '_dbc') {
-        // _dbc id r g b a r2 g2 b2  (0-100 scale)
-        const [, id, r, g, b] = p;
-        const hex = '#' + [r, g, b].map(v => {
-          const n = Math.round(parseFloat(v || 0) * 255 / 100);
-          return n.toString(16).padStart(2, '0');
-        }).join('');
+        // _dbc id r g b a r2 g2 b2  (0-100 scale RGB)
+        // r2 g2 b2 = gradient end color — use end when start is very dark
+        const [, id, r, g, b, , r2, g2, b2] = p;
+        const toHex = v => Math.round(parseFloat(v || 0) * 255 / 100).toString(16).padStart(2, '0');
+        const brightness = parseFloat(r||0) + parseFloat(g||0) + parseFloat(b||0);
+        // prefer gradient end color when start is near-black (sum < 30 on 0-100 scale)
+        const [cr, cg, cb] = brightness < 30 && r2 ? [r2, g2, b2] : [r, g, b];
+        const hex = '#' + [cr, cg, cb].map(toHex).join('');
         this._colors.set(id, hex);
 
       } else if (cmd === '_dbp') {
@@ -53,12 +55,21 @@ export class LevelDB {
         this._srRows.set(id, cols); // 7 strings: "none","square","t:ball_standard","bombsquare",etc
 
       } else if (cmd === '_dlr') {
-        // _dlr setId rowNum colorId physId shapeId layoutId hp type ...
-        const [, setId, rowNum, colorId, physId, shapeId, layoutId, hp] = p;
+        // _dlr setId rowNum colorId physId shapeId dlsv1Ref hp spatialRef ...
+        // p[6]=dlsv1Ref (legacy, ignored), p[7]=hp, p[8]=spatialRef (none=uniform, else _dsr id)
+        const setId    = p[1];
+        const rowNum   = p[2];
+        const colorId  = p[3];
+        const physId   = p[4];
+        const shapeId  = p[5];
+        // p[6] = dlsv1 ref (skip)
+        const hp        = p[7];
+        const spatialRef = p[8] || 'none'; // 'none' = uniform; _dsr id = spatial row
         if (!this._setRows.has(setId)) this._setRows.set(setId, []);
         this._setRows.get(setId).push({
           rowNum: parseInt(rowNum) || 0,
-          colorId, physId, shapeId, layoutId,
+          colorId, physId, shapeId,
+          spatialRef,
           hp: parseFloat(hp) || 1
         });
 
@@ -66,11 +77,13 @@ export class LevelDB {
         // _dlv3 levelNum theme goalType [score balls]* ballCount cols startRow ballCount2 turns params blockSetList
         // blockSetList is last tab field, comma-separated set IDs
         const levelNum = parseInt(p[1]);
-        // last tab field is blockSetList
+        // last tab field is blockSetList; second-to-last is params pipe string
         const blockSetList = p[p.length - 1];
         const blockSets = blockSetList ? blockSetList.split(',').filter(Boolean) : [];
-        // balls available = field at index 11 (ballCount)
-        const balls = parseInt(p[11]) || 1;
+        // p[16] = starting ball count (confirmed from levelBake format analysis)
+        // Structure: p[4..11] = star thresholds, p[12]=maxRows?, p[13]=cols,
+        //            p[14]=?, p[15]=startRow, p[16]=ballCount, p[17]=params, p[18]=blockSets
+        const balls = parseInt(p[16]) || 1;
         if (!isNaN(levelNum)) {
           this._levelDefs.set(levelNum, { blockSets, balls });
         }
@@ -100,19 +113,20 @@ export class LevelDB {
       for (const row of sorted) {
         const gridRow = Array(COLS).fill(null);
 
-        if (row.layoutId && row.layoutId !== 'X' && this._srRows.has(row.layoutId)) {
-          // spatial row: each col has its own cell type
-          const cols = this._srRows.get(row.layoutId);
+        if (row.spatialRef && row.spatialRef !== 'none' && this._srRows.has(row.spatialRef)) {
+          // spatial row: each col has its own cell type from _dsr definition
+          const cols = this._srRows.get(row.spatialRef);
           for (let c = 0; c < COLS; c++) {
             const cellType = cols[c] || 'none';
             gridRow[c] = _parseCellType(cellType, row);
           }
-        } else if (row.colorId !== 'X' && row.colorId) {
-          // uniform row: all cols same color/shape
-          const color  = this._colors.get(row.colorId) || '#888';
+        } else if (row.colorId && row.colorId !== 'X' && row.colorId !== 'none') {
+          // uniform row: all cols same color/shape from _dbc/_dbsv1 definitions
+          const color  = this._colors.get(row.colorId) || '#8888ff';
           const shape  = this._shapes.get(row.shapeId) || 'square';
+          const hp     = Math.max(1, Math.round(row.hp * 5));
           for (let c = 0; c < COLS; c++) {
-            gridRow[c] = { shape, hp: Math.max(1, Math.round(row.hp * 5)), color, isBomb: false, isBallPickup: false };
+            gridRow[c] = { shape, hp, color, isBomb: false, isBallPickup: false };
           }
         }
         // only add row if it has at least one block
