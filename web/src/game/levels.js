@@ -1,122 +1,163 @@
-// levels.js — levelBake parser + LevelDB
-// levelBake commands: _dbc _dbp _dbsv1 _dsr _dlsv1 _dlr _dlv3
+// levels.js — levelBake parser + LevelDB (real Piffle format)
+//
+// levelBake format per file (levelBake_N.txt):
+//   _dbc  id r g b a r2 g2 b2        — color definition (gradient start+end, 0-100 scale)
+//   _dbp  id v0 v1 v2 v3 v4 v5 v6    — physics (per-column weights, unused for now)
+//   _dbsv1 id shape1 w1 shape2 w2 …  — block shape set (weighted)
+//   _dsr  id col0 col1 … col6         — simple spatial row (7 cols, "none"/"square"/"t:ball_standard"/etc)
+//   _dlsv1 id [col:colorId …]         — legacy spatial row (unused)
+//   _dlr  levelSetId rowNum colorId physId shapeId layoutId hp type … — row reference
+//         layoutId="X" uses colorId/physId/shapeId for the row's blocks
+//         layoutId=ref → _dsr id used for per-cell types
+//   _dlv3 levelNum theme goalType [score balls]… totalBalls cols startRow ballCount turnCount params blockSetList
+//         blockSetList = comma-separated levelSetIds (last tab field)
 
 export class LevelDB {
   constructor() {
-    this._colors = new Map();      // id -> hex string
-    this._physics = new Map();     // id -> {bounce, mass}
-    this._shapes = new Map();      // id -> string
-    this._rows = new Map();        // id -> array of cell defs
-    this._spatialRows = new Map(); // id -> array of cell defs
-    this._levelDefs = new Map();   // id -> {rows:[rowId,...], goal}
-    this.levels = [];              // ordered level array
+    this._colors   = new Map(); // id -> css hex string
+    this._physics  = new Map(); // id -> number[] (7 weights)
+    this._shapes   = new Map(); // id -> string (primary shape name)
+    this._srRows   = new Map(); // id -> string[] (7 cell-type strings per col)
+    this._setRows  = new Map(); // setId -> { rowNum, colorId, physId, shapeId, layoutId, hp }[]
+    this._levelDefs= new Map(); // levelNum -> { blockSets: string[], balls: number }
+    this.levels    = [];        // ordered, 0-indexed
   }
 
-  parseFile(text, fileIndex) {
+  parseFile(text, _fileIndex) {
     for (const rawLine of text.split('\n')) {
       const line = rawLine.trim();
       if (!line) continue;
-      const parts = line.split('\t');
-      const cmd = parts[0];
+      const p = line.split('\t');
+      const cmd = p[0];
 
       if (cmd === '_dbc') {
-        // color: _dbc\tid\tr\tg\tb\ta
-        const [, id, r, g, b] = parts;
-        const hex = '#' + [r,g,b].map(v => parseInt(v).toString(16).padStart(2,'0')).join('');
+        // _dbc id r g b a r2 g2 b2  (0-100 scale)
+        const [, id, r, g, b] = p;
+        const hex = '#' + [r, g, b].map(v => {
+          const n = Math.round(parseFloat(v || 0) * 255 / 100);
+          return n.toString(16).padStart(2, '0');
+        }).join('');
         this._colors.set(id, hex);
 
       } else if (cmd === '_dbp') {
-        // physics: _dbp\tid\tbounce\tmass
-        const [, id, bounce, mass] = parts;
-        this._physics.set(id, { bounce: parseFloat(bounce), mass: parseFloat(mass) });
+        const [, id, ...vals] = p;
+        this._physics.set(id, vals.map(Number));
 
       } else if (cmd === '_dbsv1') {
-        // shape: _dbsv1\tid\tshapeName
-        const [, id, shapeName] = parts;
-        this._shapes.set(id, shapeName || 'square');
+        const [, id, shape1] = p;
+        this._shapes.set(id, shape1 || 'square');
 
       } else if (cmd === '_dsr') {
-        // row definition: _dsr\tid\t[cell...] each cell: colorId:shapeId:hp:flags
-        const [, id, ...cells] = parts;
-        this._rows.set(id, cells.map(c => _parseCell(c)));
-
-      } else if (cmd === '_dlsv1') {
-        // spatial row: _dlsv1\tid\t[col:colorId:shapeId:hp:flags ...]
-        const [, id, ...cells] = parts;
-        this._spatialRows.set(id, cells.map(c => _parseSpatialCell(c)));
+        // _dsr id col0 col1 col2 col3 col4 col5 col6
+        const [, id, ...cols] = p;
+        this._srRows.set(id, cols); // 7 strings: "none","square","t:ball_standard","bombsquare",etc
 
       } else if (cmd === '_dlr') {
-        // level row ref: _dlr\tlevelId\trowId
-        const [, levelId, rowId] = parts;
-        if (!this._levelDefs.has(levelId)) this._levelDefs.set(levelId, { rows: [], goal: 1 });
-        this._levelDefs.get(levelId).rows.push(rowId);
+        // _dlr setId rowNum colorId physId shapeId layoutId hp type ...
+        const [, setId, rowNum, colorId, physId, shapeId, layoutId, hp] = p;
+        if (!this._setRows.has(setId)) this._setRows.set(setId, []);
+        this._setRows.get(setId).push({
+          rowNum: parseInt(rowNum) || 0,
+          colorId, physId, shapeId, layoutId,
+          hp: parseFloat(hp) || 1
+        });
 
       } else if (cmd === '_dlv3') {
-        // level def: _dlv3\tid\tgoal\t[rowId...]
-        const [, id, goal, ...rows] = parts;
-        this._levelDefs.set(id, { rows, goal: parseInt(goal) || 1 });
+        // _dlv3 levelNum theme goalType [score balls]* ballCount cols startRow ballCount2 turns params blockSetList
+        // blockSetList is last tab field, comma-separated set IDs
+        const levelNum = parseInt(p[1]);
+        // last tab field is blockSetList
+        const blockSetList = p[p.length - 1];
+        const blockSets = blockSetList ? blockSetList.split(',').filter(Boolean) : [];
+        // balls available = field at index 11 (ballCount)
+        const balls = parseInt(p[11]) || 1;
+        if (!isNaN(levelNum)) {
+          this._levelDefs.set(levelNum, { blockSets, balls });
+        }
       }
     }
   }
 
   buildLevel(num) {
-    // try direct numeric key, or index into levels array
-    const key = String(num);
-    let def = this._levelDefs.get(key);
-    if (!def && this.levels[num]) def = this.levels[num];
+    const def = this._levelDefs.get(num);
     if (!def) return null;
 
-    // build 9-row grid (rows from top)
-    const grid = Array.from({ length: 9 }, () => Array(7).fill(null));
-    const rowDefs = def.rows || [];
+    // A "level" in Piffle = initial board state from first blockset
+    // The blockSets list defines rows that scroll in over turns.
+    // For our web port: build the initial grid from the first blockset.
+    // If there are multiple blocksets, stack them (the grid starts with all visible rows).
 
-    for (let r = 0; r < Math.min(rowDefs.length, 9); r++) {
-      const rowId = rowDefs[r];
-      const cells = this._rows.get(rowId) || this._spatialRows.get(rowId) || [];
-      for (const cell of cells) {
-        const col = cell.col !== undefined ? cell.col : cells.indexOf(cell);
-        if (col >= 0 && col < 7) {
-          grid[r][col] = {
-            shape: this._shapes.get(cell.shapeId) || 'square',
-            hp: cell.hp || 1,
-            color: this._colors.get(cell.colorId) || '#888',
-            isBomb: !!(cell.flags & 1),
-            isBallPickup: !!(cell.flags & 2),
-          };
+    const COLS = 7;
+    const grid = []; // array of rows, each row = array of 7 cells (or null)
+
+    for (const setId of def.blockSets) {
+      const rows = this._setRows.get(setId);
+      if (!rows) continue;
+
+      // Sort rows by rowNum
+      const sorted = [...rows].sort((a, b) => a.rowNum - b.rowNum);
+
+      for (const row of sorted) {
+        const gridRow = Array(COLS).fill(null);
+
+        if (row.layoutId && row.layoutId !== 'X' && this._srRows.has(row.layoutId)) {
+          // spatial row: each col has its own cell type
+          const cols = this._srRows.get(row.layoutId);
+          for (let c = 0; c < COLS; c++) {
+            const cellType = cols[c] || 'none';
+            gridRow[c] = _parseCellType(cellType, row);
+          }
+        } else if (row.colorId !== 'X' && row.colorId) {
+          // uniform row: all cols same color/shape
+          const color  = this._colors.get(row.colorId) || '#888';
+          const shape  = this._shapes.get(row.shapeId) || 'square';
+          for (let c = 0; c < COLS; c++) {
+            gridRow[c] = { shape, hp: Math.max(1, Math.round(row.hp * 5)), color, isBomb: false, isBallPickup: false };
+          }
         }
+        // only add row if it has at least one block
+        if (gridRow.some(Boolean)) grid.push(gridRow);
       }
     }
 
-    return { num, grid, goal: def.goal };
+    if (!grid.length) return null;
+    return { num, grid, balls: def.balls };
   }
 }
 
-function _parseCell(str) {
-  if (!str) return { colorId:'', shapeId:'', hp:1, flags:0 };
-  const [colorId='', shapeId='', hp='1', flags='0'] = str.split(':');
-  return { colorId, shapeId, hp: parseInt(hp)||1, flags: parseInt(flags)||0 };
-}
-
-function _parseSpatialCell(str) {
-  if (!str) return { col:0, colorId:'', shapeId:'', hp:1, flags:0 };
-  const [col='0', colorId='', shapeId='', hp='1', flags='0'] = str.split(':');
-  return { col: parseInt(col)||0, colorId, shapeId, hp: parseInt(hp)||1, flags: parseInt(flags)||0 };
+function _parseCellType(cellType, row) {
+  if (!cellType || cellType === 'none') return null;
+  if (cellType.startsWith('t:ball_standard')) {
+    // ball pickup
+    return { shape: 'ballPickup', hp: 0, color: '#7ee8fa', isBomb: false, isBallPickup: true };
+  }
+  const isBomb = cellType.includes('bomb');
+  return {
+    shape: cellType,
+    hp: 5,
+    color: '#888',
+    isBomb,
+    isBallPickup: false,
+  };
 }
 
 export async function loadLevelDB(textFetcher, maxLevels = 500, db = null) {
   if (!db) db = new LevelDB();
+
+  // Load files in parallel
   const promises = [];
   for (let i = 0; i < maxLevels; i++) {
     const idx = i;
     promises.push(
       Promise.resolve(textFetcher(`gamedata/text/levelBake_${idx}.txt`))
-        .then(r => typeof r === 'string' ? r : (r && r.ok ? r.text() : ''))
-        .then(text => { if (text) { db.parseFile(text, idx); } })
+        .then(r => typeof r === 'string' ? r : (r && r.ok ? r.text() : null))
+        .then(text => { if (text) db.parseFile(text, idx); })
         .catch(() => {})
     );
   }
   await Promise.all(promises);
-  // Build ordered levels list
+
+  // Build ordered levels array (compact, skip nulls)
   for (let i = 0; i < maxLevels; i++) {
     const lvl = db.buildLevel(i);
     if (lvl) db.levels.push(lvl);

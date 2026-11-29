@@ -51,6 +51,8 @@ export class PiffleGame {
     this._launchQueue = 0;
     this._landedX = null;
     this._pendingBalls = 0;
+    this.ballCount = levelDef.balls || 1;
+    this.score = 0;
     this.originX = this.canvas.width / 2;
     this.state = STATE.AIMING;
   }
