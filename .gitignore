@@ -1,5 +1,7 @@
-web/gamedata/
-node_modules/
-*.pyc
-__pycache__/
 .DS_Store
+*.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+tools/
+web/gamedata/
