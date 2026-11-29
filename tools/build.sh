@@ -10,13 +10,13 @@ if [[ -z "$APP_PATH" ]]; then
   exit 1
 fi
 
+VENV="$SCRIPT_DIR/.venv"
 echo "==> Setting up Python venv..."
-python3 -m venv "$SCRIPT_DIR/.venv"
-source "$SCRIPT_DIR/.venv/bin/activate"
-pip install --quiet --upgrade pip
-pip install --quiet unitypy pillow
+python3 -m venv "$VENV"
+"$VENV/bin/pip" install --quiet --upgrade pip
+"$VENV/bin/pip" install --quiet unitypy pillow
 
 echo "==> Extracting assets from: $APP_PATH"
-python3 -I "$SCRIPT_DIR/extract.py" "$APP_PATH" "$OUT_DIR"
+"$VENV/bin/python3" "$SCRIPT_DIR/extract.py" "$APP_PATH" "$OUT_DIR"
 
 echo "==> Done! Assets in $OUT_DIR"
