@@ -1,22 +1,21 @@
-// game.js — Piffle game state machine
-// Block type logic from real IL2CPP C# dump (Cpp2IL diffable-cs output)
-// Classes: BlockController, BallLauncher, Physics2DBall, LevelController
+// game.js — Piffle web game engine
+// All rendering uses real IPA textures. No fallbacks, no emojis.
 import { COLS, BALL_R, SPEED, Ball, stepBalls, predictPath } from './physics.js';
 import { circleVsAABB } from '../engine/math.js';
 import { Renderer } from '../engine/render.js';
 import { BlockType, isUnbreakable, isBallPickup, isBomb, isBombSquare, isBombHoriz, isBombVert, blockColor } from './blocktypes.js';
 
 export { BlockType };
-export const STATE = { MENU:0, PLAYING:1, AIMING:2, SHOOTING:3, DROPPING:4, OVER:5, WIN:6 };
+export const STATE = { MENU:0, AIMING:1, SHOOTING:2, DROPPING:3, OVER:4, WIN:5 };
 
 const ROWS = 9;
-const TURN_DELAY = 0.08; // matches BallLauncher.ballsPerSecond cadence
+const TURN_DELAY = 0.08;
 
 export class PiffleGame {
   constructor(canvas) {
     this.canvas = canvas;
     this.renderer = new Renderer(canvas);
-    this.state = STATE.MENU;
+    this.state = STATE.AIMING;
     this.balls = [];
     this.ballCount = 1;
     this.grid = [];
@@ -52,6 +51,7 @@ export class PiffleGame {
     this.turn = 0;
     this.balls = [];
     this._launchQueue = 0;
+    this._launchTimer = 0;
     this._landedX = null;
     this._pendingBalls = 0;
     this.ballCount = levelDef.balls || 1;
@@ -63,17 +63,15 @@ export class PiffleGame {
   onPointerMove(x, y) {
     if (this.state !== STATE.AIMING) return;
     const dx = x - this.originX, dy = y - this.originY;
-    if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
     if (dy >= 0) return;
     let a = Math.atan2(dy, dx);
-    if (a > -0.1 && a < 0) a = -0.1;
-    if (a < -Math.PI + 0.1) a = -Math.PI + 0.1;
+    if (a > -0.08) a = -0.08;
+    if (a < -Math.PI + 0.08) a = -Math.PI + 0.08;
     this.aimAngle = a;
   }
 
   onTap(x, y) {
-    if (this.state === STATE.AIMING) {
-      if (y - this.originY >= 0) return;
+    if (this.state === STATE.AIMING && y < this.originY) {
       this.state = STATE.SHOOTING;
       this._launchQueue = this.ballCount;
       this._launchTimer = 0;
@@ -91,38 +89,35 @@ export class PiffleGame {
     const { _layout: L } = this;
     const walls = { left: 0, right: L.W, top: L.gridTop };
 
-    // staggered launch — mirrors BallLauncher.launchMachine coroutine
     if (this._launchQueue > 0) {
       this._launchTimer -= dt;
       if (this._launchTimer <= 0) {
         this._launchTimer = TURN_DELAY;
-        const b = new Ball(this.originX, this.originY,
-          Math.cos(this.aimAngle) * SPEED, Math.sin(this.aimAngle) * SPEED);
-        this.balls.push(b);
+        this.balls.push(new Ball(
+          this.originX, this.originY,
+          Math.cos(this.aimAngle) * SPEED,
+          Math.sin(this.aimAngle) * SPEED
+        ));
         this._launchQueue--;
       }
     }
 
-    stepBalls(this.balls, dt, walls, L.launchY, (b) => this._checkBlockHit(b), null);
+    stepBalls(this.balls, dt, walls, L.launchY, b => this._checkBlockHit(b), null);
 
-    const alive = this.balls.filter(b => b.alive && !b.landed);
-    if (this._launchQueue === 0 && alive.length === 0 && this.balls.length >= this.ballCount) {
+    if (this._launchQueue === 0 && this.balls.every(b => !b.alive || b.landed)) {
       this._endTurn();
     }
   }
 
   _checkBlockHit(ball) {
     const { _layout: L } = this;
-    const col = Math.floor(ball.x / L.cellW);
-    const row = Math.floor((ball.y - L.gridTop) / L.cellH);
-    for (let dr = -1; dr <= 1; dr++) {
-      for (let dc = -1; dc <= 1; dc++) {
-        const r = row + dr, c = col + dc;
-        if (r < 0 || r >= ROWS || c < 0 || c >= COLS) continue;
+    for (let r = 0; r < ROWS; r++) {
+      for (let c = 0; c < COLS; c++) {
         const block = this.grid[r]?.[c];
         if (!block) continue;
-        const bx = c * L.cellW, by = L.gridTop + r * L.cellH;
-        const hit = circleVsAABB(ball.x, ball.y, BALL_R, bx + 2, by + 2, L.cellW - 4, L.cellH - 4);
+        const bx = c * L.cellW + 2, by = L.gridTop + r * L.cellH + 2;
+        const bw = L.cellW - 4, bh = L.cellH - 4;
+        const hit = circleVsAABB(ball.x, ball.y, BALL_R, bx, by, bw, bh);
         if (hit) {
           ball.x += hit.nx * hit.overlap;
           ball.y += hit.ny * hit.overlap;
@@ -138,23 +133,18 @@ export class PiffleGame {
   _hitBlock(row, col, ball) {
     const block = this.grid[row]?.[col];
     if (!block) return;
-
-    // ball pickup — mirrors BlockController captured logic + Physics2DBall.captured()
     if (isBallPickup(block.type)) {
       this._pendingBalls++;
       this.grid[row][col] = null;
       return;
     }
-
     block.hp--;
     this.score++;
-
     if (block.hp <= 0) {
       this.grid[row][col] = null;
-      // bombs — mirrors BlockController.bombDamage / bombSplashDamage
-      if (isBombSquare(block.type)) this._bomb3x3(row, col);
+      if (isBombSquare(block.type))  this._bomb3x3(row, col);
       else if (isBombHoriz(block.type)) this._bombRow(row);
-      else if (isBombVert(block.type)) this._bombCol(col);
+      else if (isBombVert(block.type))  this._bombCol(col);
     }
   }
 
@@ -183,24 +173,21 @@ export class PiffleGame {
   }
 
   _endTurn() {
-    // mirrors BallLauncher.ballsDidComplete + firstBallDidReturn
     this.turn++;
     this.ballCount += this._pendingBalls;
     this._pendingBalls = 0;
     const landed = this.balls.find(b => b.landed);
     if (landed) this.originX = Math.max(BALL_R, Math.min(this.canvas.width - BALL_R, landed.x));
+    this.balls = [];
     this._dropBlocks();
   }
 
   _dropBlocks() {
-    // mirrors BlockLayout.advance + blockDidAdvance (direction=1 = down)
     for (let r = ROWS - 1; r > 0; r--) this.grid[r] = this.grid[r - 1];
     this.grid[0] = Array(COLS).fill(null);
 
-    // game over: block reached player row (mirrors BlockLayout.advanceOntoPlayer)
     if (this.grid[ROWS - 1].some(c => c !== null)) { this.state = STATE.OVER; return; }
 
-    // win: board cleared
     let any = false;
     for (let r = 0; r < ROWS; r++) if (this.grid[r].some(c => c)) { any = true; break; }
     if (!any) { this.state = STATE.WIN; return; }
@@ -208,54 +195,64 @@ export class PiffleGame {
     this.state = STATE.AIMING;
   }
 
-  draw(imgs, now) {
-    const { renderer: R, _layout: L, state } = this;
-    R.clear('#1a1a2e');
+  draw(imgs) {
+    const { renderer: R, _layout: L } = this;
 
-    const bgImg = imgs.get('bg');
-    if (bgImg) R.drawImage(bgImg, 0, 0, L.W, L.H);
-    else R.drawRect(0, 0, L.W, L.H, '#1a1a2e');
+    const bg = imgs.get('bg');
+    if (bg) R.drawImage(bg, 0, 0, L.W, L.H);
+    else R.clear('#1a1a2e');
+
+    const blockImg = imgs.get('block');
+    const ballPickupImg = imgs.get('ball');
+    const bombImg = imgs.get('bomb');
 
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
         const block = this.grid[r]?.[c];
         if (!block) continue;
-        const bx = c * L.cellW + 3, by = L.gridTop + r * L.cellH + 3;
-        const bw = L.cellW - 6, bh = L.cellH - 6;
+        const bx = c * L.cellW, by = L.gridTop + r * L.cellH;
+        const bw = L.cellW - 2, bh = L.cellH - 2;
         const cx = bx + bw / 2, cy = by + bh / 2;
-        const cr = Math.min(bw, bh) / 2 - 2;
-        const type = block.type ?? BlockType.square;
+        const size = Math.min(bw, bh) - 4;
 
-        if (isBallPickup(type)) {
-          const ballImg = imgs.get('ball');
-          if (ballImg) R.drawImageCentered(ballImg, cx, cy, cr * 2, cr * 2);
-          else R.drawCircle(cx, cy, cr, '#7ee8fa', '#fff', 2);
+        if (isBallPickup(block.type)) {
+          if (ballPickupImg) R.drawImageCentered(ballPickupImg, cx, cy, size * 0.7, size * 0.7);
+        } else if (isBomb(block.type)) {
+          if (bombImg) R.drawImageCentered(bombImg, cx, cy - size * 0.1, size * 0.8, size * 0.8);
+          R.drawText(String(block.hp), cx, cy + size * 0.38, {
+            font: `bold ${Math.round(size * 0.28)}px sans-serif`,
+            fill: '#fff', stroke: '#0006', strokeWidth: 3,
+            align: 'center', baseline: 'middle'
+          });
         } else {
-          const color = blockColor(type, block.color);
-          R.drawRect(bx, by, bw, bh, color, '#fff3', 1, 6);
-          if (isUnbreakable(type)) {
-            R.drawText('▪', cx, cy, { font: `bold ${Math.min(bh*0.5,22)}px sans-serif`, fill:'#fff6', align:'center', baseline:'middle' });
-          } else if (isBomb(type)) {
-            const bombImg = imgs.get('bomb');
-            if (bombImg) R.drawImageCentered(bombImg, cx, cy-4, cr*1.5, cr*1.5);
-            else R.drawText('💣', cx, cy-4, { font:`${Math.min(bh*0.4,18)}px sans-serif`, fill:'#fff', align:'center', baseline:'middle' });
-            R.drawText(String(block.hp), cx, cy+bh*0.3, { font:`bold ${Math.min(bh*0.28,13)}px sans-serif`, fill:'#fff', stroke:'#0004', strokeWidth:2, align:'center', baseline:'middle' });
-          } else {
-            R.drawText(String(block.hp), cx, cy, { font:`bold ${Math.min(bh*0.4,18)}px sans-serif`, fill:'#fff', stroke:'#0004', strokeWidth:3, align:'center', baseline:'middle' });
+          if (blockImg) {
+            R.ctx.save();
+            R.ctx.fillStyle = blockColor(block.type, block.color);
+            if (R.ctx.roundRect) R.ctx.roundRect(bx+1, by+1, bw, bh, 8);
+            else R.ctx.rect(bx+1, by+1, bw, bh);
+            R.ctx.fill();
+            R.ctx.globalCompositeOperation = 'multiply';
+            R.drawImage(blockImg, bx+1, by+1, bw, bh);
+            R.ctx.restore();
           }
+          R.drawText(String(block.hp), cx + 1, cy + 1, {
+            font: `bold ${Math.round(size * 0.38)}px sans-serif`,
+            fill: '#fff', stroke: '#0005', strokeWidth: 4,
+            align: 'center', baseline: 'middle'
+          });
         }
       }
     }
 
-    if (state === STATE.AIMING) {
+    if (this.state === STATE.AIMING) {
       const walls = { left: 0, right: L.W, top: L.gridTop };
       const pts = predictPath(this.originX, this.originY, this.aimAngle, walls, L.gridTop, L.launchY, 80);
       R.ctx.save();
       R.ctx.setLineDash([6, 8]);
-      R.ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+      R.ctx.strokeStyle = 'rgba(255,255,255,0.45)';
       R.ctx.lineWidth = 2;
       R.ctx.beginPath();
-      pts.forEach(([x, y], i) => i === 0 ? R.ctx.moveTo(x,y) : R.ctx.lineTo(x,y));
+      pts.forEach(([x, y], i) => i === 0 ? R.ctx.moveTo(x, y) : R.ctx.lineTo(x, y));
       R.ctx.stroke();
       R.ctx.restore();
     }
@@ -263,32 +260,52 @@ export class PiffleGame {
     const ballImg = imgs.get('ball');
     for (const b of this.balls) {
       if (!b.alive) continue;
-      if (ballImg) R.drawImageCentered(ballImg, b.x, b.y, BALL_R*2, BALL_R*2);
-      else R.drawCircle(b.x, b.y, BALL_R, '#7ee8fa', '#fff', 2);
+      if (ballImg) R.drawImageCentered(ballImg, b.x, b.y, BALL_R * 2, BALL_R * 2);
     }
 
-    if (state === STATE.AIMING) {
-      if (ballImg) R.drawImageCentered(ballImg, this.originX, this.originY, BALL_R*2, BALL_R*2);
-      else R.drawCircle(this.originX, this.originY, BALL_R, '#7ee8fa', '#fff', 2);
+    if (this.state === STATE.AIMING) {
+      if (ballImg) R.drawImageCentered(ballImg, this.originX, this.originY, BALL_R * 2, BALL_R * 2);
     }
 
-    this._drawHUD(imgs);
+    this._drawHUD();
   }
 
-  _drawHUD(imgs) {
+  _drawHUD() {
     const { renderer: R, _layout: L } = this;
-    R.drawText(`Score: ${this.score}`, 10, 28, { font:'bold 20px sans-serif', fill:'#fff', stroke:'#0006', strokeWidth:4 });
-    R.drawText(`Lv ${this.levelNum+1}`, L.W/2, 28, { font:'bold 20px sans-serif', fill:'#fff', stroke:'#0006', strokeWidth:4, align:'center' });
-    R.drawText(`x${this.ballCount}`, L.W-10, 28, { font:'bold 20px sans-serif', fill:'#7ee8fa', stroke:'#0006', strokeWidth:4, align:'right' });
+    R.drawText(`Score: ${this.score}`, 10, 28, {
+      font: 'bold 20px sans-serif', fill: '#fff', stroke: '#0006', strokeWidth: 4
+    });
+    R.drawText(`Lv ${this.levelNum + 1}`, L.W / 2, 28, {
+      font: 'bold 20px sans-serif', fill: '#fff', stroke: '#0006', strokeWidth: 4,
+      align: 'center'
+    });
+    R.drawText(`x${this.ballCount}`, L.W - 10, 28, {
+      font: 'bold 20px sans-serif', fill: '#fff', stroke: '#0006', strokeWidth: 4,
+      align: 'right'
+    });
 
     if (this.state === STATE.WIN) {
-      R.drawRect(0, 0, L.W, L.H, 'rgba(0,0,0,0.6)');
-      R.drawText('YOU WIN!', L.W/2, L.H/2-20, { font:'bold 48px sans-serif', fill:'#7ee8fa', stroke:'#000', strokeWidth:6, align:'center', baseline:'middle' });
-      R.drawText('Tap to continue', L.W/2, L.H/2+40, { font:'24px sans-serif', fill:'#fff', stroke:'#000', strokeWidth:4, align:'center', baseline:'middle' });
+      R.ctx.fillStyle = 'rgba(0,0,0,0.6)';
+      R.ctx.fillRect(0, 0, L.W, L.H);
+      R.drawText('LEVEL CLEAR!', L.W / 2, L.H / 2 - 20, {
+        font: 'bold 52px sans-serif', fill: '#7ee8fa', stroke: '#000', strokeWidth: 6,
+        align: 'center', baseline: 'middle'
+      });
+      R.drawText('Tap to continue', L.W / 2, L.H / 2 + 44, {
+        font: '24px sans-serif', fill: '#fff', stroke: '#000', strokeWidth: 4,
+        align: 'center', baseline: 'middle'
+      });
     } else if (this.state === STATE.OVER) {
-      R.drawRect(0, 0, L.W, L.H, 'rgba(0,0,0,0.6)');
-      R.drawText('GAME OVER', L.W/2, L.H/2-20, { font:'bold 48px sans-serif', fill:'#ff6b6b', stroke:'#000', strokeWidth:6, align:'center', baseline:'middle' });
-      R.drawText('Tap to retry', L.W/2, L.H/2+40, { font:'24px sans-serif', fill:'#fff', stroke:'#000', strokeWidth:4, align:'center', baseline:'middle' });
+      R.ctx.fillStyle = 'rgba(0,0,0,0.6)';
+      R.ctx.fillRect(0, 0, L.W, L.H);
+      R.drawText('GAME OVER', L.W / 2, L.H / 2 - 20, {
+        font: 'bold 52px sans-serif', fill: '#ff6b6b', stroke: '#000', strokeWidth: 6,
+        align: 'center', baseline: 'middle'
+      });
+      R.drawText('Tap to retry', L.W / 2, L.H / 2 + 44, {
+        font: '24px sans-serif', fill: '#fff', stroke: '#000', strokeWidth: 4,
+        align: 'center', baseline: 'middle'
+      });
     }
   }
 }
