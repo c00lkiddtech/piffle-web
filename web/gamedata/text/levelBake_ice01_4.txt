@@ -1,0 +1,21 @@
+_dsr	lice01_4_0_sr0	randomizer	iceleftright	icerolling	squareveryhard	icerolling	iceleftright	t:ball_standard
+_dsr	lice01_4_0_sr1	t:ball_standard	icerolling	rotating	randomizer	rotating	icerolling	t:ball_standard
+_dsr	lice01_4_0_sr2	randomizer	bombsquare	icerolling	iceleftright	icerolling	plusonepowerup	t:ball_standard
+_dsr	lice01_4_0_sr3	t:ball_standard	icerolling	rotating	icerolling	rotating	bombsquare	t:ball_standard
+_dlr	lice01_4_0	0	X	X	X	X	0	lice01_4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_0	1	X	X	X	X	0	lice01_4_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_0	2	X	X	X	X	0	lice01_4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_0	3	X	X	X	X	0	lice01_4_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lice01_4_1_sr0	t:ball_standard	squareveryhard	icerolling	iceleftright	squareveryhard	iceleftright	randomizer
+_dsr	lice01_4_1_sr1	t:ball_standard	icerolling	rotating	squareveryhard	rotating	icerolling	t:ball_standard
+_dsr	lice01_4_1_sr2	t:ball_standard	plusonepowerup	squareveryhard	iceleftright	icerolling	squareveryhard	randomizer
+_dsr	lice01_4_1_sr3	t:ball_standard	squareveryhard	rotating	icerolling	rotating	icerolling	t:ball_standard
+_dlr	lice01_4_1	0	X	X	X	X	0	lice01_4_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_1	1	X	X	X	X	0	lice01_4_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_1	2	X	X	X	X	0	lice01_4_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lice01_4_1	3	X	X	X	X	0	lice01_4_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	ice01	clearAll	3500	7500	19	10000	13	14975	16	29950	8	3	1	6	16	4|4|0|20|0|none|0.2|0.2|0.5|0.5|7|8|?squareVeryHard?iceRolling?rotating?|1|3|5|10|?|	lice01_4_0,lice01_4_1,lice01_4_0,lice01_4_1,lice01_4_1
+_hdlv	4
+_brec	ice01_4	superpiffle

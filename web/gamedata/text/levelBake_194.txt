@@ -1,0 +1,19 @@
+_dbc	l194_0_ct0	0	0	0	0	100	100	0
+_dbp	l194_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l194_0_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l194_0_sec0	plusonepowerup	100	iceleftright	100
+_dlr	l194_0	0	l194_0_ct0	l194_0_ps0	l194_0_bs0	l194_0_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l194_1_ct0	0	0	100	100	0	0	0
+_dbp	l194_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l194_1_bs0	square	100	angle	25	ooze	100
+_dlr	l194_1	0	l194_1_ct0	l194_1_ps0	l194_1_bs0	l194_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l194_2_ct0	0	0	0	100	100	75	55
+_dbp	l194_2_ps0	5	100	100	100	100	100	0
+_dbsv1	l194_2_bs0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	polymorph:none	100	polymorph	100
+_dbsv1	l194_2_sec0	armouredsquareoneside	100	armouredsquaretwosides	75	armouredangle	55
+_dlr	l194_2	0	l194_2_ct0	l194_2_ps0	l194_2_bs0	l194_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	194	main	clearAll	4500	13500	20	17500	8	36275	11	72550	12	3	1	15	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l194_0,l194_0,l194_1,l194_2,l194_0,l194_1,l194_0,l194_2,l194_1,l194_0,l194_0,l194_0,l194_1,l194_2,l194_0,l194_1,l194_0,l194_1,l194_2,l194_1
+_brec	194	superpiffle

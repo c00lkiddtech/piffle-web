@@ -1,0 +1,19 @@
+_dbc	llabourday_5_0_ct0	0	0	0	50	100	80	60
+_dbp	llabourday_5_0_ps0	0	100	100	100	100	100	0
+_dbsv1	llabourday_5_0_bs0	scatter	100	plusonepowerup	100
+_dlr	llabourday_5_0	0	llabourday_5_0_ct0	llabourday_5_0_ps0	llabourday_5_0_bs0	llabourday_5_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	llabourday_5_1_ct0	0	0	100	100	100	100	0
+_dbc	llabourday_5_1_ct1	0	0	0	0	100	100	100
+_dbp	llabourday_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	llabourday_5_1_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	llabourday_5_1_bs1	angle	25	iceleftright	100
+_dlr	llabourday_5_1	0	llabourday_5_1_ct0	llabourday_5_1_ps0	llabourday_5_1_bs0	llabourday_5_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llabourday_5_1	1	llabourday_5_1_ct1	llabourday_5_1_ps0	llabourday_5_1_bs1	llabourday_5_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	llabourday_5_2_ct0	0	0	0	15	100	100	65
+_dbp	llabourday_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	llabourday_5_2_bs0	square	70	angle	25	squarehard	100	squareveryhard	100
+_dlr	llabourday_5_2	0	llabourday_5_2_ct0	llabourday_5_2_ps0	llabourday_5_2_bs0	llabourday_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	labourday	clearAll	25000	55000	23	95000	8	88275	11	176550	13	3	1	25	10	4|4|10|0|10|none|0.4|0.6|0.6|0.8000001|3|5|?anchor?anchor?shelled?|4|6|8|20|?anchor?anchor?anchor?|	llabourday_5_0,llabourday_5_0,llabourday_5_0,llabourday_5_1,llabourday_5_2,llabourday_5_0,llabourday_5_0,llabourday_5_0,llabourday_5_2,llabourday_5_1,llabourday_5_0,llabourday_5_0,llabourday_5_2,llabourday_5_0,llabourday_5_1,llabourday_5_0,llabourday_5_2,llabourday_5_1,llabourday_5_0

@@ -1,0 +1,15 @@
+_dbc	l538_0_ct0	0	0	0	0	100	100	0
+_dbp	l538_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l538_0_bs0	iceleftright	100	icerolling	100	jelly	100
+_dlr	l538_0	0	l538_0_ct0	l538_0_ps0	l538_0_bs0	l538_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l538_1_ct0	0	0	100	100	100	100	0
+_dbp	l538_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l538_1_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l538_1	0	l538_1_ct0	l538_1_ps0	l538_1_bs0	l538_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l538_2_sr0	iceleftright	iceleftright	none	iceleftright	plusonepowerup	iceleftright	iceleftright
+_dlr	l538_2	0	X	X	X	X	0	l538_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	538	main	pineapples	6500	14500	17	25500	35	32525	43	65050	11	3	1	18	25	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l538_0,l538_1,l538_0,l538_1,l538_0,l538_1,l538_0,l538_1,l538_0,l538_2,l538_1,l538_0,l538_1,l538_0,l538_1,l538_0,l538_1
+_brec	538	canofballs

@@ -1,0 +1,17 @@
+_dbc	l542_0_ct0	0	0	0	70	100	100	0
+_dbp	l542_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l542_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	l542_0	0	l542_0_ct0	l542_0_ps0	l542_0_bs0	l542_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l542_1_ct0	0	0	100	100	0	0	0
+_dbp	l542_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l542_1_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	l542_1	0	l542_1_ct0	l542_1_ps0	l542_1_bs0	l542_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l542_2_ct0	0	0	50	100	50	0	0
+_dbp	l542_2_ps0	100	100	0	0	0	100	100
+_dbsv1	l542_2_bs0	square	100	armouredsquareoneside	100	ooze	100	armouredsquaretwosides	100
+_dlr	l542_2	0	l542_2_ct0	l542_2_ps0	l542_2_bs0	l542_2_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	542	main	pinatas	2185	10925	16	32775	35	54625	43	109250	10	3	1	20	30	4|4|10|50|0|none|0.2|0.6|0.5|0.7|5|8|?pinata?pinata?ooze?|1|3|5|10|?|	l542_0,l542_0,l542_0,l542_1,l542_1,l542_0,l542_2,l542_0,l542_2,l542_1,l542_0,l542_0,l542_0,l542_1,l542_2,l542_0,l542_0,l542_1,l542_2
+_brec	542	superpiffle

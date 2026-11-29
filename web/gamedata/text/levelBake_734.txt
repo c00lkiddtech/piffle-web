@@ -1,0 +1,32 @@
+_dbc	l734_0_ct0	0	0	0	35	100	100	60
+_dbp	l734_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l734_0_bs0	angle	65	rotating	100	direction	40
+_dlr	l734_0	0	l734_0_ct0	l734_0_ps0	l734_0_bs0	l734_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l734_1_ct0	0	0	100	100	100	100	0
+_dbc	l734_1_ct1	0	0	0	0	100	0	0
+_dbp	l734_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l734_1_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l734_1_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l734_1	0	l734_1_ct0	l734_1_ps0	l734_1_bs0	l734_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l734_1	1	l734_1_ct1	l734_1_ps0	l734_1_bs1	l734_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l734_2_ct0	0	0	30	100	100	95	0
+_dbp	l734_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l734_2_bs0	square	95	angle	85	squarehard	80	squareveryhard	100	polymorph	65	sinkhole	55
+_dbsv1	l734_2_sec0	ballcrate	10	boulderrolling	70	scatter	65	armouredsquareoneside	55
+_dlr	l734_2	0	l734_2_ct0	l734_2_ps0	l734_2_bs0	l734_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l734_3_ct0	0	0	0	0	0	100	100
+_dbp	l734_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l734_3_bs0	square	100	angle	25	ballcrate	100	plusonepowerup	100	polymorph	100
+_dbsv1	l734_3_sec0	ballcrate	100	plusonepowerup	100
+_dlr	l734_3	0	l734_3_ct0	l734_3_ps0	l734_3_bs0	l734_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l734_4_ct0	0	0	60	85	75	25	0
+_dbp	l734_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l734_4_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l734_4	0	l734_4_ct0	l734_4_ps0	l734_4_bs0	l734_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	734	main	clearAll	2451	12255	21	36765	8	61275	11	122550	16	3	1	22	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l734_0,l734_1,l734_2,l734_3,l734_4,l734_1,l734_2,l734_2,l734_1,l734_4,l734_0,l734_2,l734_4,l734_1,l734_0,l734_4,l734_0
+_brec	734	canofballs

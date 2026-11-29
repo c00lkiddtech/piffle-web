@@ -1,0 +1,10 @@
+_dbc	larieleventmap1_176_0_ct0	0	0	0	0	100	100	0
+_dbc	larieleventmap1_176_0_ct1	0	0	0	100	100	100	0
+_dbp	larieleventmap1_176_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_176_0_bs0	angle	100	randomizer	100	plusonepowerup	100	armouredsquareoneside	100
+_dbsv1	larieleventmap1_176_0_bs1	armouredsquareoneside	100
+_dlr	larieleventmap1_176_0	0	larieleventmap1_176_0_ct0	larieleventmap1_176_0_ps0	larieleventmap1_176_0_bs0	larieleventmap1_176_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_176_0	1	larieleventmap1_176_0_ct1	larieleventmap1_176_0_ps0	larieleventmap1_176_0_bs1	larieleventmap1_176_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	176	arieleventmap1	clearAll	1282	6410	16	19230	8	32050	11	64100	9	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0,larieleventmap1_176_0
+_brec	arieleventmap1_176	bouncevision

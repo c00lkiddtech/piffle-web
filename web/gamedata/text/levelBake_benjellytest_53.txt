@@ -1,0 +1,31 @@
+_dbc	lbenjellytest_53_0_ct0	0	0	0	0	0	0	100
+_dbp	lbenjellytest_53_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_53_0_bs0	square	80	squarehard	40
+_dlr	lbenjellytest_53_0	0	lbenjellytest_53_0_ct0	lbenjellytest_53_0_ps0	lbenjellytest_53_0_bs0	lbenjellytest_53_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_53_1_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_53_1_ps0	0	0	0	100	100	100	100
+_dbsv1	lbenjellytest_53_1_bs0	square	100
+_dlr	lbenjellytest_53_1	0	lbenjellytest_53_1_ct0	lbenjellytest_53_1_ps0	lbenjellytest_53_1_bs0	lbenjellytest_53_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_53_2_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_53_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_53_2_bs0	square	100
+_dlr	lbenjellytest_53_2	0	lbenjellytest_53_2_ct0	lbenjellytest_53_2_ps0	lbenjellytest_53_2_bs0	lbenjellytest_53_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_53_3_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_53_3_ps0	100	100	100	100	100	0	100
+_dbsv1	lbenjellytest_53_3_bs0	square	100
+_dlr	lbenjellytest_53_3	0	lbenjellytest_53_3_ct0	lbenjellytest_53_3_ps0	lbenjellytest_53_3_bs0	lbenjellytest_53_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_53_4_ct0	0	0	0	0	100	0	0
+_dbp	lbenjellytest_53_4_ps0	60	100	100	80	100	100	100
+_dbsv1	lbenjellytest_53_4_bs0	square	100
+_dlr	lbenjellytest_53_4	0	lbenjellytest_53_4_ct0	lbenjellytest_53_4_ps0	lbenjellytest_53_4_bs0	lbenjellytest_53_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_53_5_ct0	0	0	0	0	100	0	0
+_dbp	lbenjellytest_53_5_ps0	100	100	80	100	100	100	80
+_dbsv1	lbenjellytest_53_5_bs0	square	100
+_dlr	lbenjellytest_53_5	0	lbenjellytest_53_5_ct0	lbenjellytest_53_5_ps0	lbenjellytest_53_5_bs0	lbenjellytest_53_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	53	benjellytest	clearAll	50	100	5	150	8	2825	11	5650	4	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_53_0,lbenjellytest_53_1,lbenjellytest_53_2,lbenjellytest_53_3,lbenjellytest_53_4,lbenjellytest_53_5

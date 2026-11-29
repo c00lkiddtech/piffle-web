@@ -1,0 +1,21 @@
+_dbc	larieltestmap_81_0_ct0	0	0	100	100	100	0	0
+_dbp	larieltestmap_81_0_ps0	0	0	100	100	100	0	0
+_dbsv1	larieltestmap_81_0_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	larieltestmap_81_0	0	larieltestmap_81_0_ct0	larieltestmap_81_0_ps0	larieltestmap_81_0_bs0	larieltestmap_81_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_81_1_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_81_1_ps0	100	100	100	100	100	0	100
+_dbsv1	larieltestmap_81_1_bs0	square	100
+_dlr	larieltestmap_81_1	0	larieltestmap_81_1_ct0	larieltestmap_81_1_ps0	larieltestmap_81_1_bs0	larieltestmap_81_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_81_2_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_81_2_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_81_2_bs0	square	100
+_dlr	larieltestmap_81_2	0	larieltestmap_81_2_ct0	larieltestmap_81_2_ps0	larieltestmap_81_2_bs0	larieltestmap_81_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_81_3_ct0	0	0	100	100	0	0	0
+_dbp	larieltestmap_81_3_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_81_3_bs0	square	100	randomizer	100
+_dlr	larieltestmap_81_3	0	larieltestmap_81_3_ct0	larieltestmap_81_3_ps0	larieltestmap_81_3_bs0	larieltestmap_81_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	81	arieltestmap	clearAll	650	3250	15	9750	8	16250	11	32500	8	3	1	9	16	3|3|0|10|10|none|0.2|0.2|0.5|0.5|6|7|?scatter?scatterPiece?squareHard?|7|8|5|10|?scatterPiece?scatter?scatter?|	larieltestmap_81_0,larieltestmap_81_1,larieltestmap_81_0,larieltestmap_81_1,larieltestmap_81_0,larieltestmap_81_1,larieltestmap_81_1,larieltestmap_81_0,larieltestmap_81_1,larieltestmap_81_2,larieltestmap_81_3,larieltestmap_81_0,larieltestmap_81_0,larieltestmap_81_3,larieltestmap_81_1

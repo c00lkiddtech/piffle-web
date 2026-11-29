@@ -1,0 +1,38 @@
+_dbc	l325_0_ct0	0	0	0	100	0	0	0
+_dbp	l325_0_ps0	100	100	100	100	100	0	100
+_dbsv1	l325_0_bs0	square	100
+_dlr	l325_0	0	l325_0_ct0	l325_0_ps0	l325_0_bs0	l325_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l325_1_ct0	0	0	100	100	100	100	0
+_dbp	l325_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l325_1_bs0	square	60	ooze	60	none:knock	100	knock	100
+_dbsv1	l325_1_sec0	ooze	100
+_dlr	l325_1	0	l325_1_ct0	l325_1_ps0	l325_1_bs0	l325_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l325_2_sr0	none	ooze	none	none	none	none	none
+_dlr	l325_2	0	X	X	X	X	0	l325_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l325_3_ct0	0	0	0	0	100	100	100
+_dbp	l325_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l325_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l325_3	0	l325_3_ct0	l325_3_ps0	l325_3_bs0	l325_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l325_4_ct0	0	0	100	100	100	100	0
+_dbp	l325_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l325_4_bs0	square	60	angle	100	knock	80	squareveryhard	100
+_dbsv1	l325_4_sec0	square	100	angle	100	squareveryhard	100
+_dlr	l325_4	0	l325_4_ct0	l325_4_ps0	l325_4_bs0	l325_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l325_5_ct0	0	0	100	100	100	100	0
+_dbp	l325_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l325_5_bs0	square	100	angle	50	knock	50	ooze	100
+_dbsv1	l325_5_sec0	ooze	100
+_dlr	l325_5	0	l325_5_ct0	l325_5_ps0	l325_5_bs0	l325_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l325_6_ct0	0	0	0	0	100	0	0
+_dbp	l325_6_ps0	100	100	100	100	100	100	100
+_dbsv1	l325_6_bs0	bombsquare	100	knock	100
+_dlr	l325_6	0	l325_6_ct0	l325_6_ps0	l325_6_bs0	l325_6_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	325	main	clearAll	13500	32500	24	42600	8	71000	11	142000	13	3	1	18	10	4|4|10|0|10|none|0.2|0.6|0.5|0.8000001|2|4|?|3|9|5|15|?rotating?armouredSquareTwoSides?randomizer?|	l325_0,l325_1,l325_2,l325_3,l325_1,l325_4,l325_2,l325_5,l325_6,l325_2,l325_1,l325_4,l325_5,l325_3,l325_5,l325_3,l325_5,l325_6,l325_3,l325_6,l325_5,l325_2,l325_6,l325_3
+_brec	325	bouncevision,superpiffle

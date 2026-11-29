@@ -1,0 +1,28 @@
+_dbc	lquestgenericshatterblock_5_0_ct0	0	0	100	100	100	0	0
+_dbp	lquestgenericshatterblock_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_5_0_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	lquestgenericshatterblock_5_0	0	lquestgenericshatterblock_5_0_ct0	lquestgenericshatterblock_5_0_ps0	lquestgenericshatterblock_5_0_bs0	lquestgenericshatterblock_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_5_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestgenericshatterblock_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_5_1_bs0	angle	100	scatter	100
+_dlr	lquestgenericshatterblock_5_1	0	lquestgenericshatterblock_5_1_ct0	lquestgenericshatterblock_5_1_ps0	lquestgenericshatterblock_5_1_bs0	lquestgenericshatterblock_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_5_2_ct0	0	0	0	0	100	100	100
+_dbp	lquestgenericshatterblock_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_5_2_bs0	scatter	100
+_dlr	lquestgenericshatterblock_5_2	0	lquestgenericshatterblock_5_2_ct0	lquestgenericshatterblock_5_2_ps0	lquestgenericshatterblock_5_2_bs0	lquestgenericshatterblock_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_5_3_ct0	0	0	100	100	25	0	0
+_dbp	lquestgenericshatterblock_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_5_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100
+_dlr	lquestgenericshatterblock_5_3	0	lquestgenericshatterblock_5_3_ct0	lquestgenericshatterblock_5_3_ps0	lquestgenericshatterblock_5_3_bs0	lquestgenericshatterblock_5_3_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_5_4_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericshatterblock_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_5_4_bs0	square	100	angle	25	ooze	100
+_dlr	lquestgenericshatterblock_5_4	0	lquestgenericshatterblock_5_4_ct0	lquestgenericshatterblock_5_4_ps0	lquestgenericshatterblock_5_4_bs0	lquestgenericshatterblock_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericshatterblock	clearAll	1521	7605	18	22815	8	38025	11	76050	8	3	1	12	10	4|4|10|0|0|scatter|0.3|0.6|0.5|0.7|2|4|?|1|3|5|10|?|	lquestgenericshatterblock_5_0,lquestgenericshatterblock_5_1,lquestgenericshatterblock_5_2,lquestgenericshatterblock_5_3,lquestgenericshatterblock_5_2,lquestgenericshatterblock_5_1,lquestgenericshatterblock_5_0,lquestgenericshatterblock_5_4,lquestgenericshatterblock_5_1,lquestgenericshatterblock_5_4,lquestgenericshatterblock_5_0,lquestgenericshatterblock_5_4,lquestgenericshatterblock_5_1,lquestgenericshatterblock_5_4,lquestgenericshatterblock_5_0,lquestgenericshatterblock_5_4,lquestgenericshatterblock_5_2,lquestgenericshatterblock_5_1
+_hdlv	5
+_brec	questgenericshatterblock_5	superpiffle,bouncevision

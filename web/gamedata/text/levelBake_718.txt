@@ -1,0 +1,21 @@
+_dbc	l718_0_ct0	0	0	25	100	100	25	0
+_dbp	l718_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l718_0_bs0	square	100	angle	100	direction	40	squareveryhard	100	pinata	100
+_dlr	l718_0	0	l718_0_ct0	l718_0_ps0	l718_0_bs0	l718_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l718_1_ct0	0	0	0	50	100	80	60
+_dbp	l718_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l718_1_bs0	scatter	100	plusonepowerup	100
+_dlr	l718_1	0	l718_1_ct0	l718_1_ps0	l718_1_bs0	l718_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l718_2_ct0	0	0	30	85	100	25	0
+_dbp	l718_2_ps0	0	25	100	100	100	30	0
+_dbsv1	l718_2_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l718_2	0	l718_2_ct0	l718_2_ps0	l718_2_bs0	l718_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l718_3_ct0	0	0	70	70	100	100	100
+_dbp	l718_3_ps0	5	100	100	100	100	100	20
+_dbsv1	l718_3_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	l718_3	0	l718_3_ct0	l718_3_ps0	l718_3_bs0	l718_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	718	main	clearAll	4180	20900	24	62700	8	104500	11	209000	12	4	1	30	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l718_0,l718_1,l718_2,l718_0,l718_1,l718_0,l718_3,l718_2,l718_0,l718_1,l718_3,l718_0,l718_1,l718_2,l718_0,l718_1,l718_3,l718_0,l718_3,l718_1,l718_1,l718_0,l718_2,l718_0

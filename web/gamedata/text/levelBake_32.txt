@@ -1,0 +1,17 @@
+_dbc	l32_0_ct0	0	0	0	100	25	0	0
+_dbc	l32_0_ct1	0	0	0	100	0	0	0
+_dbc	l32_0_ct2	0	0	100	0	0	0	0
+_dbp	l32_0_ps0	100	100	100	100	0	0	0
+_dbsv1	l32_0_bs0	angle	100	squarehard	100	squareveryhard	100
+_dbsv1	l32_0_bs1	square	100	angle	100	bombhorizontal	100
+_dbsv1	l32_0_bs2	angle	25	bombvertical	100
+_dlr	l32_0	0	l32_0_ct0	l32_0_ps0	l32_0_bs0	l32_0_sec06	0.00	none	1.00	5	1.80	1.00	1.50	2.00
+_dlr	l32_0	1	l32_0_ct1	l32_0_ps0	l32_0_bs1	l32_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l32_0	2	l32_0_ct2	l32_0_ps0	l32_0_bs2	l32_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l32_1_ct0	0	0	0	100	0	0	0
+_dbp	l32_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l32_1_bs0	square	100
+_dlr	l32_1	0	l32_1_ct0	l32_1_ps0	l32_1_bs0	l32_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	32	main	clearAll	800	2000	17	3000	14	5750	17	11500	6	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l32_0,l32_1,l32_1,l32_0,l32_1,l32_0,l32_1,l32_0,l32_1

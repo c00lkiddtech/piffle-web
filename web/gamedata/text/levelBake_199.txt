@@ -1,0 +1,8 @@
+_dbc	l199_0_ct0	0	0	0	0	100	100	100
+_dbp	l199_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l199_0_bs0	square	100	angle	25	rotating	100	bombhorizontal	100	iceleftright	100	boulderrolling	100	icerolling	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	l199_0	0	l199_0_ct0	l199_0_ps0	l199_0_bs0	l199_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	199	main	clearAll	6000	22000	20	38000	35	29825	43	59650	8	4	1	12	16	4|4|10|10|0|bombHorizontal|0.2|0.6|0.8000001|1|4|7|?armouredSquareTwoSides?armouredAngle?|1|3|5|10|?|	l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0,l199_0
+_hdlv	199
+_brec	199	bouncevision,superpiffle

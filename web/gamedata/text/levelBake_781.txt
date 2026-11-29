@@ -1,0 +1,14 @@
+_dbc	l781_0_ct0	0	0	100	100	100	0	0
+_dbp	l781_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l781_0_bs0	square	100	angle	25	hermit	95	plusonepowerup	30
+_dbsv1	l781_0_sec0	pineapple	100
+_dlr	l781_0	0	l781_0_ct0	l781_0_ps0	l781_0_bs0	l781_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l781_1_ct0	0	0	0	45	100	100	55
+_dbp	l781_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l781_1_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l781_1_sec0	pineapple	100
+_dlr	l781_1	0	l781_1_ct0	l781_1_ps0	l781_1_bs0	l781_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	781	main	pineapples	2061	10305	17	30915	8	51525	11	103050	12	4	1	16	24	4|4|0|10|10|none|0.2|0.2|0.5|0.5|5|6|?iceRolling?pineapple?jelly?|4|5|10|18|?pineapple?jelly?randomizer?|	l781_0,l781_1,l781_1,l781_0,l781_0,l781_1,l781_1,l781_1,l781_0,l781_1,l781_1,l781_0,l781_1,l781_1,l781_0,l781_1,l781_0
+_brec	781	canofballs,superpiffle

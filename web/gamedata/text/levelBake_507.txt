@@ -1,0 +1,21 @@
+_dbc	l507_0_ct0	0	0	0	0	70	100	85
+_dbp	l507_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l507_0_bs0	icerolling	50	bombvertical	100
+_dlr	l507_0	0	l507_0_ct0	l507_0_ps0	l507_0_bs0	l507_0_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l507_1_ct0	0	0	100	100	0	0	0
+_dbc	l507_1_ct1	0	0	0	100	100	100	0
+_dbc	l507_1_ct2	0	0	0	55	100	100	0
+_dbc	l507_1_ct3	0	0	0	0	100	100	100
+_dbp	l507_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l507_1_bs0	diamond	100	rotating	100	iceleftright	100	icerolling	100
+_dbsv1	l507_1_bs1	icerolling	100
+_dbsv1	l507_1_bs2	angle	25	diamond	100	rotating	100	iceleftright	100	icerolling	100
+_dbsv1	l507_1_sec0
+_dlr	l507_1	0	l507_1_ct0	l507_1_ps0	l507_1_bs0	l507_1_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l507_1	1	l507_1_ct1	l507_1_ps0	l507_1_bs1	l507_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l507_1	2	l507_1_ct2	l507_1_ps0	l507_1_bs2	l507_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l507_1	3	l507_1_ct3	l507_1_ps0	l507_1_bs2	l507_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	507	main	clearAll	2461	12305	17	36915	8	61525	11	123050	11	3	1	18	10	5|5|0|10|10|none|0.2|0.5|0.5|0.5|3|4|?armouredAngle?boulderRolling?ooze?|3|7|12|20|?randomizer?scatterPiece?armouredSquareTwoSides?|	l507_0,l507_1,l507_0,l507_0,l507_1,l507_0,l507_0,l507_1	l507_1
+_brec	507	canofballs

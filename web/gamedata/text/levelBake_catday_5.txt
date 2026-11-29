@@ -1,0 +1,35 @@
+_dbc	lcatday_5_0_ct0	0	0	30	100	100	95	0
+_dbp	lcatday_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_5_0_bs0	square	95	angle	85	squarehard	80	squareveryhard	100	polymorph	65	sinkhole	55
+_dbsv1	lcatday_5_0_sec0	ballcrate	10	boulderrolling	70	scatter	65	armouredsquareoneside	55
+_dlr	lcatday_5_0	0	lcatday_5_0_ct0	lcatday_5_0_ps0	lcatday_5_0_bs0	lcatday_5_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_5_1_ct0	0	0	0	50	100	80	60
+_dbp	lcatday_5_1_ps0	0	100	100	100	100	100	0
+_dbsv1	lcatday_5_1_bs0	scatter	100	plusonepowerup	100
+_dlr	lcatday_5_1	0	lcatday_5_1_ct0	lcatday_5_1_ps0	lcatday_5_1_bs0	lcatday_5_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_5_2_ct0	0	0	0	100	100	100	80
+_dbp	lcatday_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_5_2_bs0	angle	25	squarehard	100
+_dlr	lcatday_5_2	0	lcatday_5_2_ct0	lcatday_5_2_ps0	lcatday_5_2_bs0	lcatday_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_5_3_ct0	0	0	0	0	0	100	0
+_dbp	lcatday_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_5_3_bs0	square	80	squarehard	40
+_dbsv1	lcatday_5_3_sec0	angle	100
+_dlr	lcatday_5_3	0	lcatday_5_3_ct0	lcatday_5_3_ps0	lcatday_5_3_bs0	lcatday_5_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_5_4_ct0	0	0	60	100	100	70	0
+_dbp	lcatday_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_5_4_bs0	square	100	angle	50	squareveryhard	70	ooze	55	shelled	75	sinkhole	70
+_dlr	lcatday_5_4	0	lcatday_5_4_ct0	lcatday_5_4_ps0	lcatday_5_4_bs0	lcatday_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_5_5_ct0	0	0	0	0	100	100	0
+_dbp	lcatday_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_5_5_bs0	square	100	squarehard	100	ooze	55	polymorph:none	100	polymorph	100
+_dbsv1	lcatday_5_5_sec0	square	100	ooze	40
+_dlr	lcatday_5_5	0	lcatday_5_5_ct0	lcatday_5_5_ps0	lcatday_5_5_bs0	lcatday_5_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	catday	clearAll	4490	22450	25	67350	8	112250	11	224500	15	3	1	27	10	4|4|0|10|10|none|0.2|0.2|0.5|0.5|7|8|?shelled?sinkHole?polymorph?|2|3|10|20|?polymorph?ooze?shelled?|	lcatday_5_0,lcatday_5_1,lcatday_5_2,lcatday_5_3,lcatday_5_1,lcatday_5_1,lcatday_5_4,lcatday_5_2,lcatday_5_1,lcatday_5_3,lcatday_5_1,lcatday_5_2,lcatday_5_4,lcatday_5_1,lcatday_5_4,lcatday_5_3,lcatday_5_1,lcatday_5_3,lcatday_5_2,lcatday_5_1,lcatday_5_5,lcatday_5_2,lcatday_5_4,lcatday_5_1,lcatday_5_2
+_brec	catday_5	superpiffle

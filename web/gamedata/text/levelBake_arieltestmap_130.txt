@@ -1,0 +1,6 @@
+_dbc	larieltestmap_130_0_ct0	0	0	100	100	100	100	0
+_dbp	larieltestmap_130_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_130_0_bs0	square	100	rotating	100	squareveryhard	100	bombsquare	100	jelly	100
+_dlr	larieltestmap_130_0	0	larieltestmap_130_0_ct0	larieltestmap_130_0_ps0	larieltestmap_130_0_bs0	larieltestmap_130_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	130	arieltestmap	clearAll	925	4625	13	13875	35	23125	43	46250	12	4	1	11	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0,larieltestmap_130_0

@@ -1,0 +1,25 @@
+_dbc	l736_0_ct0	0	0	100	100	100	100	0
+_dbc	l736_0_ct1	0	0	0	0	100	0	0
+_dbp	l736_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l736_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l736_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l736_0	0	l736_0_ct0	l736_0_ps0	l736_0_bs0	l736_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l736_0	1	l736_0_ct1	l736_0_ps0	l736_0_bs1	l736_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l736_1_ct0	0	0	100	100	100	100	0
+_dbp	l736_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l736_1_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l736_1	0	l736_1_ct0	l736_1_ps0	l736_1_bs0	l736_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l736_2_ct0	0	0	0	0	100	100	100
+_dbp	l736_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l736_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l736_2	0	l736_2_ct0	l736_2_ps0	l736_2_bs0	l736_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l736_3_ct0	0	0	0	100	100	100	100
+_dbp	l736_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l736_3_bs0	iceleftright	100
+_dlr	l736_3	0	l736_3_ct0	l736_3_ps0	l736_3_bs0	l736_3_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dlv3	736	main	clearAll	3126	15630	21	46890	8	78150	11	156300	15	4	1	28	10	3|3|10|0|10|none|0.2|0.2|0.5|0.5|2|4|?|3|12|10|30|?squareVeryHard?iceLeftRight?randomizer?|	l736_0,l736_1,l736_0,l736_1,l736_2,l736_2,l736_1,l736_0,l736_1,l736_2,l736_1,l736_1,l736_0,l736_2,l736_3,l736_1,l736_2,l736_1
+_brec	736	canofballs,superpiffle

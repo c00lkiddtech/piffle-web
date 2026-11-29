@@ -1,0 +1,21 @@
+_dbc	l29_0_ct0	0	0	100	100	100	0	0
+_dbp	l29_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l29_0_bs0	bombsquare	40	square	70
+_dbsv1	l29_0_bs1	bombsquare	40	plusonepowerup	100	square	70
+_dsr	l29_0_sr0	iceleftright	none	iceleftright	none	iceleftright	none	iceleftright
+_dsr	l29_0_sr1	none	iceleftright	none	iceleftright	none	iceleftright	none
+_dlr	l29_0	0	l29_0_ct0	l29_0_ps0	l29_0_bs0	l29_0_sec05	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l29_0	1	X	X	X	X	0	l29_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l29_0	2	X	X	X	X	0	l29_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l29_0	3	l29_0_ct0	l29_0_ps0	l29_0_bs1	l29_0_sec08	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l29_1_ct0	0	0	0	100	0	0	0
+_dbp	l29_1_ps0	100	100	100	100	100	0	100
+_dbsv1	l29_1_bs0	square	100
+_dlr	l29_1	0	l29_1_ct0	l29_1_ps0	l29_1_bs0	l29_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l29_2_sr0	none	none	iceleftright	none	iceleftright	none	none
+_dlr	l29_2	0	X	X	X	X	0	l29_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	29	main	clearAll	1000	3000	15	5500	17	10950	21	21900	5	3	1	4	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l29_0,l29_1,l29_0,l29_1,l29_1,l29_0,l29_2
+_brec	29	canofballs

@@ -1,0 +1,29 @@
+_dbc	l218_0_ct0	0	0	0	100	100	0	0
+_dbp	l218_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l218_0_bs0	ooze	5	polymorph	100	square	100
+_dbsv1	l218_0_bs1	ooze	40	polymorph	95
+_dbsv1	l218_0_bs2	ooze	70	polymorph	70	angle	65
+_dbsv1	l218_0_sec0	square	75	bombsquare	65
+_dbsv1	l218_0_sec1	square	100	bombsquare	65	ooze	15
+_dbsv1	l218_0_sec2	square	100	bombsquare	65	angle	100
+_dlr	l218_0	0	l218_0_ct0	l218_0_ps0	l218_0_bs0	l218_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l218_0	1	l218_0_ct0	l218_0_ps0	l218_0_bs1	l218_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l218_0	2	l218_0_ct0	l218_0_ps0	l218_0_bs2	l218_0_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l218_1_ct0	0	0	0	100	100	100	0
+_dbc	l218_1_ct1	0	0	0	100	100	0	0
+_dbp	l218_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l218_1_bs0	ooze	100	polymorph	100
+_dbsv1	l218_1_bs1	ooze	50	polymorph	95
+_dbsv1	l218_1_bs2	ooze	100	polymorph	70
+_dbsv1	l218_1_sec0	square	75	bombsquare	65
+_dbsv1	l218_1_sec1	square	100	bombsquare	65	ooze	15
+_dbsv1	l218_1_sec2	square	100	bombsquare	65
+_dbsv1	l218_1_sec3	square	100	bombsquare	65	ooze	5
+_dlr	l218_1	0	l218_1_ct0	l218_1_ps0	l218_1_bs0	l218_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l218_1	1	l218_1_ct1	l218_1_ps0	l218_1_bs1	l218_1_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l218_1	2	l218_1_ct1	l218_1_ps0	l218_1_bs2	l218_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l218_1	3	l218_1_ct0	l218_1_ps0	l218_1_bs2	l218_1_sec3	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	218	main	clearAll	3800	8800	14	14800	8	27725	11	55450	14	3	1	10	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l218_0,l218_1,l218_1,l218_0
+_brec	218	superpiffle

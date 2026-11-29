@@ -1,0 +1,43 @@
+_dbc	l687_0_ct0	0	0	25	100	100	70	0
+_dbp	l687_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_0_bs0	square	100	angle	25	direction	100	squarehard	100
+_dlr	l687_0	0	l687_0_ct0	l687_0_ps0	l687_0_bs0	l687_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_1_ct0	0	0	0	50	100	80	60
+_dbp	l687_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l687_1_bs0	scatter	100	plusonepowerup	100
+_dlr	l687_1	0	l687_1_ct0	l687_1_ps0	l687_1_bs0	l687_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_2_ct0	0	0	70	50	100	100	0
+_dbp	l687_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_2_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	l687_2_sec0	pinata	100
+_dlr	l687_2	0	l687_2_ct0	l687_2_ps0	l687_2_bs0	l687_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_3_ct0	0	0	100	100	0	0	0
+_dbp	l687_3_ps0	0	0	0	0	100	100	100
+_dbsv1	l687_3_bs0	square	100	bombsquare	100
+_dlr	l687_3	0	l687_3_ct0	l687_3_ps0	l687_3_bs0	l687_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_4_ct0	0	0	25	100	100	25	0
+_dbp	l687_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_4_bs0	square	100	angle	100	direction	40	squareveryhard	100	pinata	100
+_dlr	l687_4	0	l687_4_ct0	l687_4_ps0	l687_4_bs0	l687_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_5_ct0	0	0	0	85	75	75	65
+_dbp	l687_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_5_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l687_5	0	l687_5_ct0	l687_5_ps0	l687_5_bs0	l687_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_6_ct0	0	0	0	0	100	100	100
+_dbp	l687_6_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_6_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l687_6	0	l687_6_ct0	l687_6_ps0	l687_6_bs0	l687_6_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l687_7_ct0	0	0	60	100	100	45	0
+_dbp	l687_7_ps0	100	100	100	100	100	100	100
+_dbsv1	l687_7_bs0	square	100	angle	95	squareveryhard	65	direction	35	sinkhole	30
+_dlr	l687_7	0	l687_7_ct0	l687_7_ps0	l687_7_bs0	l687_7_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	687	main	pinatas	3799	18995	24	56985	8	94975	11	189950	12	3	1	24	34	3|3|10|0|20|none|0.4|0.5|0.6|0.7|2|4|?|3|4|8|18|?direction?pinata?pinata?|	l687_0,l687_1,l687_2,l687_3,l687_4,l687_2,l687_5,l687_6,l687_2,l687_4,l687_2,l687_7,l687_2,l687_5,l687_0,l687_3,l687_1,l687_2,l687_4,l687_5,l687_7,l687_2,l687_4,l687_6
+_brec	687	canofballs,superpiffle

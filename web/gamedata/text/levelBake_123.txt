@@ -1,0 +1,29 @@
+_dbc	l123_0_ct0	0	0	0	0	100	100	100
+_dbc	l123_0_ct1	0	0	0	100	100	100	0
+_dbp	l123_0_ps0	100	100	0	100	100	100	100
+_dbp	l123_0_ps1	100	100	100	100	100	100	100
+_dbsv1	l123_0_bs0	squarehard	40	scatter	100	pinata	100
+_dbsv1	l123_0_bs1	square	100	angle	25	scatter	100
+_dlr	l123_0	0	l123_0_ct0	l123_0_ps0	l123_0_bs0	l123_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l123_0	1	l123_0_ct1	l123_0_ps1	l123_0_bs1	l123_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l123_1_ct0	0	0	100	100	100	45	0
+_dbp	l123_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l123_1_bs0	square	100	angle	25	randomizer	100
+_dlr	l123_1	0	l123_1_ct0	l123_1_ps0	l123_1_bs0	l123_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l123_2_ct0	0	0	100	100	100	0	0
+_dbc	l123_2_ct1	0	0	0	100	100	100	100
+_dbp	l123_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l123_2_bs0	square	100	angle	25	bombsquare	100
+_dbsv1	l123_2_bs1	square	100	bombsquare	100
+_dlr	l123_2	0	l123_2_ct0	l123_2_ps0	l123_2_bs0	l123_2_sec06	0.45	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l123_2	1	l123_2_ct1	l123_2_ps0	l123_2_bs1	l123_2_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l123_3_ct0	0	0	0	100	100	100	0
+_dbp	l123_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l123_3_bs0	square	100	randomizer	100	plusonepowerup	100
+_dlr	l123_3	0	l123_3_ct0	l123_3_ps0	l123_3_bs0	l123_3_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	123	main	clearAll	23500	48500	34	62500	8	50725	11	101450	10	3	1	8	42	0|6|0|0|20|none|0.2|0.2|0.5|0.5|2|4|?|1|6|5|13|?pinata?armouredSquareOneSide?squareHard?|	l123_0,l123_1,l123_2,l123_3,l123_0,l123_2,l123_1,l123_0,l123_3,l123_0,l123_3,l123_2,l123_0,l123_1,l123_2,l123_0,l123_3,l123_0,l123_2,l123_0,l123_3
+_brec	123	bouncevision

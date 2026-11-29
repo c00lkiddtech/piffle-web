@@ -1,0 +1,16 @@
+_dbc	l457_0_ct0	0	0	0	50	100	80	60
+_dbp	l457_0_ps0	0	100	100	100	100	100	0
+_dbsv1	l457_0_bs0	scatter	100	plusonepowerup	100
+_dlr	l457_0	0	l457_0_ct0	l457_0_ps0	l457_0_bs0	l457_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l457_1_ct0	0	0	0	0	100	0	0
+_dbp	l457_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l457_1_bs0	scatter	100	none:knock	100
+_dlr	l457_1	0	l457_1_ct0	l457_1_ps0	l457_1_bs0	l457_1_sec07	-0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l457_2_ct0	0	0	0	0	100	100	100
+_dbp	l457_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l457_2_bs0	scatter	100
+_dlr	l457_2	0	l457_2_ct0	l457_2_ps0	l457_2_bs0	l457_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	457	main	clearAll	2965	14825	19	44475	8	74125	11	148250	9	3	1	22	10	3|3|0|15|10|none|0.4|0.6|0.6|0.9000001|2|5|?armouredSquareOneSide?jelly?|4|6|8|22|?squareHard?scatter?armouredSquareOneSide?|	l457_0,l457_0,l457_1,l457_0,l457_2,l457_2,l457_1,l457_0,l457_0,l457_2,l457_0,l457_1,l457_0,l457_2,l457_1,l457_0,l457_0,l457_2,l457_2

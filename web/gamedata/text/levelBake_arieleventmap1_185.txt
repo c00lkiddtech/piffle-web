@@ -1,0 +1,26 @@
+_dbc	larieleventmap1_185_0_ct0	0	0	0	100	0	0	0
+_dbp	larieleventmap1_185_0_ps0	0	0	0	100	100	100	100
+_dbsv1	larieleventmap1_185_0_bs0	square	100
+_dlr	larieleventmap1_185_0	0	larieleventmap1_185_0_ct0	larieleventmap1_185_0_ps0	larieleventmap1_185_0_bs0	larieleventmap1_185_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_185_1_ct0	0	0	100	100	0	0	0
+_dbp	larieleventmap1_185_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_185_1_bs0	square	100	angle	25	ooze	100
+_dlr	larieleventmap1_185_1	0	larieleventmap1_185_1_ct0	larieleventmap1_185_1_ps0	larieleventmap1_185_1_bs0	larieleventmap1_185_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_185_2_ct0	0	0	5	100	100	100	10
+_dbp	larieleventmap1_185_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_185_2_bs0	square	20	angle	25	squarehard	100	squareveryhard	100	polymorph	45
+_dbsv1	larieleventmap1_185_2_sec0	shelled	100
+_dlr	larieleventmap1_185_2	0	larieleventmap1_185_2_ct0	larieleventmap1_185_2_ps0	larieleventmap1_185_2_bs0	larieleventmap1_185_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_185_3_sr0	none	none	none	none	none	ooze	none
+_dlr	larieleventmap1_185_3	0	X	X	X	X	0	larieleventmap1_185_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_185_4_ct0	0	0	100	100	25	0	0
+_dbp	larieleventmap1_185_4_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_185_4_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100	goldballcrate	15
+_dlr	larieleventmap1_185_4	0	larieleventmap1_185_4_ct0	larieleventmap1_185_4_ps0	larieleventmap1_185_4_bs0	larieleventmap1_185_4_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	185	arieleventmap1	clearAll	1859	9295	20	27885	8	46475	11	92950	11	3	1	15	10	4|4|10|0|10|none|0.2|0.2|0.5|0.5|2|4|?|3|5|8|11|?rotating?iceLeftRight?iceRolling?|	larieleventmap1_185_0,larieleventmap1_185_0,larieleventmap1_185_1,larieleventmap1_185_2,larieleventmap1_185_0,larieleventmap1_185_3,larieleventmap1_185_0,larieleventmap1_185_4,larieleventmap1_185_2,larieleventmap1_185_2,larieleventmap1_185_0,larieleventmap1_185_1,larieleventmap1_185_0,larieleventmap1_185_2,larieleventmap1_185_1,larieleventmap1_185_0,larieleventmap1_185_2,larieleventmap1_185_4,larieleventmap1_185_1,larieleventmap1_185_2
+_brec	arieleventmap1_185	superpiffle,bouncevision

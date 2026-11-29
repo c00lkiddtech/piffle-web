@@ -1,0 +1,16 @@
+_dsr	lquestlunarnewyear_4_0_sr0	none	armouredangle:270	none	t:ball_standard	none	scatter	none
+_dsr	lquestlunarnewyear_4_0_sr1	plusonepowerup	t:ball_standard	none	armouredsquaretwosides:0	none	t:ball_standard	randomizer
+_dsr	lquestlunarnewyear_4_0_sr2	none	angle:270	scatter	pinata	armouredsquaretwosides:90	angle:0	none
+_dsr	lquestlunarnewyear_4_0_sr3	t:ball_standard	scatter	t:ball_standard	armouredsquaretwosides:180	t:ball_standard	scatter	t:ball_standard
+_dsr	lquestlunarnewyear_4_0_sr4	scatter	randomizer	scatter	bombsquare	scatter	randomizer	armouredsquaretwosides:0
+_dsr	lquestlunarnewyear_4_0_sr5	none	armouredsquaretwosides:0	pinata	armouredsquaretwosides:90	pinata	scatter	none
+_dsr	lquestlunarnewyear_4_0_sr6	none	none	scatter	pinata	armouredsquaretwosides:0	none	none
+_dlr	lquestlunarnewyear_4_0	0	X	X	X	X	0	lquestlunarnewyear_4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	1	X	X	X	X	0	lquestlunarnewyear_4_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	2	X	X	X	X	0	lquestlunarnewyear_4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	3	X	X	X	X	0	lquestlunarnewyear_4_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	4	X	X	X	X	0	lquestlunarnewyear_4_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	5	X	X	X	X	0	lquestlunarnewyear_4_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlunarnewyear_4_0	6	X	X	X	X	0	lquestlunarnewyear_4_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questlunarnewyear	pinatas	525	2625	7	7875	8	13125	11	26250	7	3	1	10	4	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestlunarnewyear_4_0

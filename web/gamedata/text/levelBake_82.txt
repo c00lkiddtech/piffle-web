@@ -1,0 +1,30 @@
+_dsr	l82_0_sr0	iceleftright	iceleftright	none	iceleftright	t:ball_standard	iceleftright	none
+_dlr	l82_0	0	X	X	X	X	0	l82_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l82_1_sr0	iceleftright	none	iceleftright	none	randomizer	none	none
+_dsr	l82_1_sr1	randomizer	none	iceleftright	none	iceleftright	iceleftright	randomizer
+_dsr	l82_1_sr2	plusonepowerup	plusonepowerup	iceleftright	plusonepowerup	plusonepowerup	none	iceleftright
+_dsr	l82_1_sr3	iceleftright	iceleftright	iceleftright	iceleftright	plusonepowerup	iceleftright	iceleftright
+_dsr	l82_1_sr4	iceleftright	plusonepowerup	plusonepowerup	iceleftright	iceleftright	plusonepowerup	iceleftright
+_dsr	l82_1_sr5	none	none	iceleftright	randomizer	iceleftright	none	iceleftright
+_dsr	l82_1_sr6	iceleftright	randomizer	iceleftright	iceleftright	iceleftright	none	randomizer
+_dsr	l82_1_sr7	plusonepowerup	plusonepowerup	plusonepowerup	iceleftright	randomizer	none	none
+_dsr	l82_1_sr8	plusonepowerup	randomizer	plusonepowerup	plusonepowerup	plusonepowerup	plusonepowerup	none
+_dsr	l82_1_sr9	plusonepowerup	plusonepowerup	plusonepowerup	plusonepowerup	plusonepowerup	randomizer	plusonepowerup
+_dsr	l82_1_sr10	iceleftright	iceleftright	iceleftright	iceleftright	none	iceleftright	iceleftright
+_dsr	l82_1_sr11	randomizer	iceleftright	iceleftright	none	none	iceleftright	iceleftright
+_dlr	l82_1	0	X	X	X	X	0	l82_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	1	X	X	X	X	0	l82_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	2	X	X	X	X	0	l82_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	3	X	X	X	X	0	l82_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	4	X	X	X	X	0	l82_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	5	X	X	X	X	0	l82_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	6	X	X	X	X	0	l82_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	7	X	X	X	X	0	l82_1_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	8	X	X	X	X	0	l82_1_sr8	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	9	X	X	X	X	0	l82_1_sr9	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	10	X	X	X	X	0	l82_1_sr10	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l82_1	11	X	X	X	X	0	l82_1_sr11	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	82	main	clearAll	13500	26500	26	35000	27	41175	33	82350	10	3	1	7	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l82_0,l82_0,l82_1,l82_0,l82_1
+_brec	82	bouncevision

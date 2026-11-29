@@ -1,0 +1,21 @@
+_dbc	l808_0_ct0	0	0	0	25	100	100	25
+_dbp	l808_0_ps0	55	100	100	15	100	100	100
+_dbsv1	l808_0_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	l808_0	0	l808_0_ct0	l808_0_ps0	l808_0_bs0	l808_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l808_1_ct0	0	0	40	100	100	50	0
+_dbp	l808_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l808_1_bs0	square	100	angle	55	sinkhole	75	squareveryhard	75
+_dlr	l808_1	0	l808_1_ct0	l808_1_ps0	l808_1_bs0	l808_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l808_2_ct0	0	0	100	100	100	0	0
+_dbp	l808_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l808_2_bs0	square	100	angle	25	rotating	100	boulderrolling	100	painting	100
+_dlr	l808_2	0	l808_2_ct0	l808_2_ps0	l808_2_bs0	l808_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l808_3_ct0	0	0	60	85	75	25	0
+_dbp	l808_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l808_3_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l808_3	0	l808_3_ct0	l808_3_ps0	l808_3_bs0	l808_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	808	main	painting	2977	14885	20	44655	8	74425	11	148850	15	4	1	25	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l808_0,l808_1,l808_2,l808_0,l808_0,l808_2,l808_1,l808_0,l808_2,l808_0,l808_2,l808_0,l808_1,l808_3,l808_2,l808_0,l808_3,l808_1,l808_0,l808_2

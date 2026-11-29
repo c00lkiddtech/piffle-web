@@ -1,0 +1,18 @@
+_dbc	l124_0_ct0	0	0	0	100	100	100	0
+_dbp	l124_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l124_0_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l124_0	0	l124_0_ct0	l124_0_ps0	l124_0_bs0	l124_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l124_1_ct0	0	0	100	100	100	100	0
+_dbp	l124_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l124_1_bs0	square	100	armouredsquareoneside	100
+_dlr	l124_1	0	l124_1_ct0	l124_1_ps0	l124_1_bs0	l124_1_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l124_2_ct0	0	0	0	100	30	75	65
+_dbc	l124_2_ct1	0	0	0	50	100	80	60
+_dbp	l124_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l124_2_bs0	square	100	angle	25
+_dlr	l124_2	0	l124_2_ct0	l124_2_ps0	l124_2_bs0	l124_2_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l124_2	1	l124_2_ct1	l124_2_ps0	l124_2_bs0	l124_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	124	main	pineapples	5000	12500	18	18500	35	33200	43	66400	11	3	1	12	24	0|0|0|0|0|none|0.2|0.2|0.5|0.5|2|4|?|5|8|10|29|?armouredSquareOneSide?ooze?iceLeftRight?|	l124_0,l124_1,l124_1,l124_1,l124_2,l124_0,l124_1,l124_1,l124_1,l124_0,l124_1,l124_2,l124_1,l124_0,l124_1,l124_1

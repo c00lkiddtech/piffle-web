@@ -1,0 +1,38 @@
+_dbc	ldragonboat_5_0_ct0	0	0	0	0	0	100	100
+_dbp	ldragonboat_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldragonboat_5_0_bs0	bombhorizontal	100	bombvertical	100
+_dlr	ldragonboat_5_0	0	ldragonboat_5_0_ct0	ldragonboat_5_0_ps0	ldragonboat_5_0_bs0	ldragonboat_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldragonboat_5_1_ct0	0	0	0	100	100	100	80
+_dbc	ldragonboat_5_1_ct1	0	0	0	0	100	0	0
+_dbp	ldragonboat_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldragonboat_5_1_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	ldragonboat_5_1_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	ldragonboat_5_1	0	ldragonboat_5_1_ct0	ldragonboat_5_1_ps0	ldragonboat_5_1_bs0	ldragonboat_5_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ldragonboat_5_1	1	ldragonboat_5_1_ct1	ldragonboat_5_1_ps0	ldragonboat_5_1_bs1	ldragonboat_5_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldragonboat_5_2_ct0	0	0	0	100	100	100	80
+_dbp	ldragonboat_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldragonboat_5_2_bs0	angle	25	squarehard	100
+_dlr	ldragonboat_5_2	0	ldragonboat_5_2_ct0	ldragonboat_5_2_ps0	ldragonboat_5_2_bs0	ldragonboat_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldragonboat_5_3_ct0	0	0	0	0	100	100	100
+_dbp	ldragonboat_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldragonboat_5_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	ldragonboat_5_3	0	ldragonboat_5_3_ct0	ldragonboat_5_3_ps0	ldragonboat_5_3_bs0	ldragonboat_5_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldragonboat_5_4_ct0	100	100	100	75	0	0	0
+_dbp	ldragonboat_5_4_ps0	100	100	65	100	100	100	100
+_dbsv1	ldragonboat_5_4_bs0	square	100	angle	20	squarehard	25	squareveryhard	25	goldballcrate	100
+_dlr	ldragonboat_5_4	0	ldragonboat_5_4_ct0	ldragonboat_5_4_ps0	ldragonboat_5_4_bs0	ldragonboat_5_4_sec07	0.40	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldragonboat_5_5_ct0	0	0	100	100	100	100	0
+_dbc	ldragonboat_5_5_ct1	0	0	0	0	100	0	0
+_dbp	ldragonboat_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	ldragonboat_5_5_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	ldragonboat_5_5_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	ldragonboat_5_5	0	ldragonboat_5_5_ct0	ldragonboat_5_5_ps0	ldragonboat_5_5_bs0	ldragonboat_5_5_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ldragonboat_5_5	1	ldragonboat_5_5_ct1	ldragonboat_5_5_ps0	ldragonboat_5_5_bs1	ldragonboat_5_5_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	dragonboat	clearAll	4343	21715	21	65145	8	108575	11	217150	15	3	1	29	10	4|4|0|10|10|none|0.2|0.2|0.5|0.5|8|14|?pinata?pinata?pinata?|8|13|10|30|?pinata?pinata?pinata?|	ldragonboat_5_0,ldragonboat_5_1,ldragonboat_5_2,ldragonboat_5_3,ldragonboat_5_3,ldragonboat_5_4,ldragonboat_5_0,ldragonboat_5_1,ldragonboat_5_2,ldragonboat_5_3,ldragonboat_5_5,ldragonboat_5_5,ldragonboat_5_2,ldragonboat_5_2,ldragonboat_5_5,ldragonboat_5_3
+_brec	dragonboat_5	canofballs,superpiffle

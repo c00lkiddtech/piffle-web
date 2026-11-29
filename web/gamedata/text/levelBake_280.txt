@@ -1,0 +1,24 @@
+_dbc	l280_0_ct0	0	0	0	0	100	0	0
+_dbp	l280_0_ps0	60	100	100	80	100	100	100
+_dbsv1	l280_0_bs0	square	100
+_dlr	l280_0	0	l280_0_ct0	l280_0_ps0	l280_0_bs0	l280_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l280_1_ct0	0	0	0	0	100	100	100
+_dbp	l280_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l280_1_bs0	square	60	ballcrate	70	plusonepowerup	60	polymorph	100
+_dbsv1	l280_1_sec0	ballcrate	75	squareveryhard	85	plusonepowerup	35
+_dlr	l280_1	0	l280_1_ct0	l280_1_ps0	l280_1_bs0	l280_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l280_2_ct0	0	0	0	0	100	100	0
+_dbp	l280_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l280_2_bs0	square	100	squarehard	100	ooze	55	polymorph:none	100	polymorph	100
+_dbsv1	l280_2_sec0	square	100	ooze	40
+_dlr	l280_2	0	l280_2_ct0	l280_2_ps0	l280_2_bs0	l280_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l280_3_ct0	0	0	0	0	0	0	100
+_dbp	l280_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l280_3_bs0	square	80	squarehard	40
+_dlr	l280_3	0	l280_3_ct0	l280_3_ps0	l280_3_bs0	l280_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	280	main	clearAll	1610	8050	16	24150	8	40250	11	80500	10	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l280_0,l280_1,l280_2,l280_3,l280_1,l280_3,l280_2,l280_1,l280_1,l280_2,l280_1,l280_1,l280_2,l280_1,l280_0,l280_2
+_brec	280	superpiffle

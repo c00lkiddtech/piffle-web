@@ -1,0 +1,14 @@
+_dbc	lcatday_2_0_ct0	0	0	100	100	100	100	0
+_dbc	lcatday_2_0_ct1	0	0	0	0	100	0	0
+_dbp	lcatday_2_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_2_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100
+_dbsv1	lcatday_2_0_bs1	square	100	angle	25	bombhorizontal	100
+_dlr	lcatday_2_0	0	lcatday_2_0_ct0	lcatday_2_0_ps0	lcatday_2_0_bs0	lcatday_2_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lcatday_2_0	1	lcatday_2_0_ct1	lcatday_2_0_ps0	lcatday_2_0_bs1	lcatday_2_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lcatday_2_1_ct0	0	0	40	100	100	50	0
+_dbp	lcatday_2_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lcatday_2_1_bs0	square	100	angle	55	sinkhole	75	squareveryhard	75
+_dlr	lcatday_2_1	0	lcatday_2_1_ct0	lcatday_2_1_ps0	lcatday_2_1_bs0	lcatday_2_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	catday	clearAll	1190	5950	16	17850	8	29750	11	59500	10	3	1	12	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lcatday_2_0,lcatday_2_1,lcatday_2_0,lcatday_2_1,lcatday_2_1,lcatday_2_0,lcatday_2_1,lcatday_2_0,lcatday_2_1,lcatday_2_0,lcatday_2_1

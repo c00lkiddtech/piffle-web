@@ -1,0 +1,13 @@
+_dbc	larieleventmap1_175_0_ct0	0	0	0	0	60	70	10
+_dbp	larieleventmap1_175_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_175_0_bs0	bombsquare	25	bombhorizontal	15	bombvertical	10	jelly	150
+_dbsv1	larieleventmap1_175_0_sec0	squarehard	100	iceleftright	100	armouredangle	60	armouredsquaretwosides	50	square	100	bombsquare	30
+_dlr	larieleventmap1_175_0	0	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_175_0	1	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_175_0	2	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_175_0	3	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_175_0	4	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_175_0	5	larieleventmap1_175_0_ct0	larieleventmap1_175_0_ps0	larieleventmap1_175_0_bs0	larieleventmap1_175_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	175	arieleventmap1	clearAll	3515	17575	15	52725	8	87875	11	175750	9	4	1	17	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_175_0,larieleventmap1_175_0,larieleventmap1_175_0
+_brec	arieleventmap1_175	bouncevision

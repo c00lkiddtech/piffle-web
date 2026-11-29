@@ -1,0 +1,49 @@
+_dsr	larieltestmap_24_0_sr0	none	none	none	randomizer	none	none	none
+_dsr	larieltestmap_24_0_sr1	none	randomizer	iceleftright	square	iceleftright	none	none
+_dsr	larieltestmap_24_0_sr2	iceleftright	square	none	squareveryhard	none	randomizer	none
+_dsr	larieltestmap_24_0_sr3	rotating	squareveryhard	none	pinata	none	square	none
+_dsr	larieltestmap_24_0_sr4	none	pinata	none	none	iceleftright	squareveryhard	none
+_dsr	larieltestmap_24_0_sr5	none	none	none	none	none	pinata	none
+_dlr	larieltestmap_24_0	0	X	X	X	X	0	larieltestmap_24_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_0	1	X	X	X	X	0	larieltestmap_24_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_0	2	X	X	X	X	0	larieltestmap_24_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_0	3	X	X	X	X	0	larieltestmap_24_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_0	4	X	X	X	X	0	larieltestmap_24_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_0	5	X	X	X	X	0	larieltestmap_24_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_24_1_sr0	none	none	none	none	none	none	none
+_dsr	larieltestmap_24_1_sr1	none	square	squareveryhard	square	square	squareveryhard	none
+_dsr	larieltestmap_24_1_sr2	none	square	iceleftright	iceleftright	iceleftright	squareveryhard	none
+_dsr	larieltestmap_24_1_sr3	none	squareveryhard	iceleftright	pinata	iceleftright	square	none
+_dsr	larieltestmap_24_1_sr4	none	squareveryhard	squareveryhard	square	squareveryhard	squareveryhard	none
+_dlr	larieltestmap_24_1	0	X	X	X	X	0	larieltestmap_24_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_1	1	X	X	X	X	0	larieltestmap_24_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_1	2	X	X	X	X	0	larieltestmap_24_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_1	3	X	X	X	X	0	larieltestmap_24_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_1	4	X	X	X	X	0	larieltestmap_24_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_1	5	X	X	X	X	0	larieltestmap_24_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_24_2_ct0	0	0	0	100	100	100	100
+_dbp	larieltestmap_24_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_24_2_bs0	square	100	angle	25	bombsquare	100	bombhorizontal	100	bombvertical	100	iceleftright	100	randomizer	100	plusonepowerup	100	goldballcrate	25
+_dlr	larieltestmap_24_2	0	larieltestmap_24_2_ct0	larieltestmap_24_2_ps0	larieltestmap_24_2_bs0	larieltestmap_24_2_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_24_3_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_24_3_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_24_3_bs0	square	100
+_dlr	larieltestmap_24_3	0	larieltestmap_24_3_ct0	larieltestmap_24_3_ps0	larieltestmap_24_3_bs0	larieltestmap_24_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_24_4_sr0	none	none	none	none	none	none	none
+_dsr	larieltestmap_24_4_sr1	none	square	squareveryhard	square	square	squareveryhard	none
+_dsr	larieltestmap_24_4_sr2	none	square	scatter	bombsquare	scatter	squareveryhard	none
+_dsr	larieltestmap_24_4_sr3	none	squareveryhard	randomizer	pinata	bombsquare	square	none
+_dsr	larieltestmap_24_4_sr4	none	square	scatter	icerolling	scatter	squareveryhard	none
+_dsr	larieltestmap_24_4_sr5	none	squareveryhard	squareveryhard	square	squareveryhard	squareveryhard	none
+_dlr	larieltestmap_24_4	0	X	X	X	X	0	larieltestmap_24_4_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_4	1	X	X	X	X	0	larieltestmap_24_4_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_4	2	X	X	X	X	0	larieltestmap_24_4_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_4	3	X	X	X	X	0	larieltestmap_24_4_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_4	4	X	X	X	X	0	larieltestmap_24_4_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_24_4	5	X	X	X	X	0	larieltestmap_24_4_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	24	arieltestmap	pinatas	10000	25000	21	58000	8	72075	11	144150	15	3	1	17	5	3|3|10|0|0|none|0.2|0.2|0.7|1|2|4|?|1|3|5|10|?|	larieltestmap_24_0,larieltestmap_24_1,larieltestmap_24_2,larieltestmap_24_3,larieltestmap_24_2,larieltestmap_24_4

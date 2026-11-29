@@ -1,0 +1,23 @@
+_dbc	l536_0_ct0	0	0	0	0	100	100	0
+_dbp	l536_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l536_0_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l536_0_sec0	plusonepowerup	100	iceleftright	100
+_dlr	l536_0	0	l536_0_ct0	l536_0_ps0	l536_0_bs0	l536_0_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l536_1_ct0	0	0	100	100	100	0	0
+_dbp	l536_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l536_1_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	l536_1	0	l536_1_ct0	l536_1_ps0	l536_1_bs0	l536_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l536_2_ct0	0	0	0	0	100	100	100
+_dbp	l536_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l536_2_bs0	scatter	100
+_dlr	l536_2	0	l536_2_ct0	l536_2_ps0	l536_2_bs0	l536_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l536_3_ct0	0	0	100	100	100	0	0
+_dbp	l536_3_ps0	0	0	100	100	100	0	0
+_dbsv1	l536_3_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	l536_3	0	l536_3_ct0	l536_3_ps0	l536_3_bs0	l536_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	536	main	pinatas	1460	7300	18	21900	8	36500	11	73000	13	3	1	21	26	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l536_0,l536_1,l536_0,l536_2,l536_0,l536_1,l536_1,l536_0,l536_3,l536_1,l536_0,l536_1,l536_0,l536_1,l536_0,l536_0,l536_0,l536_2
+_brec	536	canofballs

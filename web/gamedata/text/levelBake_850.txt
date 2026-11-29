@@ -1,0 +1,18 @@
+_dbc	l850_0_ct0	0	20	60	30	0	0	0
+_dbc	l850_0_ct1	0	0	20	85	35	0	0
+_dbc	l850_0_ct2	0	0	60	30	0	0	0
+_dbp	l850_0_ps0	100	100	100	100	0	0	0
+_dbsv1	l850_0_bs0	square	100	angle	70	squareveryhard	15	bombhorizontal	80	bombvertical	85
+_dbsv1	l850_0_bs1	square	100	angle	70	squareveryhard	30	bombhorizontal	10	squarehard	70	bombvertical	25
+_dbsv1	l850_0_bs2	square	100	angle	70	squareveryhard	70	bombhorizontal	55	bombvertical	25
+_dlr	l850_0	0	l850_0_ct0	l850_0_ps0	l850_0_bs0	l850_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l850_0	1	l850_0_ct1	l850_0_ps0	l850_0_bs1	l850_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l850_0	2	l850_0_ct2	l850_0_ps0	l850_0_bs2	l850_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l850_1_ct0	0	0	20	100	100	5	0
+_dbp	l850_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l850_1_bs0	square	100	angle	50	squarehard	50	squareveryhard	60	bombsquare	60
+_dlr	l850_1	0	l850_1_ct0	l850_1_ps0	l850_1_bs0	l850_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	850	main	painting	3352	16760	20	50280	8	83800	11	167600	15	3	1	41	16	4|4|10|0|30|none|0.4|0.5|0.7|0.8000001|2|4|?sinkHole?|1|3|12|28|?anchor?anchor?anchor?|	l850_0,l850_1,l850_0,l850_0,l850_1,l850_0,l850_0,l850_1,l850_0
+_brec	850	bouncevision

@@ -1,0 +1,15 @@
+_dbc	l266_0_ct0	0	0	0	100	100	50	0
+_dbp	l266_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l266_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l266_0	0	l266_0_ct0	l266_0_ps0	l266_0_bs0	l266_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l266_1_ct0	0	0	100	100	0	0	0
+_dbc	l266_1_ct1	0	0	0	0	100	100	0
+_dbp	l266_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l266_1_bs0	iceleftright	100	square	100	ballcrate	15
+_dbsv1	l266_1_bs1	angle	25	iceleftright	100	square	100
+_dlr	l266_1	0	l266_1_ct0	l266_1_ps0	l266_1_bs0	l266_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l266_1	1	l266_1_ct1	l266_1_ps0	l266_1_bs1	l266_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	266	main	clearAll	1092	5460	16	16380	15	27300	18	54600	9	3	1	17	19	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l266_0,l266_0,l266_0,l266_0,l266_0,l266_0,l266_1,l266_0,l266_0,l266_0,l266_1,l266_0,l266_1
+_brec	266	bouncevision

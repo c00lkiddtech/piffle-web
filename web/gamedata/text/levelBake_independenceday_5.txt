@@ -1,0 +1,49 @@
+_dbc	lindependenceday_5_0_ct0	0	0	70	50	100	100	0
+_dbp	lindependenceday_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lindependenceday_5_0_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	lindependenceday_5_0_sec0	pinata	100
+_dlr	lindependenceday_5_0	0	lindependenceday_5_0_ct0	lindependenceday_5_0_ps0	lindependenceday_5_0_bs0	lindependenceday_5_0_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_1_ct0	0	0	100	100	0	0	0
+_dbp	lindependenceday_5_1_ps0	0	0	0	0	100	100	100
+_dbsv1	lindependenceday_5_1_bs0	square	100	bombsquare	100
+_dlr	lindependenceday_5_1	0	lindependenceday_5_1_ct0	lindependenceday_5_1_ps0	lindependenceday_5_1_bs0	lindependenceday_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_2_ct0	0	0	0	0	0	100	100
+_dbp	lindependenceday_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lindependenceday_5_2_bs0	square	100	angle	25	ballcrate	100	plusonepowerup	100	polymorph	100
+_dbsv1	lindependenceday_5_2_sec0	ballcrate	100	plusonepowerup	100
+_dlr	lindependenceday_5_2	0	lindependenceday_5_2_ct0	lindependenceday_5_2_ps0	lindependenceday_5_2_bs0	lindependenceday_5_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_3_ct0	0	0	45	100	100	35	10
+_dbp	lindependenceday_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lindependenceday_5_3_bs0	square	85	angle	75	squarehard	100	squareveryhard	45	polymorph	40
+_dbsv1	lindependenceday_5_3_sec0	shelled	100
+_dlr	lindependenceday_5_3	0	lindependenceday_5_3_ct0	lindependenceday_5_3_ps0	lindependenceday_5_3_bs0	lindependenceday_5_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_4_ct0	0	0	0	85	75	75	65
+_dbp	lindependenceday_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lindependenceday_5_4_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	lindependenceday_5_4	0	lindependenceday_5_4_ct0	lindependenceday_5_4_ps0	lindependenceday_5_4_bs0	lindependenceday_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_5_ct0	0	0	100	100	100	100	0
+_dbc	lindependenceday_5_5_ct1	0	0	0	0	100	100	100
+_dbp	lindependenceday_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	lindependenceday_5_5_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	lindependenceday_5_5_bs1	angle	25	iceleftright	100
+_dlr	lindependenceday_5_5	0	lindependenceday_5_5_ct0	lindependenceday_5_5_ps0	lindependenceday_5_5_bs0	lindependenceday_5_5_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_5_5	1	lindependenceday_5_5_ct1	lindependenceday_5_5_ps0	lindependenceday_5_5_bs1	lindependenceday_5_5_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_6_ct0	0	0	0	50	100	80	60
+_dbp	lindependenceday_5_6_ps0	0	100	100	100	100	100	0
+_dbsv1	lindependenceday_5_6_bs0	randomizer	100	scatter	100
+_dlr	lindependenceday_5_6	0	lindependenceday_5_6_ct0	lindependenceday_5_6_ps0	lindependenceday_5_6_bs0	lindependenceday_5_6_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lindependenceday_5_7_ct0	0	0	0	0	0	100	40
+_dbc	lindependenceday_5_7_ct1	0	0	0	100	0	0	0
+_dbp	lindependenceday_5_7_ps0	120	120	100	80	100	120	120
+_dbsv1	lindependenceday_5_7_bs0	squareveryhard	100	squarehard	100
+_dlr	lindependenceday_5_7	0	lindependenceday_5_7_ct0	lindependenceday_5_7_ps0	lindependenceday_5_7_bs0	lindependenceday_5_7_sec06	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+_dlr	lindependenceday_5_7	1	lindependenceday_5_7_ct1	lindependenceday_5_7_ps0	lindependenceday_5_7_bs0	lindependenceday_5_7_sec07	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+
+_dlv3	5	independenceday	pinatas	4523	22615	26	67845	12	113075	15	226150	14	4	1	19	40	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|7|10|15|?pinata?iceRolling?polymorph?|	lindependenceday_5_0,lindependenceday_5_1,lindependenceday_5_2,lindependenceday_5_0,lindependenceday_5_3,lindependenceday_5_4,lindependenceday_5_0,lindependenceday_5_5,lindependenceday_5_1,lindependenceday_5_6,lindependenceday_5_5,lindependenceday_5_0,lindependenceday_5_5,lindependenceday_5_4,lindependenceday_5_0,lindependenceday_5_7,lindependenceday_5_1,lindependenceday_5_5,lindependenceday_5_0,lindependenceday_5_7

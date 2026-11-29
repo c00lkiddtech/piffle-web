@@ -1,0 +1,24 @@
+_dbc	l208_0_ct0	0	0	0	0	100	50	100
+_dbp	l208_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l208_0_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	l208_0_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	l208_0	0	l208_0_ct0	l208_0_ps0	l208_0_bs0	l208_0_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l208_1_ct0	0	0	0	100	0	0	0
+_dbp	l208_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l208_1_bs0	square	100
+_dlr	l208_1	0	l208_1_ct0	l208_1_ps0	l208_1_bs0	l208_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l208_2_ct0	0	0	0	0	100	100	0
+_dbp	l208_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l208_2_bs0	square	100	squarehard	100	ooze	55	polymorph:none	100	polymorph	100
+_dbsv1	l208_2_sec0	square	100	ooze	40
+_dlr	l208_2	0	l208_2_ct0	l208_2_ps0	l208_2_bs0	l208_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l208_3_ct0	0	0	100	100	0	0	0
+_dbp	l208_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l208_3_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	l208_3	0	l208_3_ct0	l208_3_ps0	l208_3_bs0	l208_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	208	main	clearAll	2000	5000	11	9000	35	18425	43	36850	12	3	1	14	15	0|0|20|0|0|square|0.4|0.8000001|0.5|0.9000001|2|4|?armouredSquareOneSide?square?randomizer?|1|3|5|10|?|	l208_0,l208_1,l208_2,l208_3,l208_0,l208_2,l208_1,l208_3,l208_2,l208_0,l208_1
+_brec	208	superpiffle

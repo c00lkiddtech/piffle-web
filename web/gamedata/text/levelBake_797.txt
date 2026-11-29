@@ -1,0 +1,17 @@
+_dbc	l797_0_ct0	0	0	50	75	100	70	0
+_dbp	l797_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l797_0_bs0	square	100	hermit	75	angle	100	squareveryhard	65
+_dbsv1	l797_0_sec0	bombsquare	15	bombhorizontal	30	bombvertical	70	knock	5	painting	100
+_dlr	l797_0	0	l797_0_ct0	l797_0_ps0	l797_0_bs0	l797_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l797_1_ct0	0	0	0	100	100	100	0
+_dbp	l797_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l797_1_bs0	angle	65	plusonepowerup	35	square	100	squarehard	65	painting	100
+_dlr	l797_1	0	l797_1_ct0	l797_1_ps0	l797_1_bs0	l797_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l797_2_ct0	0	0	100	100	100	100	0
+_dbp	l797_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l797_2_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l797_2	0	l797_2_ct0	l797_2_ps0	l797_2_bs0	l797_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	797	main	painting	3215	16075	18	48225	8	80375	11	160750	14	3	1	48	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l797_0,l797_1,l797_2,l797_0,l797_2,l797_1,l797_2,l797_0,l797_2,l797_2,l797_0,l797_1,l797_2,l797_2,l797_0,l797_2,l797_1,l797_2

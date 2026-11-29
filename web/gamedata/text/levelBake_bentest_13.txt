@@ -1,0 +1,37 @@
+_dbc	lbentest_13_0_ct0	0	0	0	0	0	0	100
+_dbp	lbentest_13_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lbentest_13_0_bs0	square	80	squarehard	40
+_dlsv1	lbentest_13_0_lt0
+_dlr	lbentest_13_0	0	lbentest_13_0_ct0	lbentest_13_0_ps0	lbentest_13_0_bs0	lbentest_13_0_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbentest_13_1_ct0	0	0	0	100	0	0	0
+_dbp	lbentest_13_1_ps0	0	0	0	100	100	100	100
+_dbsv1	lbentest_13_1_bs0	square	100
+_dlsv1	lbentest_13_1_lt0
+_dlr	lbentest_13_1	0	lbentest_13_1_ct0	lbentest_13_1_ps0	lbentest_13_1_bs0	lbentest_13_1_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbentest_13_2_ct0	0	0	0	100	0	0	0
+_dbp	lbentest_13_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lbentest_13_2_bs0	square	100
+_dlsv1	lbentest_13_2_lt0
+_dlr	lbentest_13_2	0	lbentest_13_2_ct0	lbentest_13_2_ps0	lbentest_13_2_bs0	lbentest_13_2_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbentest_13_3_ct0	0	0	0	100	0	0	0
+_dbp	lbentest_13_3_ps0	100	100	100	100	100	0	100
+_dbsv1	lbentest_13_3_bs0	square	100
+_dlsv1	lbentest_13_3_lt0
+_dlr	lbentest_13_3	0	lbentest_13_3_ct0	lbentest_13_3_ps0	lbentest_13_3_bs0	lbentest_13_3_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbentest_13_4_ct0	0	0	0	0	100	0	0
+_dbp	lbentest_13_4_ps0	60	100	100	80	100	100	100
+_dbsv1	lbentest_13_4_bs0	square	100
+_dlsv1	lbentest_13_4_lt0
+_dlr	lbentest_13_4	0	lbentest_13_4_ct0	lbentest_13_4_ps0	lbentest_13_4_bs0	lbentest_13_4_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbentest_13_5_ct0	0	0	0	0	100	0	0
+_dbp	lbentest_13_5_ps0	100	100	80	100	100	100	80
+_dbsv1	lbentest_13_5_bs0	square	100
+_dlsv1	lbentest_13_5_lt0
+_dlr	lbentest_13_5	0	lbentest_13_5_ct0	lbentest_13_5_ps0	lbentest_13_5_bs0	lbentest_13_5_lt0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	13	bentest	clearAll	5	25	5	50	8	2825	11	5650	4	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbentest_13_0,lbentest_13_1,lbentest_13_2,lbentest_13_3,lbentest_13_4,lbentest_13_5

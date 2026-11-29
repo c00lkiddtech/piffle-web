@@ -1,0 +1,27 @@
+_dbc	l614_0_ct0	0	0	0	70	100	100	0
+_dbp	l614_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l614_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	l614_0	0	l614_0_ct0	l614_0_ps0	l614_0_bs0	l614_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l614_1_ct0	0	0	50	100	50	0	0
+_dbp	l614_1_ps0	100	100	0	0	0	100	100
+_dbsv1	l614_1_bs0	square	100	armouredsquareoneside	100	ooze	100	armouredsquaretwosides	100
+_dlr	l614_1	0	l614_1_ct0	l614_1_ps0	l614_1_bs0	l614_1_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l614_2_ct0	0	0	100	100	25	0	0
+_dbp	l614_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l614_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100	goldballcrate	15
+_dlr	l614_2	0	l614_2_ct0	l614_2_ps0	l614_2_bs0	l614_2_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l614_3_ct0	0	0	100	100	0	0	0
+_dbp	l614_3_ps0	0	100	100	100	100	100	0
+_dbsv1	l614_3_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	l614_3	0	l614_3_ct0	l614_3_ps0	l614_3_bs0	l614_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l614_4_ct0	0	0	0	50	100	80	60
+_dbp	l614_4_ps0	0	100	100	100	100	100	0
+_dbsv1	l614_4_bs0	scatter	100	plusonepowerup	100
+_dlr	l614_4	0	l614_4_ct0	l614_4_ps0	l614_4_bs0	l614_4_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	614	main	pinatas	2186	10930	19	32790	35	54650	43	109300	13	3	1	20	30	4|4|40|50|0|none|0.2|0.6|0.5|0.7|5|8|?pinata?pinata?ooze?|1|3|5|10|?|	l614_0,l614_0,l614_1,l614_2,l614_3,l614_0,l614_2,l614_0,l614_1,l614_2,l614_0,l614_0,l614_0,l614_2,l614_1,l614_4,l614_0,l614_3,l614_1
+_brec	614	superpiffle

@@ -1,0 +1,36 @@
+_dsr	l555_0_sr0	armouredangle:270	armouredsquareoneside:0	squareveryhard	sinkhole	t:pineapple	t:ball_standard	none
+_dsr	l555_0_sr1	armouredsquaretwosides:0	t:ball_standard	none	armouredsquaretwosides:0	none	none	t:pineapple
+_dsr	l555_0_sr2	bombvertical	t:pineapple	t:ball_standard	armouredsquaretwosides:90	t:pineapple	t:ball_standard	sinkhole
+_dsr	l555_0_sr3	squareveryhard	armouredsquareoneside:0	armouredsquaretwosides:90	angle:90	none	none	t:ball_standard
+_dsr	l555_0_sr4	t:ball_standard	t:ball_standard	none	sinkhole	armouredsquareoneside:90	square	armouredangle:0
+_dsr	l555_0_sr5	sinkhole	none	t:pineapple	armouredsquareoneside:0	t:ball_standard	bombsquare	bombhorizontal
+_dsr	l555_0_sr6	t:pineapple	t:ball_standard	t:ball_standard	square	t:pineapple	t:ball_standard	bombvertical
+_dsr	l555_0_sr7	t:ball_standard	none	none	armouredangle:180	armouredsquareoneside:90	armouredsquareoneside:0	angle:90
+_dlr	l555_0	0	X	X	X	X	0	l555_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	1	X	X	X	X	0	l555_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	2	X	X	X	X	0	l555_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	3	X	X	X	X	0	l555_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	4	X	X	X	X	0	l555_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	5	X	X	X	X	0	l555_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	6	X	X	X	X	0	l555_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_0	7	X	X	X	X	0	l555_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l555_1_sr0	scatter	none	t:ball_standard	sinkhole	scatter	squareveryhard	armouredsquareoneside:0
+_dsr	l555_1_sr1	plusonepowerup	t:ball_standard	none	armouredsquaretwosides:0	scatter	none	armouredsquareoneside:0
+_dsr	l555_1_sr2	scatter	t:pineapple	scatter	bombvertical	t:pineapple	t:ball_standard	sinkhole
+_dsr	l555_1_sr3	t:ball_standard	none	t:ball_standard	squareveryhard	armouredsquareoneside:0	armouredsquareoneside:0	armouredsquareoneside:0
+_dsr	l555_1_sr4	t:ball_standard	t:ball_standard	t:pineapple	sinkhole	t:ball_standard	none	t:ball_standard
+_dsr	l555_1_sr5	sinkhole	armouredsquaretwosides:0	armouredsquaretwosides:0	scatter	none	scatter	plusonepowerup
+_dsr	l555_1_sr6	armouredsquaretwosides:0	t:pineapple	none	armouredsquaretwosides:0	t:pineapple	t:ball_standard	t:pineapple
+_dsr	l555_1_sr7	scatter	armouredsquaretwosides:0	armouredsquaretwosides:0	angle:90	none	none	t:ball_standard
+_dlr	l555_1	0	X	X	X	X	0	l555_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	1	X	X	X	X	0	l555_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	2	X	X	X	X	0	l555_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	3	X	X	X	X	0	l555_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	4	X	X	X	X	0	l555_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	5	X	X	X	X	0	l555_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	6	X	X	X	X	0	l555_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l555_1	7	X	X	X	X	0	l555_1_sr7	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	555	main	pineapples	2137	10685	16	32055	8	53425	11	106850	13	4	1	16	14	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l555_0,l555_1
+_brec	555	bouncevision

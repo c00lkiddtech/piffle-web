@@ -1,0 +1,32 @@
+_dbc	l588_0_ct0	0	0	0	100	0	0	0
+_dbp	l588_0_ps0	100	100	100	100	100	0	100
+_dbsv1	l588_0_bs0	square	100
+_dlr	l588_0	0	l588_0_ct0	l588_0_ps0	l588_0_bs0	l588_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l588_1_ct0	0	0	0	0	100	0	0
+_dbp	l588_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l588_1_bs0	bombsquare	100	knock	100
+_dlr	l588_1	0	l588_1_ct0	l588_1_ps0	l588_1_bs0	l588_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l588_2_ct0	0	0	100	100	100	100	0
+_dbp	l588_2_ps0	0	0	0	100	100	100	100
+_dbsv1	l588_2_bs0	square	60	ooze	60	none:knock	100	knock	100
+_dbsv1	l588_2_sec0	ooze	100
+_dlr	l588_2	0	l588_2_ct0	l588_2_ps0	l588_2_bs0	l588_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l588_3_sr0	none	ooze	none	none	none	none	none
+_dlr	l588_3	0	X	X	X	X	0	l588_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l588_4_ct0	0	0	0	0	100	100	100
+_dbp	l588_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l588_4_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l588_4	0	l588_4_ct0	l588_4_ps0	l588_4_bs0	l588_4_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l588_5_ct0	0	0	100	100	100	100	0
+_dbp	l588_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l588_5_bs0	square	100	angle	50	knock	50	ooze	100
+_dbsv1	l588_5_sec0	ooze	100
+_dlr	l588_5	0	l588_5_ct0	l588_5_ps0	l588_5_bs0	l588_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	588	main	clearAll	2064	10320	19	30960	8	51600	11	103200	13	3	1	20	10	4|4|10|0|10|none|0.2|0.6|0.5|0.8000001|2|4|?|3|9|5|15|?rotating?armouredSquareTwoSides?randomizer?|	l588_0,l588_1,l588_0,l588_2,l588_1,l588_3,l588_0,l588_0,l588_1,l588_0,l588_3,l588_4,l588_0,l588_4,l588_0,l588_5,l588_0,l588_4,l588_0
+_brec	588	bouncevision,superpiffle

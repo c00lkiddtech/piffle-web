@@ -1,0 +1,10 @@
+_dbc	l18_0_ct0	0	0	100	100	100	100	0
+_dbp	l18_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l18_0_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l18_0	0	l18_0_ct0	l18_0_ps0	l18_0_bs0	l18_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l18_1_sr0	iceleftright	iceleftright	none	iceleftright	t:ball_standard	iceleftright	none
+_dlr	l18_1	0	X	X	X	X	0	l18_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	18	main	clearAll	800	1600	16	4100	8	13275	11	26550	6	3	1	3	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l18_0,l18_0,l18_1,l18_0,l18_0,l18_0,l18_1,l18_0,l18_1,l18_0,l18_0,l18_1,l18_0,l18_0,l18_1,l18_1
+_brec	18	bouncevision

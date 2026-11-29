@@ -1,0 +1,17 @@
+_dbc	l836_0_ct0	0	0	0	50	100	80	60
+_dbp	l836_0_ps0	0	100	100	100	100	100	0
+_dbsv1	l836_0_bs0	scatter	100	plusonepowerup	100
+_dlr	l836_0	0	l836_0_ct0	l836_0_ps0	l836_0_bs0	l836_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l836_1_ct0	0	0	0	0	100	0	0
+_dbp	l836_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l836_1_bs0	scatter	100	none:knock	100
+_dlr	l836_1	0	l836_1_ct0	l836_1_ps0	l836_1_bs0	l836_1_sec07	-0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l836_2_ct0	0	0	0	0	100	100	100
+_dbp	l836_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l836_2_bs0	scatter	100
+_dlr	l836_2	0	l836_2_ct0	l836_2_ps0	l836_2_bs0	l836_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	836	main	clearAll	2965	14825	19	44475	8	74125	11	148250	9	3	1	22	10	3|3|0|15|10|none|0.4|0.6|0.6|0.9000001|2|5|?armouredSquareOneSide?jelly?|4|6|8|22|?squareHard?scatter?armouredSquareOneSide?|	l836_0,l836_0,l836_1,l836_0,l836_2,l836_2,l836_1,l836_0,l836_0,l836_2,l836_0,l836_1,l836_0,l836_2,l836_1,l836_0,l836_0,l836_2,l836_2
+_brec	836	superpiffle

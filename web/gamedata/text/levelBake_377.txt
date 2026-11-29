@@ -1,0 +1,12 @@
+_dsr	l377_0_sr0	boulderrolling	boulderrolling	none	t:ball_standard	none	boulderrolling	none
+_dsr	l377_0_sr1	t:ball_standard	bombhorizontal	bombvertical	shelled	bombvertical	shelled	t:ball_standard
+_dsr	l377_0_sr2	plusonepowerup	shelled	bombhorizontal	bombvertical	bombhorizontal	shelled	plusonepowerup
+_dsr	l377_0_sr3	t:ball_standard	boulderrolling	none	shelled	boulderrolling	none	boulderrolling
+_dsr	l377_0_sr4	plusonepowerup	shelled	shelled	bombvertical	bombhorizontal	shelled	bombhorizontal
+_dlr	l377_0	0	X	X	X	X	0	l377_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l377_0	1	X	X	X	X	0	l377_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l377_0	2	X	X	X	X	0	l377_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l377_0	3	X	X	X	X	0	l377_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l377_0	4	X	X	X	X	0	l377_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	377	main	clearAll	700	1200	10	8000	8	18075	11	36150	11	3	1	11	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l377_0,l377_0

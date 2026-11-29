@@ -1,0 +1,11 @@
+_dbc	l314_0_ct0	0	0	0	70	100	100	0
+_dbp	l314_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l314_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	l314_0	0	l314_0_ct0	l314_0_ps0	l314_0_bs0	l314_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l314_1_ct0	0	0	100	100	0	0	0
+_dbp	l314_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l314_1_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	l314_1	0	l314_1_ct0	l314_1_ps0	l314_1_bs0	l314_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	314	main	pinatas	9500	24500	17	40500	35	38350	43	76700	8	3	1	13	30	4|4|10|10|0|none|0.2|0.6|0.5|0.7|2|6|?scatter?pinata?square?|1|3|5|10|?|	l314_0,l314_0,l314_0,l314_1,l314_1,l314_0,l314_0,l314_0,l314_1,l314_1,l314_0,l314_0,l314_0,l314_1,l314_1,l314_0,l314_0

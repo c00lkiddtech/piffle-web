@@ -1,0 +1,12 @@
+_dsr	lquestpigatablock01_1_0_sr0	none	none	none	none	none	pinata	pinata
+_dsr	lquestpigatablock01_1_0_sr1	pinata	pinata	none	none	none	none	none
+_dlr	lquestpigatablock01_1_0	0	X	X	X	X	0	lquestpigatablock01_1_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_1_0	1	X	X	X	X	0	lquestpigatablock01_1_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestpigatablock01_1_1_ct0	0	0	100	100	50	40	0
+_dbp	lquestpigatablock01_1_1_ps0	100	100	0	0	0	100	100
+_dbsv1	lquestpigatablock01_1_1_bs0	square	100	armouredsquareoneside	100	ballcrate	100	goldballcrate	100	angle	100	rotating	100	squarehard	100	iceleftright	100	icerolling	100	randomizer	100	plusonepowerup	100	ooze	100	scatter	100	pinata	100
+_dlr	lquestpigatablock01_1_1	0	lquestpigatablock01_1_1_ct0	lquestpigatablock01_1_1_ps0	lquestpigatablock01_1_1_bs0	lquestpigatablock01_1_1_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	1	questpigatablock01	pinatas	1000	4200	15	11000	35	21375	43	42750	6	3	1	8	26	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestpigatablock01_1_0,lquestpigatablock01_1_1,lquestpigatablock01_1_0,lquestpigatablock01_1_1,lquestpigatablock01_1_1,lquestpigatablock01_1_0,lquestpigatablock01_1_1,lquestpigatablock01_1_0,lquestpigatablock01_1_1,lquestpigatablock01_1_0
+_brec	questpigatablock01_1	bouncevision

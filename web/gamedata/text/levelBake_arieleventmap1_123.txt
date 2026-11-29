@@ -1,0 +1,17 @@
+_dbc	larieleventmap1_123_0_ct0	0	0	0	100	100	100	0
+_dbc	larieleventmap1_123_0_ct1	0	0	0	0	65	100	100
+_dbp	larieleventmap1_123_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_123_0_bs0	angle	25	square	100	ballcrate	15	icerolling	100
+_dbsv1	larieleventmap1_123_0_bs1	angle	15	iceleftright	100
+_dlr	larieleventmap1_123_0	0	larieleventmap1_123_0_ct0	larieleventmap1_123_0_ps0	larieleventmap1_123_0_bs0	larieleventmap1_123_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_123_0	1	larieleventmap1_123_0_ct1	larieleventmap1_123_0_ps0	larieleventmap1_123_0_bs1	larieleventmap1_123_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_123_1_sr0	icerolling	angle:0	none	none	none	none	none
+_dsr	larieleventmap1_123_1_sr1	bombvertical	icerolling	squareveryhard	none	none	none	none
+_dsr	larieleventmap1_123_1_sr2	icerolling	angle:90	none	none	none	none	none
+_dlr	larieleventmap1_123_1	0	X	X	X	X	0	larieleventmap1_123_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_123_1	1	X	X	X	X	0	larieleventmap1_123_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_123_1	2	X	X	X	X	0	larieleventmap1_123_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	123	arieleventmap1	clearAll	1323	6615	21	19845	13	33075	16	66150	8	3	1	6	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_123_0,larieleventmap1_123_1,larieleventmap1_123_0,larieleventmap1_123_1,larieleventmap1_123_0,larieleventmap1_123_1,larieleventmap1_123_0,larieleventmap1_123_0,larieleventmap1_123_1
+_brec	arieleventmap1_123	canofballs

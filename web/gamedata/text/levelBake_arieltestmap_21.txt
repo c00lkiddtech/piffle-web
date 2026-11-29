@@ -1,0 +1,21 @@
+_dbc	larieltestmap_21_0_ct0	0	0	100	100	100	0	0
+_dbp	larieltestmap_21_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_21_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	bombhorizontal	100	bombvertical	100	iceleftright	100	boulderrolling	100	randomizer	100	plusonepowerup	100	scatter	100
+_dsr	larieltestmap_21_0_sr0	none	none	none	pinata	pinata	armouredsquareoneside:90	armouredsquareoneside:0
+_dsr	larieltestmap_21_0_sr1	none	none	none	pinata	jelly:pinata	armouredsquaretwosides	armouredsquareoneside:90
+_dsr	larieltestmap_21_0_sr2	none	none	none	pinata	jelly:pinata	jelly:armouredsquareoneside	armouredsquareoneside:90
+_dsr	larieltestmap_21_0_sr3	none	none	none	jelly:pinata	jelly:pinata	bombsquare	jelly:bombvertical
+_dsr	larieltestmap_21_0_sr4	none	none	none	pinata	pinata	pinata	jelly:armouredsquareoneside
+_dsr	larieltestmap_21_0_sr5	none	none	none	jelly:pinata	pinata	jelly:pinata	armouredsquareoneside:90
+_dsr	larieltestmap_21_0_sr6	none	none	none	pinata	jelly:pinata	jelly	bombvertical
+_dlr	larieltestmap_21_0	0	X	X	X	X	0	larieltestmap_21_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	1	X	X	X	X	0	larieltestmap_21_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	2	X	X	X	X	0	larieltestmap_21_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	3	X	X	X	X	0	larieltestmap_21_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	4	X	X	X	X	0	larieltestmap_21_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	5	X	X	X	X	0	larieltestmap_21_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	6	X	X	X	X	0	larieltestmap_21_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	7	X	X	X	X	0	larieltestmap_21_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_21_0	8	larieltestmap_21_0_ct0	larieltestmap_21_0_ps0	larieltestmap_21_0_bs0	larieltestmap_21_0_sec11	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	21	arieltestmap	clearAll	4879	24395	27	73185	35	121975	43	243950	15	4	1	15	57	3|3|30|0|30|pinata|0.4|0.8000001|0.6|0.8000001|5|6|?polymorph?armouredAngle?ooze?|3|4|5|20|?squareVeryHard?ooze?jelly?|	larieltestmap_21_0,larieltestmap_21_0,larieltestmap_21_0

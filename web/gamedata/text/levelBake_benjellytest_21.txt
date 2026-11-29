@@ -1,0 +1,6 @@
+_dsr	lbenjellytest_21_0_sr0	squarehard	polymorph:iceleftright	squarehard	polymorph:iceleftright	squarehard	polymorph:iceleftright	squarehard
+_dsr	lbenjellytest_21_0_sr1	polymorph:iceleftright	squarehard	polymorph:iceleftright	squarehard	polymorph:iceleftright	squarehard	polymorph:iceleftright
+_dlr	lbenjellytest_21_0	0	X	X	X	X	0	lbenjellytest_21_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_21_0	1	X	X	X	X	0	lbenjellytest_21_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	21	benjellytest	clearAll	50	100	5	150	8	2825	11	5650	3	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_21_0,lbenjellytest_21_0,lbenjellytest_21_0

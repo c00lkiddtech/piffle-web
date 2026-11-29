@@ -1,0 +1,8 @@
+_dbc	l107_0_ct0	0	0	0	0	100	0	0
+_dbp	l107_0_ps0	60	100	100	80	100	100	100
+_dbsv1	l107_0_bs0	square	100
+_dlr	l107_0	0	l107_0_ct0	l107_0_ps0	l107_0_bs0	l107_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	107	main	clearAll	1600	5500	15	7400	35	30725	43	61450	10	3	1	7	20	5|5|0|0|25|none|0.2|0.3|0.3|0.5|2|4|?armouredSquareOneSide?square?randomizer?|3|7|5|10|?armouredSquareOneSide?squareVeryHard?ballCrate?|	l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0,l107_0
+_hdlv	107
+_brec	107	bouncevision,canofballs

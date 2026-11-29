@@ -1,0 +1,35 @@
+_dbc	l23_0_ct0	0	0	100	100	100	0	0
+_dbc	l23_0_ct1	0	0	0	100	100	100	100
+_dbp	l23_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l23_0_bs0	square	100	angle	25	bombsquare	100
+_dbsv1	l23_0_bs1	square	100	bombsquare	100
+_dlr	l23_0	0	l23_0_ct0	l23_0_ps0	l23_0_bs0	l23_0_sec06	0.45	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_0	1	l23_0_ct1	l23_0_ps0	l23_0_bs1	l23_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l23_1_ct0	0	0	100	100	0	0	0
+_dbp	l23_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l23_1_bs0	square	100	angle	25
+_dsr	l23_1_sr0	squareveryhard	squareveryhard	squareveryhard	none	none	none	none
+_dsr	l23_1_sr1	squareveryhard	bombsquare	squareveryhard	squareveryhard	squareveryhard	none	none
+_dsr	l23_1_sr2	squareveryhard	squareveryhard	squareveryhard	bombsquare	squareveryhard	none	t:ball_standard
+_dsr	l23_1_sr3	t:ball_standard	none	squareveryhard	squareveryhard	squareveryhard	none	none
+_dlr	l23_1	0	l23_1_ct0	l23_1_ps0	l23_1_bs0	l23_1_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_1	1	X	X	X	X	0	l23_1_sr0	1.00	5	1.00	1.00	1.50	3.60
+_dlr	l23_1	2	X	X	X	X	0	l23_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_1	3	X	X	X	X	0	l23_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_1	4	X	X	X	X	0	l23_1_sr3	1.00	5	1.00	1.00	1.50	3.00
+
+_dbc	l23_2_ct0	0	0	100	100	0	0	0
+_dbp	l23_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l23_2_bs0	square	100	angle	25
+_dsr	l23_2_sr0	none	none	none	none	squareveryhard	squareveryhard	squareveryhard
+_dsr	l23_2_sr1	none	t:ball_standard	squareveryhard	squareveryhard	squareveryhard	bombsquare	squareveryhard
+_dsr	l23_2_sr2	none	none	squareveryhard	bombsquare	squareveryhard	squareveryhard	squareveryhard
+_dsr	l23_2_sr3	t:ball_standard	none	squareveryhard	squareveryhard	squareveryhard	none	none
+_dlr	l23_2	0	l23_2_ct0	l23_2_ps0	l23_2_bs0	l23_2_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_2	1	X	X	X	X	0	l23_2_sr0	1.00	5	1.00	1.00	1.50	3.60
+_dlr	l23_2	2	X	X	X	X	0	l23_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_2	3	X	X	X	X	0	l23_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l23_2	4	X	X	X	X	0	l23_2_sr3	1.00	5	1.00	1.00	1.50	3.00
+
+_dlv3	23	main	clearAll	900	3200	18	4200	16	28725	20	57450	8	3	1	4	14	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l23_0,l23_1,l23_0,l23_0,l23_2,l23_0,l23_1

@@ -1,0 +1,34 @@
+_dbc	lquestpigatablock01_5_0_ct0	0	0	0	100	100	100	0
+_dbc	lquestpigatablock01_5_0_ct1	0	0	0	100	100	100	60
+_dbp	lquestpigatablock01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestpigatablock01_5_0_bs0	square	100	angle	25	icerolling	100
+_dbsv1	lquestpigatablock01_5_0_bs1	square	100	angle	25	rotating	100	icerolling	100	randomizer	100
+_dlr	lquestpigatablock01_5_0	0	lquestpigatablock01_5_0_ct0	lquestpigatablock01_5_0_ps0	lquestpigatablock01_5_0_bs0	lquestpigatablock01_5_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_0	1	lquestpigatablock01_5_0_ct1	lquestpigatablock01_5_0_ps0	lquestpigatablock01_5_0_bs1	lquestpigatablock01_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquestpigatablock01_5_1_sr0	none	none	none	t:ball_standard	none	none	none
+_dsr	lquestpigatablock01_5_1_sr1	none	none	randomizer	pinata	randomizer	none	none
+_dsr	lquestpigatablock01_5_1_sr2	none	t:ball_standard	pinata	plusonepowerup	pinata	t:ball_standard	none
+_dsr	lquestpigatablock01_5_1_sr3	plusonepowerup	pinata	randomizer	pinata	t:ball_standard	pinata	t:ball_standard
+_dsr	lquestpigatablock01_5_1_sr4	pinata	t:ball_standard	pinata	t:ball_standard	pinata	randomizer	pinata
+_dsr	lquestpigatablock01_5_1_sr5	t:ball_standard	pinata	randomizer	pinata	t:ball_standard	pinata	plusonepowerup
+_dsr	lquestpigatablock01_5_1_sr6	none	randomizer	pinata	plusonepowerup	pinata	t:ball_standard	none
+_dsr	lquestpigatablock01_5_1_sr7	none	none	t:ball_standard	pinata	randomizer	none	none
+_dsr	lquestpigatablock01_5_1_sr8	none	none	none	none	none	none	none
+_dlr	lquestpigatablock01_5_1	0	X	X	X	X	0	lquestpigatablock01_5_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	1	X	X	X	X	0	lquestpigatablock01_5_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	2	X	X	X	X	0	lquestpigatablock01_5_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	3	X	X	X	X	0	lquestpigatablock01_5_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	4	X	X	X	X	0	lquestpigatablock01_5_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	5	X	X	X	X	0	lquestpigatablock01_5_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	6	X	X	X	X	0	lquestpigatablock01_5_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	7	X	X	X	X	0	lquestpigatablock01_5_1_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_5_1	8	X	X	X	X	0	lquestpigatablock01_5_1_sr8	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestpigatablock01_5_2_ct0	0	0	100	100	100	100	0
+_dbp	lquestpigatablock01_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestpigatablock01_5_2_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100
+_dlr	lquestpigatablock01_5_2	0	lquestpigatablock01_5_2_ct0	lquestpigatablock01_5_2_ps0	lquestpigatablock01_5_2_bs0	lquestpigatablock01_5_2_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questpigatablock01	pinatas	3028	15140	21	45420	35	75700	43	151400	11	3	1	16	30	4|4|20|0|20|pinata|0.2|0.2|0.5|1|2|4|?|4|6|20|30|?rotating?scatter?angle?|	lquestpigatablock01_5_0,lquestpigatablock01_5_1,lquestpigatablock01_5_2,lquestpigatablock01_5_0,lquestpigatablock01_5_1
+_brec	questpigatablock01_5	canofballs,bouncevision

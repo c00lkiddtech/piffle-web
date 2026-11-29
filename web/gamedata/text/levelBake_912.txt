@@ -1,0 +1,37 @@
+_dbc	l912_0_ct0	0	0	35	100	100	60	0
+_dbp	l912_0_ps0	20	80	75	0	100	85	45
+_dbsv1	l912_0_bs0	square	100	angle	65	plusonepowerup	10	squarehard	60	squareveryhard	60	polymorph	50
+_dbsv1	l912_0_sec0	gem	100	randomizer	15	plusonepowerup	15
+_dlr	l912_0	0	l912_0_ct0	l912_0_ps0	l912_0_bs0	l912_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l912_1_ct0	0	0	70	70	100	100	100
+_dbp	l912_1_ps0	5	100	100	100	100	100	20
+_dbsv1	l912_1_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	l912_1	0	l912_1_ct0	l912_1_ps0	l912_1_bs0	l912_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l912_2_sr0	polymorph:ballcrate	armouredangle:0	armouredsquaretwosides:90	armouredsquareoneside:90	armouredsquaretwosides:0	armouredsquareoneside:0	armouredsquareoneside:90
+_dlr	l912_2	0	X	X	X	X	0	l912_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l912_3_ct0	0	0	0	0	100	100	0
+_dbp	l912_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l912_3_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l912_3_sec0	plusonepowerup	100	iceleftright	100
+_dlr	l912_3	0	l912_3_ct0	l912_3_ps0	l912_3_bs0	l912_3_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l912_4_ct0	0	0	0	0	0	0	100
+_dbp	l912_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l912_4_bs0	square	80	squarehard	40
+_dlr	l912_4	0	l912_4_ct0	l912_4_ps0	l912_4_bs0	l912_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l912_5_ct0	0	0	0	0	100	100	0
+_dbp	l912_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l912_5_bs0	angle	10	plusonepowerup	100
+_dlr	l912_5	0	l912_5_ct0	l912_5_ps0	l912_5_bs0	l912_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l912_6_ct0	0	0	0	100	100	100	100
+_dbp	l912_6_ps0	100	100	100	100	100	100	100
+_dbsv1	l912_6_bs0	iceleftright	100
+_dlr	l912_6	0	l912_6_ct0	l912_6_ps0	l912_6_bs0	l912_6_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dlv3	912	main	gems	3332	16660	21	49980	8	83300	11	166600	15	4	1	29	30	4|4|10|0|15|none|0.2|0.2|0.5|0.5|2|4|?|7|8|2|10|?angle?scatter?anchor?|	l912_0,l912_1,l912_2,l912_3,l912_0,l912_4,l912_5,l912_1,l912_3,l912_1,l912_0,l912_0,l912_1,l912_4,l912_5,l912_1,l912_6,l912_5,l912_1,l912_3,l912_0
+_brec	912	canofballs

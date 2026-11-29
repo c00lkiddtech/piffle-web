@@ -1,0 +1,31 @@
+_dbc	l346_0_ct0	0	0	30	100	100	50	0
+_dbp	l346_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l346_0_bs0	pinata	100	none:knock	100	knock	100
+_dbsv1	l346_0_sec0	pinata	100
+_dlr	l346_0	0	l346_0_ct0	l346_0_ps0	l346_0_bs0	l346_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l346_1_ct0	0	0	100	100	100	100	0
+_dbp	l346_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l346_1_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100	bombhorizontal	100	bombvertical	100
+_dlr	l346_1	0	l346_1_ct0	l346_1_ps0	l346_1_bs0	l346_1_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l346_2_ct0	0	0	0	0	100	100	100
+_dbp	l346_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l346_2_bs0	angle	100	pinata	100
+_dlr	l346_2	0	l346_2_ct0	l346_2_ps0	l346_2_bs0	l346_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l346_3_ct0	0	0	0	100	100	100	0
+_dbp	l346_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l346_3_bs0	square	20	bombsquare	100	none:knock	100	knock	100
+_dbsv1	l346_3_sec0	bombsquare	100
+_dlr	l346_3	0	l346_3_ct0	l346_3_ps0	l346_3_bs0	l346_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l346_4_ct0	0	0	0	0	100	100	100
+_dbp	l346_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l346_4_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l346_4	0	l346_4_ct0	l346_4_ps0	l346_4_bs0	l346_4_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l346_5_sr0	plusonepowerup	iceleftright	randomizer	icerolling	plusonepowerup	iceleftright	iceleftright
+_dlr	l346_5	0	X	X	X	X	0	l346_5_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	346	main	clearAll	4500	17500	20	39500	8	61550	11	123100	8	3	1	16	10	4|4|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l346_0,l346_1,l346_2,l346_1,l346_3,l346_1,l346_4,l346_4,l346_3,l346_3,l346_5,l346_1,l346_1,l346_1,l346_2,l346_1,l346_2,l346_0,l346_4,l346_1

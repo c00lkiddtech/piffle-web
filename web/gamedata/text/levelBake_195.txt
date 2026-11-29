@@ -1,0 +1,29 @@
+_dbc	l195_0_ct0	0	0	0	0	100	100	100
+_dbp	l195_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l195_0_bs0	square	60	ballcrate	70	plusonepowerup	60	polymorph	100
+_dbsv1	l195_0_sec0	ballcrate	75	squareveryhard	85	plusonepowerup	35
+_dlr	l195_0	0	l195_0_ct0	l195_0_ps0	l195_0_bs0	l195_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l195_1_ct0	0	0	0	0	0	0	100
+_dbp	l195_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l195_1_bs0	square	80	squarehard	40
+_dlr	l195_1	0	l195_1_ct0	l195_1_ps0	l195_1_bs0	l195_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l195_2_ct0	0	0	0	0	100	50	100
+_dbp	l195_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l195_2_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	l195_2_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	l195_2	0	l195_2_ct0	l195_2_ps0	l195_2_bs0	l195_2_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l195_3_ct0	0	0	0	0	100	0	0
+_dbp	l195_3_ps0	60	100	100	80	100	100	100
+_dbsv1	l195_3_bs0	square	100
+_dlr	l195_3	0	l195_3_ct0	l195_3_ps0	l195_3_bs0	l195_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l195_4_ct0	0	0	0	0	100	0	0
+_dbp	l195_4_ps0	100	100	80	100	100	100	80
+_dbsv1	l195_4_bs0	square	100
+_dlr	l195_4	0	l195_4_ct0	l195_4_ps0	l195_4_bs0	l195_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	195	main	clearAll	5500	16000	20	27000	8	90400	11	180800	11	3	1	16	10	4|4|10|0|0|none|0.2|0.2|0.8000001|1|2|4|?|1|3|5|10|?|	l195_0,l195_1,l195_2,l195_1,l195_0,l195_1,l195_2,l195_3,l195_0,l195_4,l195_2,l195_1,l195_2,l195_1,l195_0,l195_1,l195_1,l195_2,l195_1,l195_1,l195_1
+_hdlv	195

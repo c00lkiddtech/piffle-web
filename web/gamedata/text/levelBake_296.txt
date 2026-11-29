@@ -1,0 +1,19 @@
+_dbc	l296_0_ct0	0	0	100	100	25	0	0
+_dbp	l296_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l296_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100
+_dlr	l296_0	0	l296_0_ct0	l296_0_ps0	l296_0_bs0	l296_0_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l296_1_ct0	0	0	0	0	100	50	100
+_dbp	l296_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l296_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	l296_1_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	l296_1	0	l296_1_ct0	l296_1_ps0	l296_1_bs0	l296_1_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l296_2_ct0	0	0	0	100	30	75	65
+_dbc	l296_2_ct1	0	0	0	50	100	80	60
+_dbp	l296_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l296_2_bs0	square	100	angle	25
+_dlr	l296_2	0	l296_2_ct0	l296_2_ps0	l296_2_bs0	l296_2_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l296_2	1	l296_2_ct1	l296_2_ps0	l296_2_bs0	l296_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	296	main	clearAll	3500	13500	16	19500	35	32450	43	64900	10	3	1	14	25	4|4|0|40|0|none|0.2|0.2|0.5|0.5|5|6|?jelly?iceLeftRight?armouredAngle?|1|3|5|10|?|	l296_0,l296_1,l296_2,l296_1,l296_1,l296_0,l296_1,l296_1,l296_0,l296_1,l296_2,l296_0,l296_1,l296_0

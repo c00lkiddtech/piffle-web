@@ -1,0 +1,33 @@
+_dbc	lhalloween03_5_0_ct0	0	0	100	100	100	100	0
+_dbp	lhalloween03_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_5_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	lhalloween03_5_0	0	lhalloween03_5_0_ct0	lhalloween03_5_0_ps0	lhalloween03_5_0_bs0	lhalloween03_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_5_1_ct0	0	0	35	100	100	45	0
+_dbp	lhalloween03_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_5_1_bs0	square	100	angle	70	hermit	100
+_dbsv1	lhalloween03_5_1_sec0	pinata	100
+_dlr	lhalloween03_5_1	0	lhalloween03_5_1_ct0	lhalloween03_5_1_ps0	lhalloween03_5_1_bs0	lhalloween03_5_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_5_2_ct0	0	0	70	50	100	100	0
+_dbp	lhalloween03_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_5_2_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	lhalloween03_5_2_sec0	pinata	100
+_dlr	lhalloween03_5_2	0	lhalloween03_5_2_ct0	lhalloween03_5_2_ps0	lhalloween03_5_2_bs0	lhalloween03_5_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_5_3_ct0	0	0	0	50	100	80	60
+_dbp	lhalloween03_5_3_ps0	0	100	100	100	100	100	0
+_dbsv1	lhalloween03_5_3_bs0	scatter	100	plusonepowerup	100
+_dlr	lhalloween03_5_3	0	lhalloween03_5_3_ct0	lhalloween03_5_3_ps0	lhalloween03_5_3_bs0	lhalloween03_5_3_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_5_4_ct0	0	0	30	95	100	50	20
+_dbp	lhalloween03_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_5_4_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	lhalloween03_5_4	0	lhalloween03_5_4_ct0	lhalloween03_5_4_ps0	lhalloween03_5_4_bs0	lhalloween03_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_5_5_ct0	0	0	70	70	100	100	100
+_dbp	lhalloween03_5_5_ps0	5	100	100	100	100	100	20
+_dbsv1	lhalloween03_5_5_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	lhalloween03_5_5	0	lhalloween03_5_5_ct0	lhalloween03_5_5_ps0	lhalloween03_5_5_bs0	lhalloween03_5_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	halloween03	pinatas	3643	18215	24	54645	8	91075	11	182150	14	3	1	23	42	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|3|6|10|15|?pinata?pinata?pineapple?|	lhalloween03_5_0,lhalloween03_5_0,lhalloween03_5_1,lhalloween03_5_2,lhalloween03_5_3,lhalloween03_5_0,lhalloween03_5_1,lhalloween03_5_3,lhalloween03_5_2,lhalloween03_5_4,lhalloween03_5_2,lhalloween03_5_1,lhalloween03_5_0,lhalloween03_5_2,lhalloween03_5_4,lhalloween03_5_5,lhalloween03_5_1,lhalloween03_5_0,lhalloween03_5_1,lhalloween03_5_5,lhalloween03_5_2,lhalloween03_5_0,lhalloween03_5_0,lhalloween03_5_0

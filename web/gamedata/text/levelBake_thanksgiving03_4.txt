@@ -1,0 +1,15 @@
+_dbc	lthanksgiving03_4_0_ct0	0	0	100	100	100	100	0
+_dbc	lthanksgiving03_4_0_ct1	0	0	0	0	100	0	0
+_dbp	lthanksgiving03_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lthanksgiving03_4_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	lthanksgiving03_4_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	lthanksgiving03_4_0	0	lthanksgiving03_4_0_ct0	lthanksgiving03_4_0_ps0	lthanksgiving03_4_0_bs0	lthanksgiving03_4_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lthanksgiving03_4_0	1	lthanksgiving03_4_0_ct1	lthanksgiving03_4_0_ps0	lthanksgiving03_4_0_bs1	lthanksgiving03_4_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lthanksgiving03_4_1_ct0	0	0	0	100	100	0	0
+_dbp	lthanksgiving03_4_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lthanksgiving03_4_1_bs0	squarehard	100	squareveryhard	100	iceleftright	100
+_dlr	lthanksgiving03_4_1	0	lthanksgiving03_4_1_ct0	lthanksgiving03_4_1_ps0	lthanksgiving03_4_1_bs0	lthanksgiving03_4_1_sec07	0.00	none	1.00	5	1.00	1.00	2.00	2.70
+
+_dlv3	4	thanksgiving03	clearAll	4265	21325	20	63975	8	106625	11	213250	15	3	1	38	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lthanksgiving03_4_0,lthanksgiving03_4_1,lthanksgiving03_4_0,lthanksgiving03_4_1,lthanksgiving03_4_1,lthanksgiving03_4_0,lthanksgiving03_4_1,lthanksgiving03_4_0,lthanksgiving03_4_0,lthanksgiving03_4_0,lthanksgiving03_4_1,lthanksgiving03_4_1,lthanksgiving03_4_0
+_brec	thanksgiving03_4	superpiffle,canofballs

@@ -1,0 +1,26 @@
+_dbc	l450_0_ct0	0	0	30	95	100	0	0
+_dbp	l450_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l450_0_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	l450_0	0	l450_0_ct0	l450_0_ps0	l450_0_bs0	l450_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l450_1_ct0	0	0	55	65	90	80	0
+_dbp	l450_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l450_1_bs0	angle	50	bombsquare	60	shelled	100
+_dlr	l450_1	0	l450_1_ct0	l450_1_ps0	l450_1_bs0	l450_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l450_2_ct0	0	0	100	100	0	0	0
+_dbp	l450_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l450_2_bs0	square	100	angle	25	ooze	100
+_dlr	l450_2	0	l450_2_ct0	l450_2_ps0	l450_2_bs0	l450_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l450_3_ct0	0	0	0	0	100	100	0
+_dbp	l450_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l450_3_bs0	square	80	squarehard	40	ooze	100	armouredsquaretwosides	100	polymorph:none	100	jelly	100
+_dlr	l450_3	0	l450_3_ct0	l450_3_ps0	l450_3_bs0	l450_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l450_4_ct0	0	0	30	95	100	50	20
+_dbp	l450_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l450_4_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	l450_4	0	l450_4_ct0	l450_4_ps0	l450_4_bs0	l450_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	450	main	clearAll	1858	9290	17	27870	8	46450	11	92900	12	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l450_0,l450_0,l450_1,l450_2,l450_1,l450_1,l450_2,l450_0,l450_1,l450_3,l450_1,l450_0,l450_3,l450_1,l450_4,l450_1,l450_3,l450_0

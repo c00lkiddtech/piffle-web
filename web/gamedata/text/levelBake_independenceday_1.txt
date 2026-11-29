@@ -1,0 +1,13 @@
+_dsr	lindependenceday_1_0_sr0	bombvertical	bombhorizontal	bombvertical	bombhorizontal	bombvertical	bombhorizontal	bombvertical
+_dsr	lindependenceday_1_0_sr1	iceleftright	iceleftright	iceleftright	iceleftright	iceleftright	iceleftright	iceleftright
+_dsr	lindependenceday_1_0_sr2	bombhorizontal	bombvertical	bombhorizontal	bombvertical	bombhorizontal	bombvertical	bombhorizontal
+_dsr	lindependenceday_1_0_sr3	plusonepowerup	squareveryhard	plusonepowerup	iceleftright	iceleftright	iceleftright	iceleftright
+_dsr	lindependenceday_1_0_sr4	squareveryhard	plusonepowerup	squareveryhard	bombvertical	bombhorizontal	bombvertical	bombhorizontal
+_dlr	lindependenceday_1_0	0	X	X	X	X	0	lindependenceday_1_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_1_0	1	X	X	X	X	0	lindependenceday_1_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_1_0	2	X	X	X	X	0	lindependenceday_1_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_1_0	3	X	X	X	X	0	lindependenceday_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_1_0	4	X	X	X	X	0	lindependenceday_1_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lindependenceday_1_0	5	X	X	X	X	0	lindependenceday_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	independenceday	clearAll	634	3170	6	9510	8	15850	11	31700	12	6	1	13	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lindependenceday_1_0

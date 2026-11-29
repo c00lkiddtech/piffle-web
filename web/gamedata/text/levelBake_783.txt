@@ -1,0 +1,32 @@
+_dbc	l783_0_ct0	0	0	0	100	100	0	0
+_dbc	l783_0_ct1	0	0	0	100	100	100	0
+_dbp	l783_0_ps0	100	100	100	100	0	0	0
+_dbp	l783_0_ps1	100	100	100	100	100	100	100
+_dbsv1	l783_0_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	20	armouredsquaretwosides	100	polymorph:none	100
+_dbsv1	l783_0_bs1	bombsquare	100	bombhorizontal	100	bombvertical	100	plusonepowerup	100	pinata	100	polymorph:none	100
+_dlr	l783_0	0	l783_0_ct0	l783_0_ps0	l783_0_bs0	l783_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l783_0	1	l783_0_ct1	l783_0_ps1	l783_0_bs1	l783_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l783_1_ct0	0	0	0	100	30	75	0
+_dbc	l783_1_ct1	0	0	0	50	100	0	0
+_dbp	l783_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l783_1_bs0	square	100	angle	25	scatter	100	rotating	100	pinata	100
+_dbsv1	l783_1_bs1	square	100	angle	25
+_dsr	l783_1_sr0	polymorph:scatter	bombsquare	none	polymorph:pinata	none	plusonepowerup	polymorph:bombsquare
+_dlr	l783_1	0	X	X	X	X	0	l783_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l783_1	1	l783_1_ct0	l783_1_ps0	l783_1_bs0	l783_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l783_1	2	l783_1_ct1	l783_1_ps0	l783_1_bs1	l783_1_sec08	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l783_2_ct0	0	0	70	50	100	100	0
+_dbp	l783_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l783_2_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	l783_2_sec0	pinata	100
+_dlr	l783_2	0	l783_2_ct0	l783_2_ps0	l783_2_bs0	l783_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l783_3_ct0	0	0	0	100	100	100	100
+_dbp	l783_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l783_3_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	l783_3	0	l783_3_ct0	l783_3_ps0	l783_3_bs0	l783_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	783	main	pinatas	50000	100000	37	193000	8	173475	11	346950	16	4	1	25	66	4|4|10|0|10|pinata|0.3|0.3|0.1|0.1|2|4|?|4|5|10|16|?pinata?shelled?randomizer?|	l783_0,l783_0,l783_0,l783_0,l783_1,l783_0,l783_2,l783_3,l783_0,l783_2,l783_0,l783_0,l783_2,l783_3,l783_0,l783_0,l783_0,l783_0,l783_0,l783_3,l783_1
+_brec	783	bouncevision

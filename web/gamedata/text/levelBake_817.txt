@@ -1,0 +1,21 @@
+_dbc	l817_0_ct0	0	0	100	35	0	0	0
+_dbp	l817_0_ps0	80	80	80	100	100	0	0
+_dbsv1	l817_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	l817_0	0	l817_0_ct0	l817_0_ps0	l817_0_bs0	l817_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l817_1_ct0	0	0	35	100	100	25	0
+_dbp	l817_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l817_1_bs0	square	100	angle	85	painting	30	anchor	45
+_dlr	l817_1	0	l817_1_ct0	l817_1_ps0	l817_1_bs0	l817_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l817_2_ct0	0	0	0	100	100	100	0
+_dbp	l817_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l817_2_bs0	angle	55	plusonepowerup	80	square	100	squarehard	65	squareveryhard	65
+_dlr	l817_2	0	l817_2_ct0	l817_2_ps0	l817_2_bs0	l817_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l817_3_ct0	0	0	0	100	100	100	0
+_dbp	l817_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l817_3_bs0	angle	65	plusonepowerup	35	square	100	squarehard	65	painting	100
+_dlr	l817_3	0	l817_3_ct0	l817_3_ps0	l817_3_bs0	l817_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	817	main	painting	3159	15795	18	47385	8	78975	11	157950	20	3	1	40	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l817_0,l817_1,l817_2,l817_1,l817_0,l817_1,l817_3,l817_0,l817_1,l817_0,l817_1,l817_0,l817_1,l817_0,l817_3,l817_1,l817_2,l817_3

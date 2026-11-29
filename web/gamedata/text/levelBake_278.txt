@@ -1,0 +1,11 @@
+_dbc	l278_0_ct0	0	0	100	50	100	0	0
+_dbp	l278_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l278_0_bs0	bombvertical	100	jelly	100
+_dlr	l278_0	0	l278_0_ct0	l278_0_ps0	l278_0_bs0	l278_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l278_1_ct0	0	0	0	0	100	100	100
+_dbp	l278_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l278_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l278_1	0	l278_1_ct0	l278_1_ps0	l278_1_bs0	l278_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	278	main	pineapples	2500	6500	8	9500	35	17775	43	35550	13	3	1	14	11	0|0|0|0|50|none|0.2|0|0.5|0.5|2|4|?|6|8|5|10|?jelly?ooze?pineapple?|	l278_0,l278_1,l278_0,l278_0,l278_1,l278_1,l278_0,l278_1

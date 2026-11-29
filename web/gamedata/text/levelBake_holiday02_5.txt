@@ -1,0 +1,22 @@
+_dbc	lholiday02_5_0_ct0	0	0	0	100	0	0	0
+_dbp	lholiday02_5_0_ps0	100	100	100	100	100	0	100
+_dbsv1	lholiday02_5_0_bs0	square	100
+_dlr	lholiday02_5_0	0	lholiday02_5_0_ct0	lholiday02_5_0_ps0	lholiday02_5_0_bs0	lholiday02_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lholiday02_5_1_ct0	0	0	0	50	100	80	60
+_dbp	lholiday02_5_1_ps0	0	100	100	100	100	100	0
+_dbsv1	lholiday02_5_1_bs0	scatter	100	plusonepowerup	100
+_dlr	lholiday02_5_1	0	lholiday02_5_1_ct0	lholiday02_5_1_ps0	lholiday02_5_1_bs0	lholiday02_5_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lholiday02_5_2_ct0	0	0	0	0	100	100	100
+_dbp	lholiday02_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lholiday02_5_2_bs0	angle	100	scatter	100
+_dlr	lholiday02_5_2	0	lholiday02_5_2_ct0	lholiday02_5_2_ps0	lholiday02_5_2_bs0	lholiday02_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lholiday02_5_3_ct0	0	0	0	40	100	80	75
+_dbp	lholiday02_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lholiday02_5_3_bs0	square	25	angle	25	boulderrolling	100	plusonepowerup	10	squareveryhard	60
+_dlr	lholiday02_5_3	0	lholiday02_5_3_ct0	lholiday02_5_3_ps0	lholiday02_5_3_bs0	lholiday02_5_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	holiday02	pinatas	4021	20105	25	60315	8	100525	11	201050	12	3	1	23	26	4|4|0|10|10|none|0.2|0.2|0.5|0.5|3|5|?pinata?randomizer?anchor?|3|5|12|20|?pinata?anchor?scatter?|	lholiday02_5_0,lholiday02_5_1,lholiday02_5_1,lholiday02_5_2,lholiday02_5_3,lholiday02_5_1,lholiday02_5_1,lholiday02_5_2,lholiday02_5_3,lholiday02_5_1,lholiday02_5_2,lholiday02_5_3,lholiday02_5_1,lholiday02_5_0,lholiday02_5_1,lholiday02_5_1,lholiday02_5_0,lholiday02_5_3,lholiday02_5_2,lholiday02_5_1,lholiday02_5_2,lholiday02_5_3,lholiday02_5_2,lholiday02_5_2,lholiday02_5_0
+_brec	holiday02_5	superpiffle,bouncevision

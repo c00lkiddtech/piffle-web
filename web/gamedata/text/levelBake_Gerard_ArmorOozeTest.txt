@@ -1,0 +1,39 @@
+_dsr	lGerard_ArmorOozeTest_0_sr0	none	none	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredsquaretwosides
+_dsr	lGerard_ArmorOozeTest_0_sr1	none	none	none	none	armouredsquareoneside:0	ooze	armouredsquareoneside:270
+_dsr	lGerard_ArmorOozeTest_0_sr2	none	none	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredsquareoneside:90
+_dlr	lGerard_ArmorOozeTest_0	0	X	X	X	X	0	lGerard_ArmorOozeTest_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_0	1	X	X	X	X	0	lGerard_ArmorOozeTest_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_0	2	X	X	X	X	0	lGerard_ArmorOozeTest_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lGerard_ArmorOozeTest_1_sr0	none	t:ball_gold	none	t:ball_gold	none	t:ball_gold	none
+_dlr	lGerard_ArmorOozeTest_1	0	X	X	X	X	0	lGerard_ArmorOozeTest_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lGerard_ArmorOozeTest_2_sr0	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredangle:0	none	none
+_dsr	lGerard_ArmorOozeTest_2_sr1	none	none	armouredsquareoneside:90	ooze	armouredsquareoneside:180	none	none
+_dsr	lGerard_ArmorOozeTest_2_sr2	none	none	armouredsquareoneside:0	armouredsquareoneside:0	armouredsquareoneside:0	none	none
+_dlr	lGerard_ArmorOozeTest_2	0	X	X	X	X	0	lGerard_ArmorOozeTest_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_2	1	X	X	X	X	0	lGerard_ArmorOozeTest_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_2	2	X	X	X	X	0	lGerard_ArmorOozeTest_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lGerard_ArmorOozeTest_3_sr0	armouredsquareoneside:180	armouredsquareoneside:180	armouredangle:0	none	none	none	none
+_dsr	lGerard_ArmorOozeTest_3_sr1	ooze	ooze	plusonepowerup	none	none	none	none
+_dsr	lGerard_ArmorOozeTest_3_sr2	armouredsquareoneside:180	armouredangle:90	none	none	none	none	none
+_dlr	lGerard_ArmorOozeTest_3	0	X	X	X	X	0	lGerard_ArmorOozeTest_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_3	1	X	X	X	X	0	lGerard_ArmorOozeTest_3_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_3	2	X	X	X	X	0	lGerard_ArmorOozeTest_3_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lGerard_ArmorOozeTest_4_sr0	none	none	none	none	armouredangle:270	armouredsquareoneside:180	armouredsquareoneside:180
+_dsr	lGerard_ArmorOozeTest_4_sr1	none	none	none	none	randomizer	ooze	ooze
+_dsr	lGerard_ArmorOozeTest_4_sr2	none	none	none	none	none	armouredangle:180	armouredsquareoneside:180
+_dlr	lGerard_ArmorOozeTest_4	0	X	X	X	X	0	lGerard_ArmorOozeTest_4_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_4	1	X	X	X	X	0	lGerard_ArmorOozeTest_4_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_4	2	X	X	X	X	0	lGerard_ArmorOozeTest_4_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lGerard_ArmorOozeTest_5_sr0	none	none	armouredangle:270	squareveryhard	armouredangle:0	none	none
+_dsr	lGerard_ArmorOozeTest_5_sr1	none	none	randomizer	ooze	randomizer	none	none
+_dsr	lGerard_ArmorOozeTest_5_sr2	none	none	armouredangle:180	squareveryhard	armouredangle:90	none	none
+_dlr	lGerard_ArmorOozeTest_5	0	X	X	X	X	0	lGerard_ArmorOozeTest_5_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_5	1	X	X	X	X	0	lGerard_ArmorOozeTest_5_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lGerard_ArmorOozeTest_5	2	X	X	X	X	0	lGerard_ArmorOozeTest_5_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	ArmorOozeTest	Gerard	clearAll	912	4560	21	13680	8	22800	11	45600	8	3	1	6	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lGerard_ArmorOozeTest_0,lGerard_ArmorOozeTest_1,lGerard_ArmorOozeTest_2,lGerard_ArmorOozeTest_3,lGerard_ArmorOozeTest_1,lGerard_ArmorOozeTest_2,lGerard_ArmorOozeTest_1,lGerard_ArmorOozeTest_4,lGerard_ArmorOozeTest_5

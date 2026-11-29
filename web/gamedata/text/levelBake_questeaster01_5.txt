@@ -1,0 +1,6 @@
+_dbc	lquesteaster01_5_0_ct0	20	100	15	0	0	0	0
+_dbp	lquesteaster01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquesteaster01_5_0_bs0	square	45	angle	25	goldballcrate	10	rotating	60	bombsquare	100	bombvertical	100	iceleftright	45	boulderrolling	45	icerolling	45	ooze	10	armouredsquareoneside	45	armouredsquaretwosides	50	shelled	60	bombhorizontal	100
+_dlr	lquesteaster01_5_0	0	lquesteaster01_5_0_ct0	lquesteaster01_5_0_ps0	lquesteaster01_5_0_bs0	lquesteaster01_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questeaster01	pineapples	1073	5365	27	16095	8	26825	11	53650	10	3	1	27	10	3|3|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|7|12|10|30|?pineapple?iceLeftRight?shelled?|	lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0,lquesteaster01_5_0

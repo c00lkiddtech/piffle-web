@@ -1,0 +1,30 @@
+_dbc	ldiscoparty12_3_0_ct0	0	0	0	100	100	0	0
+_dbp	ldiscoparty12_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty12_3_0_bs0	square	100	angle	25	scatter	100	hermit	100
+_dbsv1	ldiscoparty12_3_0_sec0	scatter	100
+_dlr	ldiscoparty12_3_0	0	ldiscoparty12_3_0_ct0	ldiscoparty12_3_0_ps0	ldiscoparty12_3_0_bs0	ldiscoparty12_3_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty12_3_1_ct0	0	0	0	0	100	0	0
+_dbp	ldiscoparty12_3_1_ps0	60	100	100	80	100	100	100
+_dbsv1	ldiscoparty12_3_1_bs0	square	100
+_dlr	ldiscoparty12_3_1	0	ldiscoparty12_3_1_ct0	ldiscoparty12_3_1_ps0	ldiscoparty12_3_1_bs0	ldiscoparty12_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty12_3_2_ct0	0	0	0	0	100	100	100
+_dbp	ldiscoparty12_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty12_3_2_bs0	angle	100	scatter	100
+_dlr	ldiscoparty12_3_2	0	ldiscoparty12_3_2_ct0	ldiscoparty12_3_2_ps0	ldiscoparty12_3_2_bs0	ldiscoparty12_3_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty12_3_3_ct0	0	0	0	100	100	100	80
+_dbc	ldiscoparty12_3_3_ct1	0	0	0	0	100	0	0
+_dbp	ldiscoparty12_3_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty12_3_3_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	ldiscoparty12_3_3_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	ldiscoparty12_3_3	0	ldiscoparty12_3_3_ct0	ldiscoparty12_3_3_ps0	ldiscoparty12_3_3_bs0	ldiscoparty12_3_3_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ldiscoparty12_3_3	1	ldiscoparty12_3_3_ct1	ldiscoparty12_3_3_ps0	ldiscoparty12_3_3_bs1	ldiscoparty12_3_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty12_3_4_ct0	0	0	100	100	0	0	0
+_dbp	ldiscoparty12_3_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty12_3_4_bs0	square	100	angle	25	ooze	100
+_dlr	ldiscoparty12_3_4	0	ldiscoparty12_3_4_ct0	ldiscoparty12_3_4_ps0	ldiscoparty12_3_4_bs0	ldiscoparty12_3_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	discoparty12	clearAll	2323	11615	33	34845	8	58075	11	116150	10	3	1	12	10	4|4|10|0|10|ooze|0.3|0.6|0.7|0.8000001|2|4|?|2|4|10|13|?hermit?scatter?ooze?|	ldiscoparty12_3_0,ldiscoparty12_3_1,ldiscoparty12_3_2,ldiscoparty12_3_2,ldiscoparty12_3_0,ldiscoparty12_3_0,ldiscoparty12_3_3,ldiscoparty12_3_2,ldiscoparty12_3_4,ldiscoparty12_3_0,ldiscoparty12_3_2,ldiscoparty12_3_0,ldiscoparty12_3_3,ldiscoparty12_3_3,ldiscoparty12_3_0,ldiscoparty12_3_0,ldiscoparty12_3_3,ldiscoparty12_3_4,ldiscoparty12_3_0,ldiscoparty12_3_3,ldiscoparty12_3_0,ldiscoparty12_3_4,ldiscoparty12_3_3,ldiscoparty12_3_0,ldiscoparty12_3_4,ldiscoparty12_3_0,ldiscoparty12_3_0,ldiscoparty12_3_4

@@ -1,0 +1,13 @@
+_dbc	lquestgenericlobster_3_0_ct0	0	0	0	100	100	100	0
+_dbp	lquestgenericlobster_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericlobster_3_0_bs0	square	100	boulderrolling	100	icerolling	100
+_dlr	lquestgenericlobster_3_0	0	lquestgenericlobster_3_0_ct0	lquestgenericlobster_3_0_ps0	lquestgenericlobster_3_0_bs0	lquestgenericlobster_3_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericlobster_3_1_ct0	0	0	100	100	100	0	0
+_dbp	lquestgenericlobster_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericlobster_3_1_bs0	square	100	angle	25	hermit	95	plusonepowerup	30
+_dbsv1	lquestgenericlobster_3_1_sec0	pineapple	100
+_dlr	lquestgenericlobster_3_1	0	lquestgenericlobster_3_1_ct0	lquestgenericlobster_3_1_ps0	lquestgenericlobster_3_1_bs0	lquestgenericlobster_3_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	questgenericlobster	pineapples	1191	5955	16	17865	8	29775	11	59550	10	3	1	12	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericlobster_3_0,lquestgenericlobster_3_1,lquestgenericlobster_3_0,lquestgenericlobster_3_1,lquestgenericlobster_3_1,lquestgenericlobster_3_0,lquestgenericlobster_3_0,lquestgenericlobster_3_1,lquestgenericlobster_3_0,lquestgenericlobster_3_0,lquestgenericlobster_3_1,lquestgenericlobster_3_1,lquestgenericlobster_3_0,lquestgenericlobster_3_1,lquestgenericlobster_3_0,lquestgenericlobster_3_0
+_brec	questgenericlobster_3	canofballs

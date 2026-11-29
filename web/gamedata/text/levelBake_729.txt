@@ -1,0 +1,26 @@
+_dbc	l729_0_ct0	0	0	0	0	0	100	100
+_dbp	l729_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l729_0_bs0	square	100	angle	25	ballcrate	100	plusonepowerup	100	polymorph	100
+_dbsv1	l729_0_sec0	ballcrate	100	plusonepowerup	100
+_dlr	l729_0	0	l729_0_ct0	l729_0_ps0	l729_0_bs0	l729_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l729_1_ct0	0	0	0	35	100	100	60
+_dbp	l729_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l729_1_bs0	angle	65	rotating	100	direction	40
+_dlr	l729_1	0	l729_1_ct0	l729_1_ps0	l729_1_bs0	l729_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l729_2_ct0	0	0	60	85	75	25	0
+_dbp	l729_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l729_2_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l729_2	0	l729_2_ct0	l729_2_ps0	l729_2_bs0	l729_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l729_3_ct0	0	0	0	35	100	100	0
+_dbp	l729_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l729_3_bs0	square	100	angle	25	bombsquare	100	randomizer	55	iceleftright	100
+_dlr	l729_3	0	l729_3_ct0	l729_3_ps0	l729_3_bs0	l729_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l729_4_sr0	polymorph:ballcrate	armouredangle:0	armouredsquaretwosides:90	armouredsquareoneside:90	armouredsquaretwosides:0	armouredsquareoneside:0	armouredsquareoneside:90
+_dlr	l729_4	0	X	X	X	X	0	l729_4_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	729	main	clearAll	2355	11775	21	35325	8	58875	11	117750	11	3	1	22	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l729_0,l729_1,l729_2,l729_1,l729_0,l729_2,l729_1,l729_3,l729_2,l729_0,l729_1,l729_2,l729_3,l729_4,l729_1,l729_2,l729_1,l729_2,l729_1,l729_3,l729_0
+_brec	729	canofballs

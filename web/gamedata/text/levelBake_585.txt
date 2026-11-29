@@ -1,0 +1,19 @@
+_dbc	l585_0_ct0	0	0	0	0	100	100	100
+_dbp	l585_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l585_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l585_0	0	l585_0_ct0	l585_0_ps0	l585_0_bs0	l585_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l585_1_ct0	0	0	0	100	100	0	0
+_dbp	l585_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l585_1_bs0	angle	100	bombvertical	100
+_dlr	l585_1	0	l585_1_ct0	l585_1_ps0	l585_1_bs0	l585_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l585_2_ct0	0	0	100	100	100	100	0
+_dbc	l585_2_ct1	0	0	0	0	100	0	0
+_dbp	l585_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l585_2_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l585_2_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l585_2	0	l585_2_ct0	l585_2_ps0	l585_2_bs0	l585_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l585_2	1	l585_2_ct1	l585_2_ps0	l585_2_bs1	l585_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	585	main	clearAll	2276	11380	18	34140	8	56900	11	113800	9	3	1	17	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l585_0,l585_1,l585_0,l585_2,l585_0,l585_1,l585_0,l585_2,l585_0,l585_1,l585_0,l585_0,l585_1,l585_0,l585_2

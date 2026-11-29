@@ -1,0 +1,16 @@
+_dbc	l235_0_ct0	0	0	0	100	100	50	0
+_dbp	l235_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l235_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l235_0	0	l235_0_ct0	l235_0_ps0	l235_0_bs0	l235_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l235_1_sr0	angle:270	none	iceleftright	none	none	none	none
+_dsr	l235_1_sr1	iceleftright	square	angle:0	none	iceleftright	none	none
+_dsr	l235_1_sr2	square	square	square	none	none	none	iceleftright
+_dsr	l235_1_sr3	square	iceleftright	angle:0	none	iceleftright	none	none
+_dlr	l235_1	0	X	X	X	X	0	l235_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l235_1	1	X	X	X	X	0	l235_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l235_1	2	X	X	X	X	0	l235_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l235_1	3	X	X	X	X	0	l235_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	235	main	clearAll	3500	8500	16	13500	15	26425	18	52850	9	3	1	15	19	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l235_0,l235_0,l235_0,l235_0,l235_0,l235_1,l235_0,l235_0,l235_1,l235_0
+_brec	235	canofballs

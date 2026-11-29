@@ -1,0 +1,27 @@
+_dsr	lquestjellyblock01_4_0_sr0	none	none	armouredangle:270	jelly:armouredsquareoneside	armouredangle:0	none	none
+_dsr	lquestjellyblock01_4_0_sr1	none	bombhorizontal	jelly:armouredsquareoneside:90	bombsquare	jelly:pinata:270	none	t:ball_standard
+_dsr	lquestjellyblock01_4_0_sr2	none	none	armouredangle:180	jelly:ballcrate	armouredangle:90	none	none
+_dlr	lquestjellyblock01_4_0	0	X	X	X	X	0	lquestjellyblock01_4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_0	1	X	X	X	X	0	lquestjellyblock01_4_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_0	2	X	X	X	X	0	lquestjellyblock01_4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquestjellyblock01_4_1_sr0	t:ball_standard	none	none	none	armouredangle:270	jelly:armouredsquareoneside:180	armouredangle:0
+_dsr	lquestjellyblock01_4_1_sr1	armouredangle:270	jelly:pinata:270	armouredangle:0	t:ball_standard	jelly:armouredsquareoneside:90	bombsquare	jelly:pinata:270
+_dsr	lquestjellyblock01_4_1_sr2	jelly:pinata:90	bombsquare	jelly:armouredsquareoneside:270	none	armouredangle:180	jelly:armouredsquareoneside:0	armouredangle:90
+_dsr	lquestjellyblock01_4_1_sr3	armouredangle:180	jelly:ballcrate	armouredangle:90	iceleftright	none	bombvertical	none
+_dsr	lquestjellyblock01_4_1_sr4	none	bombvertical	none	none	none	none	t:ball_standard
+_dlr	lquestjellyblock01_4_1	0	X	X	X	X	0	lquestjellyblock01_4_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_1	1	X	X	X	X	0	lquestjellyblock01_4_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_1	2	X	X	X	X	0	lquestjellyblock01_4_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_1	3	X	X	X	X	0	lquestjellyblock01_4_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_1	4	X	X	X	X	0	lquestjellyblock01_4_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquestjellyblock01_4_2_sr0	jelly:pinata:270	armouredsquareoneside:180	jelly:armouredangle:0	iceleftright	none	iceleftright	none
+_dsr	lquestjellyblock01_4_2_sr1	armouredsquareoneside:90	bombsquare	armouredsquareoneside:270	bombhorizontal	none	none	none
+_dsr	lquestjellyblock01_4_2_sr2	jelly:ballcrate	armouredsquareoneside:0	jelly:armouredangle:90	none	none	none	t:ball_standard
+_dlr	lquestjellyblock01_4_2	0	X	X	X	X	0	lquestjellyblock01_4_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_2	1	X	X	X	X	0	lquestjellyblock01_4_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_4_2	2	X	X	X	X	0	lquestjellyblock01_4_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questjellyblock01	pinatas	1100	6000	11	16000	8	28725	11	57450	9	3	1	13	5	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestjellyblock01_4_0,lquestjellyblock01_4_1,lquestjellyblock01_4_2
+_brec	questjellyblock01_4	bouncevision,superpiffle

@@ -1,0 +1,30 @@
+_dbc	ldailychallenge_15_0_ct0	0	0	0	0	65	100	100
+_dbp	ldailychallenge_15_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_15_0_bs0	square	100	randomizer	100	pinata	100	squarehard	100	squareveryhard	100
+_dlr	ldailychallenge_15_0	0	ldailychallenge_15_0_ct0	ldailychallenge_15_0_ps0	ldailychallenge_15_0_bs0	ldailychallenge_15_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_15_1_ct0	0	0	100	100	100	100	0
+_dbp	ldailychallenge_15_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_15_1_bs0	iceleftright	100	plusonepowerup	100
+_dlr	ldailychallenge_15_1	0	ldailychallenge_15_1_ct0	ldailychallenge_15_1_ps0	ldailychallenge_15_1_bs0	ldailychallenge_15_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_15_2_ct0	0	0	0	0	100	100	0
+_dbp	ldailychallenge_15_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_15_2_bs0	iceleftright	100	icerolling	100	jelly	100
+_dlr	ldailychallenge_15_2	0	ldailychallenge_15_2_ct0	ldailychallenge_15_2_ps0	ldailychallenge_15_2_bs0	ldailychallenge_15_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_15_3_ct0	0	0	0	100	100	0	0
+_dbp	ldailychallenge_15_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_15_3_bs0	square	25	angle	25	jelly	100
+_dbsv1	ldailychallenge_15_3_sec0	goldballcrate	30	ooze	100
+_dbsv1	ldailychallenge_15_3_sec1	goldballcrate	15	ooze	100
+_dlr	ldailychallenge_15_3	0	ldailychallenge_15_3_ct0	ldailychallenge_15_3_ps0	ldailychallenge_15_3_bs0	ldailychallenge_15_3_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	ldailychallenge_15_3	1	ldailychallenge_15_3_ct0	ldailychallenge_15_3_ps0	ldailychallenge_15_3_bs0	ldailychallenge_15_3_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	ldailychallenge_15_3	2	ldailychallenge_15_3_ct0	ldailychallenge_15_3_ps0	ldailychallenge_15_3_bs0	ldailychallenge_15_3_sec1	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_15_4_ct0	0	0	0	0	100	100	100
+_dbp	ldailychallenge_15_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_15_4_bs0	square	100	angle	25	rotating	100	scatter	100	jelly	100
+_dlr	ldailychallenge_15_4	0	ldailychallenge_15_4_ct0	ldailychallenge_15_4_ps0	ldailychallenge_15_4_bs0	ldailychallenge_15_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	15	dailychallenge	clearAll	5210	26050	36	78150	8	130250	11	260500	8	3	1	9	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldailychallenge_15_0,ldailychallenge_15_1,ldailychallenge_15_2,ldailychallenge_15_0,ldailychallenge_15_0,ldailychallenge_15_2,ldailychallenge_15_0,ldailychallenge_15_3,ldailychallenge_15_0,ldailychallenge_15_2,ldailychallenge_15_1,ldailychallenge_15_0,ldailychallenge_15_2,ldailychallenge_15_3,ldailychallenge_15_2,ldailychallenge_15_1,ldailychallenge_15_0,ldailychallenge_15_4,ldailychallenge_15_2,ldailychallenge_15_0,ldailychallenge_15_2,ldailychallenge_15_1,ldailychallenge_15_4,ldailychallenge_15_0,ldailychallenge_15_0,ldailychallenge_15_0,ldailychallenge_15_2,ldailychallenge_15_2,ldailychallenge_15_1,ldailychallenge_15_0,ldailychallenge_15_3

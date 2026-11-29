@@ -1,0 +1,17 @@
+_dsr	larieltestmap_93_0_sr0	armouredsquareoneside:0	t:pineapple	none	none	none	none	none
+_dsr	larieltestmap_93_0_sr1	randomizer	none	squareveryhard	squareveryhard	squareveryhard	none	randomizer
+_dsr	larieltestmap_93_0_sr2	none	squareveryhard	squareveryhard	t:pineapple	squareveryhard	squareveryhard	none
+_dsr	larieltestmap_93_0_sr3	none	squareveryhard	armouredsquareoneside:0	armouredsquareoneside:90	armouredsquaretwosides:0	squareveryhard	none
+_dsr	larieltestmap_93_0_sr4	none	none	randomizer	none	randomizer	none	none
+_dlr	larieltestmap_93_0	0	X	X	X	X	0	larieltestmap_93_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_93_0	1	X	X	X	X	0	larieltestmap_93_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_93_0	2	X	X	X	X	0	larieltestmap_93_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_93_0	3	X	X	X	X	0	larieltestmap_93_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_93_0	4	X	X	X	X	0	larieltestmap_93_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_93_1_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_93_1_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_93_1_bs0	square	100
+_dlr	larieltestmap_93_1	0	larieltestmap_93_1_ct0	larieltestmap_93_1_ps0	larieltestmap_93_1_bs0	larieltestmap_93_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	93	arieltestmap	clearAll	50	100	5	150	8	2825	11	5650	3	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_93_0,larieltestmap_93_1

@@ -1,0 +1,25 @@
+_dsr	l525_0_sr0	armouredsquareoneside:0	squarehard	t:ball_standard	none	armouredsquareoneside:0	armouredsquareoneside:0	plusonepowerup
+_dsr	l525_0_sr1	polymorph:goldballcrate	armouredsquareoneside:0	t:ball_gold	iceleftright	polymorph:squarehard	square	squarehard
+_dsr	l525_0_sr2	armouredsquaretwosides:0	squarehard	t:ball_standard	polymorph:ooze	iceleftright	t:pineapple	iceleftright
+_dsr	l525_0_sr3	scatter	squareveryhard	t:ball_standard	t:ball_standard	t:ball_standard	ooze	iceleftright
+_dsr	l525_0_sr4	t:pineapple	scatter	t:ball_gold	armouredsquareoneside:0	iceleftright	iceleftright	scatter
+_dsr	l525_0_sr5	squareveryhard	iceleftright	t:ball_standard	t:ball_standard	scatter	t:pineapple	scatter
+_dsr	l525_0_sr6	t:ball_standard	scatter	squareveryhard	t:ball_gold	t:ball_standard	ooze	polymorph:ballcrate
+_dsr	l525_0_sr7	t:pineapple	squareveryhard	t:ball_standard	t:ball_standard	scatter	t:pineapple	squareveryhard
+_dsr	l525_0_sr8	ooze	iceleftright	t:ball_standard	t:ball_standard	squareveryhard	ooze	t:pineapple
+_dsr	l525_0_sr9	t:pineapple	iceleftright	t:ball_standard	t:ball_gold	t:ball_standard	squareveryhard	scatter
+_dsr	l525_0_sr10	polymorph:ooze	ooze	t:ball_standard	t:ball_standard	squareveryhard	t:pineapple	ooze
+_dlr	l525_0	0	X	X	X	X	0	l525_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	1	X	X	X	X	0	l525_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	2	X	X	X	X	0	l525_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	3	X	X	X	X	0	l525_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	4	X	X	X	X	0	l525_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	5	X	X	X	X	0	l525_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	6	X	X	X	X	0	l525_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	7	X	X	X	X	0	l525_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	8	X	X	X	X	0	l525_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	9	X	X	X	X	0	l525_0_sr9	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l525_0	10	X	X	X	X	0	l525_0_sr10	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	525	main	pineapples	4659	23295	17	69885	8	116475	11	232950	14	3	1	15	9	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l525_0,l525_0
+_brec	525	superpiffle,bouncevision

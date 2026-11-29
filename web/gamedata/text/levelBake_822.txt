@@ -1,0 +1,22 @@
+_dbc	l822_0_ct0	0	0	45	50	100	80	0
+_dbp	l822_0_ps0	100	100	100	0	100	100	100
+_dbsv1	l822_0_bs0	polymorph:none	100	bombsquare	85	painting	100	squareveryhard	95	randomizer	50	polymorph	55
+_dbsv1	l822_0_sec0	ballcrate	5	square	75	angle	85	bombsquare	65	bombhorizontal	50
+_dlr	l822_0	0	l822_0_ct0	l822_0_ps0	l822_0_bs0	l822_0_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l822_1_ct0	0	0	0	100	0	0	0
+_dbp	l822_1_ps0	100	100	100	100	100	0	100
+_dbsv1	l822_1_bs0	square	100
+_dlr	l822_1	0	l822_1_ct0	l822_1_ps0	l822_1_bs0	l822_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l822_2_ct0	0	0	0	0	100	100	100
+_dbp	l822_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l822_2_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	l822_2	0	l822_2_ct0	l822_2_ps0	l822_2_bs0	l822_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l822_3_ct0	0	0	75	100	100	55	20
+_dbp	l822_3_ps0	100	100	100	0	100	100	100
+_dbsv1	l822_3_bs0	square	100	angle	75	squareveryhard	70	pinata	85	painting	30
+_dlr	l822_3	0	l822_3_ct0	l822_3_ps0	l822_3_bs0	l822_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	822	main	painting	3786	18930	20	56790	8	94650	11	189300	16	3	1	35	16	4|4|20|0|10|painting|0.2|0.2|0.9000001|1|2|4|?|2|4|5|10|?anchor?pinata?|	l822_0,l822_1,l822_2,l822_3,l822_3,l822_2,l822_0,l822_3,l822_3,l822_1,l822_2,l822_0,l822_2,l822_0,l822_3,l822_2,l822_1,l822_0,l822_3,l822_2

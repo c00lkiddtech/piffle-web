@@ -1,0 +1,11 @@
+_dbc	l212_0_ct0	0	0	0	0	100	100	0
+_dbp	l212_0_ps0	5	100	100	100	100	100	0
+_dbsv1	l212_0_bs0	randomizer	100	square	100	angle	100	armouredsquareoneside	100	armouredsquaretwosides	95	armouredangle	100
+_dlr	l212_0	0	l212_0_ct0	l212_0_ps0	l212_0_bs0	l212_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l212_1_ct0	0	0	0	100	0	0	0
+_dbp	l212_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l212_1_bs0	square	100
+_dlr	l212_1	0	l212_1_ct0	l212_1_ps0	l212_1_bs0	l212_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	212	main	clearAll	3200	6000	16	11000	27	28800	33	57600	10	3	1	14	13	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l212_0,l212_1,l212_1,l212_0,l212_1,l212_0,l212_1,l212_0,l212_1,l212_0,l212_1,l212_1,l212_0,l212_1,l212_1,l212_0

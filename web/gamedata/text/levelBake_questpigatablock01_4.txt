@@ -1,0 +1,17 @@
+_dbc	lquestpigatablock01_4_0_ct0	0	0	0	0	100	100	100
+_dbp	lquestpigatablock01_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestpigatablock01_4_0_bs0	square	100	randomizer	100	pinata	100
+_dlr	lquestpigatablock01_4_0	0	lquestpigatablock01_4_0_ct0	lquestpigatablock01_4_0_ps0	lquestpigatablock01_4_0_bs0	lquestpigatablock01_4_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestpigatablock01_4_1_ct0	0	0	100	100	0	0	0
+_dbp	lquestpigatablock01_4_1_ps0	0	0	0	100	100	100	100
+_dbp	lquestpigatablock01_4_1_ps1	0	0	100	100	100	0	0
+_dbp	lquestpigatablock01_4_1_ps2	100	100	100	0	0	0	0
+_dbsv1	lquestpigatablock01_4_1_bs0	angle	100	iceleftright	100	pinata	100
+_dbsv1	lquestpigatablock01_4_1_bs1	pinata	100	plusonepowerup	100
+_dlr	lquestpigatablock01_4_1	0	lquestpigatablock01_4_1_ct0	lquestpigatablock01_4_1_ps0	lquestpigatablock01_4_1_bs0	lquestpigatablock01_4_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_4_1	1	lquestpigatablock01_4_1_ct0	lquestpigatablock01_4_1_ps1	lquestpigatablock01_4_1_bs1	lquestpigatablock01_4_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestpigatablock01_4_1	2	lquestpigatablock01_4_1_ct0	lquestpigatablock01_4_1_ps2	lquestpigatablock01_4_1_bs1	lquestpigatablock01_4_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questpigatablock01	pinatas	1500	7550	20	22000	35	37750	43	75500	11	3	1	13	30	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestpigatablock01_4_0,lquestpigatablock01_4_1,lquestpigatablock01_4_0,lquestpigatablock01_4_1,lquestpigatablock01_4_0,lquestpigatablock01_4_1,lquestpigatablock01_4_0,lquestpigatablock01_4_1,lquestpigatablock01_4_0,lquestpigatablock01_4_1
+_brec	questpigatablock01_4	bouncevision

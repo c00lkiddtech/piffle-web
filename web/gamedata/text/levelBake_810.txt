@@ -1,0 +1,12 @@
+_dbc	l810_0_ct0	0	0	75	100	100	55	20
+_dbp	l810_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l810_0_bs0	square	100	angle	25	squareveryhard	100	painting	30	jelly	100
+_dbsv1	l810_0_sec0	randomizer	55	painting	70
+_dlr	l810_0	0	l810_0_ct0	l810_0_ps0	l810_0_bs0	l810_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l810_1_ct0	0	0	30	85	100	25	0
+_dbp	l810_1_ps0	0	25	100	100	100	30	0
+_dbsv1	l810_1_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l810_1	0	l810_1_ct0	l810_1_ps0	l810_1_bs0	l810_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	810	main	painting	4015	20075	15	60225	8	100375	11	200750	18	4	1	30	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l810_0,l810_1,l810_0,l810_0,l810_0,l810_0,l810_1,l810_0,l810_0,l810_1,l810_0,l810_0,l810_0,l810_1,l810_0,l810_0,l810_0,l810_1,l810_0,l810_0

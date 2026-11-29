@@ -1,0 +1,23 @@
+_dbc	l322_0_ct0	0	0	0	20	100	100	40
+_dbp	l322_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l322_0_bs0	square	100	squareveryhard	100	knock	100
+_dbsv1	l322_0_sec0	square	100	angle	100
+_dlr	l322_0	0	l322_0_ct0	l322_0_ps0	l322_0_bs0	l322_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l322_1_ct0	0	0	0	100	100	100	0
+_dbp	l322_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l322_1_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l322_1	0	l322_1_ct0	l322_1_ps0	l322_1_bs0	l322_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l322_2_ct0	0	0	0	100	0	0	0
+_dbp	l322_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l322_2_bs0	square	100
+_dlr	l322_2	0	l322_2_ct0	l322_2_ps0	l322_2_bs0	l322_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l322_3_ct0	0	100	35	0	0	0	0
+_dbp	l322_3_ps0	75	60	70	30	0	0	0
+_dbsv1	l322_3_bs0	square	100	angle	25
+_dlr	l322_3	0	l322_3_ct0	l322_3_ps0	l322_3_bs0	l322_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	322	main	clearAll	12500	21500	22	39500	8	60825	11	121650	9	4	1	16	16	3|3|0|10|10|none|0.2|0.2|0.5|0.5|5|7|?scatter?rotating?pinata?|6|8|10|21|?iceLeftRight?ooze?rotating?|	l322_0,l322_1,l322_2,l322_1,l322_0,l322_2,l322_1,l322_0,l322_2,l322_0,l322_1,l322_0,l322_3,l322_3,l322_0,l322_1,l322_2,l322_0,l322_1,l322_0,l322_1,l322_3
+_brec	322	bouncevision

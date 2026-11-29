@@ -1,0 +1,27 @@
+_dbc	l837_0_ct0	0	0	100	100	100	100	0
+_dbc	l837_0_ct1	0	0	0	0	100	0	0
+_dbp	l837_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l837_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l837_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l837_0	0	l837_0_ct0	l837_0_ps0	l837_0_bs0	l837_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l837_0	1	l837_0_ct1	l837_0_ps0	l837_0_bs1	l837_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l837_1_ct0	0	0	0	45	100	50	0
+_dbp	l837_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l837_1_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l837_1_sec0	pineapple	100
+_dlr	l837_1	0	l837_1_ct0	l837_1_ps0	l837_1_bs0	l837_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l837_2_ct0	0	0	0	0	100	100	100
+_dbp	l837_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l837_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l837_2	0	l837_2_ct0	l837_2_ps0	l837_2_bs0	l837_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l837_3_ct0	0	0	0	45	100	100	55
+_dbp	l837_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l837_3_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l837_3_sec0	pineapple	100
+_dlr	l837_3	0	l837_3_ct0	l837_3_ps0	l837_3_bs0	l837_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	837	main	pineapples	3000	13500	19	25000	8	63950	11	127900	14	3	1	18	20	0|0|10|0|0|none|0.5|0.8000001|0.5|0.8000001|2|4|?|1|3|5|10|?|	l837_0,l837_1,l837_2,l837_3,l837_2,l837_3,l837_0,l837_2,l837_1,l837_0,l837_2,l837_1,l837_1,l837_0,l837_3
+_brec	837	superpiffle

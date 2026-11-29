@@ -1,0 +1,31 @@
+_dsr	lbenjellytest_23a_0_sr0	armouredangle:270	t:ball_standard	armouredangle:0	none	none	none	pinata
+_dsr	lbenjellytest_23a_0_sr1	none	pinata	none	none	pinata	none	none
+_dsr	lbenjellytest_23a_0_sr2	armouredangle:180	t:ball_standard	armouredangle:90	pinata	armouredsquareoneside:180	pinata	none
+_dsr	lbenjellytest_23a_0_sr3	bombsquare	none	none	armouredsquareoneside:90	bombsquare	armouredsquareoneside:270	bombhorizontal
+_dsr	lbenjellytest_23a_0_sr4	none	pinata	none	pinata	armouredsquareoneside:0	pinata	t:ball_standard
+_dlr	lbenjellytest_23a_0	0	X	X	X	X	0	lbenjellytest_23a_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_0	1	X	X	X	X	0	lbenjellytest_23a_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_0	2	X	X	X	X	0	lbenjellytest_23a_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_0	3	X	X	X	X	0	lbenjellytest_23a_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_0	4	X	X	X	X	0	lbenjellytest_23a_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_23a_1_ct0	0	0	0	100	100	100	0
+_dbp	lbenjellytest_23a_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_23a_1_bs0	armouredsquareoneside	100	armouredangle	40	squarehard	100
+_dbsv1	lbenjellytest_23a_1_sec0
+_dlr	lbenjellytest_23a_1	0	lbenjellytest_23a_1_ct0	lbenjellytest_23a_1_ps0	lbenjellytest_23a_1_bs0	lbenjellytest_23a_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_1	1	lbenjellytest_23a_1_ct0	lbenjellytest_23a_1_ps0	lbenjellytest_23a_1_bs0	lbenjellytest_23a_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_1	2	lbenjellytest_23a_1_ct0	lbenjellytest_23a_1_ps0	lbenjellytest_23a_1_bs0	lbenjellytest_23a_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lbenjellytest_23a_2_sr0	none	none	pinata	none	armouredangle:270	t:ball_standard	armouredangle:0
+_dsr	lbenjellytest_23a_2_sr1	pinata	none	none	none	none	pinata	none
+_dsr	lbenjellytest_23a_2_sr2	none	pinata	armouredsquareoneside:180	pinata	armouredangle:180	t:ball_standard	armouredangle:90
+_dsr	lbenjellytest_23a_2_sr3	bombhorizontal	armouredsquareoneside:90	bombsquare	armouredsquareoneside:270	none	none	bombsquare
+_dsr	lbenjellytest_23a_2_sr4	t:ball_standard	pinata	armouredsquareoneside:0	pinata	none	none	pinata
+_dlr	lbenjellytest_23a_2	0	X	X	X	X	0	lbenjellytest_23a_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_2	1	X	X	X	X	0	lbenjellytest_23a_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_2	2	X	X	X	X	0	lbenjellytest_23a_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_2	3	X	X	X	X	0	lbenjellytest_23a_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_23a_2	4	X	X	X	X	0	lbenjellytest_23a_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	23a	benjellytest	pinatas	4500	6500	13	8500	8	2825	11	5650	6	3	1	5	15	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_23a_0,lbenjellytest_23a_1,lbenjellytest_23a_2

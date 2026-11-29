@@ -1,0 +1,28 @@
+_dbc	l667_0_ct0	0	0	100	50	100	100	0
+_dbp	l667_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l667_0_bs0	polymorph:none	100	bombsquare	100	polymorph	100
+_dbsv1	l667_0_sec0	square	100	angle	100	bombsquare	100
+_dlr	l667_0	0	l667_0_ct0	l667_0_ps0	l667_0_bs0	l667_0_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l667_1_ct0	0	0	0	0	100	100	100
+_dbp	l667_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l667_1_bs0	square	100	angle	25	rotating	100	scatter	100	jelly	100
+_dlr	l667_1	0	l667_1_ct0	l667_1_ps0	l667_1_bs0	l667_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l667_2_ct0	0	0	0	0	100	100	100
+_dbp	l667_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l667_2_bs0	square	30	anchor	100
+_dlr	l667_2	0	l667_2_ct0	l667_2_ps0	l667_2_bs0	l667_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l667_3_ct0	0	0	100	100	100	100	0
+_dbp	l667_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l667_3_bs0	square	100	rotating	100	squareveryhard	100	bombsquare	100	jelly	100
+_dlr	l667_3	0	l667_3_ct0	l667_3_ps0	l667_3_bs0	l667_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l667_4_ct0	0	0	100	100	100	100	0
+_dbp	l667_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l667_4_bs0	square	100	angle	25	anchor	100
+_dlr	l667_4	0	l667_4_ct0	l667_4_ps0	l667_4_bs0	l667_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	667	main	pineapples	1833	9165	18	27495	8	45825	11	91650	11	3	1	15	20	4|4|10|0|0|none|0.4|0.6|0.5|0.7|2|4|?|1|3|5|10|?|	l667_0,l667_1,l667_0,l667_0,l667_2,l667_1,l667_3,l667_0,l667_2,l667_0,l667_0,l667_1,l667_0,l667_0,l667_1,l667_4,l667_0,l667_1
+_brec	667	superpiffle,bouncevision

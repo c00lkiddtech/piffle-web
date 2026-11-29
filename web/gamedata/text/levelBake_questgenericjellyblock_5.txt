@@ -1,0 +1,31 @@
+_dbc	lquestgenericjellyblock_5_0_ct0	0	0	0	100	100	0	0
+_dbc	lquestgenericjellyblock_5_0_ct1	0	0	0	100	100	55	0
+_dbc	lquestgenericjellyblock_5_0_ct2	0	0	0	0	100	60	0
+_dbc	lquestgenericjellyblock_5_0_ct3	0	0	0	0	100	20	0
+_dbp	lquestgenericjellyblock_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericjellyblock_5_0_bs0	square	45	angle	10	jelly	100	bombsquare	20
+_dbsv1	lquestgenericjellyblock_5_0_bs1	square	85	angle	105	bombsquare	45	knock	100
+_dbsv1	lquestgenericjellyblock_5_0_bs2	square	45	angle	10	jelly	100	bombsquare	20	knock	75
+_dbsv1	lquestgenericjellyblock_5_0_bs3	square	45	angle	10	jelly	100	bombsquare	20	knock	45
+_dbsv1	lquestgenericjellyblock_5_0_sec0	ooze	95	pineapple	120	plusonepowerup	20
+_dbsv1	lquestgenericjellyblock_5_0_sec1	jelly	100
+_dbsv1	lquestgenericjellyblock_5_0_sec2	ooze	95	pineapple	120	plusonepowerup	20	jelly	65
+_dbsv1	lquestgenericjellyblock_5_0_sec3	pineapple	100	jelly	100
+_dlr	lquestgenericjellyblock_5_0	0	lquestgenericjellyblock_5_0_ct0	lquestgenericjellyblock_5_0_ps0	lquestgenericjellyblock_5_0_bs0	lquestgenericjellyblock_5_0_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_0	1	lquestgenericjellyblock_5_0_ct0	lquestgenericjellyblock_5_0_ps0	lquestgenericjellyblock_5_0_bs1	lquestgenericjellyblock_5_0_sec1	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_0	2	lquestgenericjellyblock_5_0_ct1	lquestgenericjellyblock_5_0_ps0	lquestgenericjellyblock_5_0_bs0	lquestgenericjellyblock_5_0_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_0	3	lquestgenericjellyblock_5_0_ct2	lquestgenericjellyblock_5_0_ps0	lquestgenericjellyblock_5_0_bs2	lquestgenericjellyblock_5_0_sec2	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_0	4	lquestgenericjellyblock_5_0_ct3	lquestgenericjellyblock_5_0_ps0	lquestgenericjellyblock_5_0_bs3	lquestgenericjellyblock_5_0_sec3	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericjellyblock_5_1_ct0	0	0	0	0	100	20	0
+_dbp	lquestgenericjellyblock_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericjellyblock_5_1_bs0	square	45	angle	10	jelly	100	bombsquare	20
+_dbsv1	lquestgenericjellyblock_5_1_sec0	ooze	95	pineapple	120	plusonepowerup	20
+_dlr	lquestgenericjellyblock_5_1	0	lquestgenericjellyblock_5_1_ct0	lquestgenericjellyblock_5_1_ps0	lquestgenericjellyblock_5_1_bs0	lquestgenericjellyblock_5_1_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_1	1	lquestgenericjellyblock_5_1_ct0	lquestgenericjellyblock_5_1_ps0	lquestgenericjellyblock_5_1_bs0	lquestgenericjellyblock_5_1_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_1	2	lquestgenericjellyblock_5_1_ct0	lquestgenericjellyblock_5_1_ps0	lquestgenericjellyblock_5_1_bs0	lquestgenericjellyblock_5_1_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_1	3	lquestgenericjellyblock_5_1_ct0	lquestgenericjellyblock_5_1_ps0	lquestgenericjellyblock_5_1_bs0	lquestgenericjellyblock_5_1_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericjellyblock_5_1	4	lquestgenericjellyblock_5_1_ct0	lquestgenericjellyblock_5_1_ps0	lquestgenericjellyblock_5_1_bs0	lquestgenericjellyblock_5_1_sec0	0.00	none	0.94	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericjellyblock	pineapples	1831	9155	15	27465	8	45775	11	91550	10	3	1	14	24	4|4|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericjellyblock_5_0,lquestgenericjellyblock_5_1,lquestgenericjellyblock_5_0
+_brec	questgenericjellyblock_5	superpiffle

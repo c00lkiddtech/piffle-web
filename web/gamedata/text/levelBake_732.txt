@@ -1,0 +1,12 @@
+_dsr	l732_0_sr0	icerolling	icerolling	none	rotating	icerolling	direction:180	none
+_dsr	l732_0_sr1	t:pineapple	none	none	randomizer	none	iceleftright	plusonepowerup
+_dsr	l732_0_sr2	t:pineapple	direction:90	direction:0	rotating	direction:270	direction:90	t:pineapple
+_dsr	l732_0_sr3	iceleftright	iceleftright	none	plusonepowerup	none	none	t:pineapple
+_dsr	l732_0_sr4	boulderrolling	boulderrolling	none	knock:pineapple	none	boulderrolling	boulderrolling
+_dlr	l732_0	0	X	X	X	X	0	l732_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l732_0	1	X	X	X	X	0	l732_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l732_0	2	X	X	X	X	0	l732_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l732_0	3	X	X	X	X	0	l732_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l732_0	4	X	X	X	X	0	l732_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	732	main	pineapples	1182	5910	15	17730	8	29550	11	59100	11	4	1	16	12	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l732_0,l732_0,l732_0

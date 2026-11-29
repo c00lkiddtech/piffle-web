@@ -1,0 +1,35 @@
+_dsr	l512_0_sr0	none	none	shelled	t:ball_standard	shelled	none	none
+_dsr	l512_0_sr1	t:ball_standard	armouredangle:270	shelled	plusonepowerup	iceleftright	armouredangle:0	t:ball_standard
+_dsr	l512_0_sr2	randomizer	shelled	iceleftright	t:pineapple	shelled	iceleftright	randomizer
+_dsr	l512_0_sr3	t:ball_standard	iceleftright	shelled	plusonepowerup	shelled	shelled	t:ball_standard
+_dsr	l512_0_sr4	none	t:pineapple	armouredangle:180	t:ball_standard	armouredangle:90	t:pineapple	none
+_dlr	l512_0	0	X	X	X	X	0	l512_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_0	1	X	X	X	X	0	l512_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_0	2	X	X	X	X	0	l512_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_0	3	X	X	X	X	0	l512_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_0	4	X	X	X	X	0	l512_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l512_1_sr0	none	none	shelled	t:ball_standard	shelled	none	none
+_dsr	l512_1_sr1	none	armouredangle:270	shelled	plusonepowerup	armouredsquaretwosides:90	armouredangle:0	none
+_dsr	l512_1_sr2	randomizer	shelled	armouredsquaretwosides:0	jelly:pineapple	shelled	shelled	randomizer
+_dsr	l512_1_sr3	none	armouredsquaretwosides:0	armouredsquaretwosides:90	plusonepowerup	armouredsquaretwosides:90	shelled	none
+_dsr	l512_1_sr4	none	t:pineapple	armouredangle:180	t:ball_standard	armouredangle:90	t:pineapple	none
+_dlr	l512_1	0	X	X	X	X	0	l512_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_1	1	X	X	X	X	0	l512_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_1	2	X	X	X	X	0	l512_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_1	3	X	X	X	X	0	l512_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_1	4	X	X	X	X	0	l512_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l512_2_sr0	none	none	shelled	t:ball_standard	shelled	none	none
+_dsr	l512_2_sr1	none	armouredangle:270	shelled	plusonepowerup	ooze	armouredangle:0	none
+_dsr	l512_2_sr2	randomizer	shelled	shelled	t:pineapple	shelled	shelled	randomizer
+_dsr	l512_2_sr3	none	shelled	ooze	plusonepowerup	ooze	shelled	none
+_dsr	l512_2_sr4	none	t:pineapple	armouredangle:180	t:ball_standard	armouredangle:90	t:pineapple	none
+_dlr	l512_2	0	X	X	X	X	0	l512_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_2	1	X	X	X	X	0	l512_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_2	2	X	X	X	X	0	l512_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_2	3	X	X	X	X	0	l512_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l512_2	4	X	X	X	X	0	l512_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	512	main	pineapples	2342	11710	15	35130	8	58550	11	117100	10	3	1	17	9	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l512_0,l512_1,l512_2,l512_2
+_brec	512	bouncevision,superpiffle

@@ -1,0 +1,27 @@
+_dbc	l566_0_ct0	0	0	0	100	0	0	0
+_dbp	l566_0_ps0	100	100	100	100	100	0	100
+_dbsv1	l566_0_bs0	square	100
+_dlr	l566_0	0	l566_0_ct0	l566_0_ps0	l566_0_bs0	l566_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l566_1_ct0	0	0	0	100	100	0	0
+_dbc	l566_1_ct1	0	0	0	100	100	100	0
+_dbp	l566_1_ps0	100	100	100	100	0	0	0
+_dbp	l566_1_ps1	100	100	100	100	100	100	100
+_dbsv1	l566_1_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	20	armouredsquaretwosides	100	polymorph:none	100
+_dbsv1	l566_1_bs1	bombsquare	100	bombhorizontal	100	bombvertical	100	plusonepowerup	100	pinata	100	polymorph:none	100
+_dlr	l566_1	0	l566_1_ct0	l566_1_ps0	l566_1_bs0	l566_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l566_1	1	l566_1_ct1	l566_1_ps1	l566_1_bs1	l566_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l566_2_ct0	0	0	0	0	100	100	0
+_dbp	l566_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l566_2_bs0	square	80	squarehard	40	ooze	100	armouredsquaretwosides	100	polymorph:none	100	jelly	100
+_dlr	l566_2	0	l566_2_ct0	l566_2_ps0	l566_2_bs0	l566_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l566_3_ct0	0	0	0	0	0	100	0
+_dbp	l566_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l566_3_bs0	square	80	squarehard	40
+_dbsv1	l566_3_sec0	angle	100
+_dlr	l566_3	0	l566_3_ct0	l566_3_ps0	l566_3_bs0	l566_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	566	main	pineapples	1662	8310	16	24930	35	41550	43	83100	13	4	1	16	32	5|5|10|0|0|none|0.2|0.4|0.3|0.7|2|4|?|5|6|10|15|?ooze?squareVeryHard?armouredSquareTwoSides?|	l566_0,l566_1,l566_2,l566_0,l566_0,l566_1,l566_2,l566_0,l566_3,l566_1,l566_3,l566_2,l566_1
+_brec	566	superpiffle

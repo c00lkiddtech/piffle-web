@@ -1,0 +1,21 @@
+_dbc	ldiscoparty11_3_0_ct0	0	0	10	100	15	0	0
+_dbp	ldiscoparty11_3_0_ps0	0	100	100	0	100	100	0
+_dbsv1	ldiscoparty11_3_0_bs0	square	70	angle	25	squareveryhard	70	scatter	100	armouredsquareoneside	60	armouredsquaretwosides	90	armouredangle	10	shelled	100
+_dlr	ldiscoparty11_3_0	0	ldiscoparty11_3_0_ct0	ldiscoparty11_3_0_ps0	ldiscoparty11_3_0_bs0	ldiscoparty11_3_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty11_3_1_ct0	0	0	65	100	100	100	20
+_dbp	ldiscoparty11_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty11_3_1_bs0	square	100	angle	80	squareveryhard	100	bombsquare	20	iceleftright	85	boulderrolling	80	scatter	65	pinata	55	shelled	100
+_dlr	ldiscoparty11_3_1	0	ldiscoparty11_3_1_ct0	ldiscoparty11_3_1_ps0	ldiscoparty11_3_1_bs0	ldiscoparty11_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty11_3_2_ct0	0	0	100	100	0	0	0
+_dbp	ldiscoparty11_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty11_3_2_bs0	square	100	angle	25	ooze	100
+_dlr	ldiscoparty11_3_2	0	ldiscoparty11_3_2_ct0	ldiscoparty11_3_2_ps0	ldiscoparty11_3_2_bs0	ldiscoparty11_3_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty11_3_3_ct0	0	0	30	95	100	50	20
+_dbp	ldiscoparty11_3_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty11_3_3_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	ldiscoparty11_3_3	0	ldiscoparty11_3_3_ct0	ldiscoparty11_3_3_ps0	ldiscoparty11_3_3_bs0	ldiscoparty11_3_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	discoparty11	clearAll	12000	25000	35	30000	8	2825	11	5650	9	3	1	11	10	5|5|30|30|30|none|0.3|0.4|0.5|0.5|3|5|?squareVeryHard?iceLeftRight?|2|4|11|15|?rotating?iceRolling?scatter?|	ldiscoparty11_3_0,ldiscoparty11_3_1,ldiscoparty11_3_1,ldiscoparty11_3_2,ldiscoparty11_3_2,ldiscoparty11_3_1,ldiscoparty11_3_0,ldiscoparty11_3_1,ldiscoparty11_3_3,ldiscoparty11_3_1,ldiscoparty11_3_1,ldiscoparty11_3_0,ldiscoparty11_3_0,ldiscoparty11_3_2,ldiscoparty11_3_1,ldiscoparty11_3_3,ldiscoparty11_3_0,ldiscoparty11_3_1,ldiscoparty11_3_2,ldiscoparty11_3_3,ldiscoparty11_3_3,ldiscoparty11_3_0,ldiscoparty11_3_2,ldiscoparty11_3_0,ldiscoparty11_3_1,ldiscoparty11_3_1,ldiscoparty11_3_2,ldiscoparty11_3_1,ldiscoparty11_3_0,ldiscoparty11_3_1,ldiscoparty11_3_2,ldiscoparty11_3_2,ldiscoparty11_3_1,ldiscoparty11_3_1,ldiscoparty11_3_0

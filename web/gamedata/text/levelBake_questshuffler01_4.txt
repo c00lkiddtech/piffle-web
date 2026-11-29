@@ -1,0 +1,32 @@
+_dbc	lquestshuffler01_4_0_ct0	0	0	0	100	100	100	100
+_dbp	lquestshuffler01_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_4_0_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	lquestshuffler01_4_0	0	lquestshuffler01_4_0_ct0	lquestshuffler01_4_0_ps0	lquestshuffler01_4_0_bs0	lquestshuffler01_4_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_4_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestshuffler01_4_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_4_1_bs0	square	30	anchor	100
+_dlr	lquestshuffler01_4_1	0	lquestshuffler01_4_1_ct0	lquestshuffler01_4_1_ps0	lquestshuffler01_4_1_bs0	lquestshuffler01_4_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_4_2_ct0	0	0	0	0	100	100	100
+_dbp	lquestshuffler01_4_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_4_2_bs0	polymorph:none	100	bombsquare	100	square	100	angle	100	squarehard	100	randomizer	75	plusonepowerup	45	polymorph	100
+_dbsv1	lquestshuffler01_4_2_sec0	bombsquare	100	randomizer	100	scatter	100	anchor	100
+_dlr	lquestshuffler01_4_2	0	lquestshuffler01_4_2_ct0	lquestshuffler01_4_2_ps0	lquestshuffler01_4_2_bs0	lquestshuffler01_4_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_4_3_ct0	0	0	100	100	100	100	0
+_dbc	lquestshuffler01_4_3_ct1	0	0	0	0	100	0	0
+_dbp	lquestshuffler01_4_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_4_3_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	lquestshuffler01_4_3_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	lquestshuffler01_4_3	0	lquestshuffler01_4_3_ct0	lquestshuffler01_4_3_ps0	lquestshuffler01_4_3_bs0	lquestshuffler01_4_3_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestshuffler01_4_3	1	lquestshuffler01_4_3_ct1	lquestshuffler01_4_3_ps0	lquestshuffler01_4_3_bs1	lquestshuffler01_4_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_4_4_ct0	0	0	0	0	100	100	0
+_dbp	lquestshuffler01_4_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_4_4_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	lquestshuffler01_4_4_sec0	plusonepowerup	100	iceleftright	100
+_dlr	lquestshuffler01_4_4	0	lquestshuffler01_4_4_ct0	lquestshuffler01_4_4_ps0	lquestshuffler01_4_4_bs0	lquestshuffler01_4_4_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	4	questshuffler01	pineapples	2473	12365	20	37095	8	61825	11	123650	10	3	1	19	24	1|4|0|0|0|none|0.2|0.2|0.5|0.5|4|6|?iceRolling?boulderRolling?scatterPiece?|3|7|5|17|?scatter?anchor?pinata?|	lquestshuffler01_4_0,lquestshuffler01_4_1,lquestshuffler01_4_0,lquestshuffler01_4_0,lquestshuffler01_4_2,lquestshuffler01_4_1,lquestshuffler01_4_3,lquestshuffler01_4_2,lquestshuffler01_4_4,lquestshuffler01_4_2,lquestshuffler01_4_1,lquestshuffler01_4_3,lquestshuffler01_4_1,lquestshuffler01_4_2,lquestshuffler01_4_3,lquestshuffler01_4_1,lquestshuffler01_4_1
+_brec	questshuffler01_4	superpiffle,bouncevision

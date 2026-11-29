@@ -1,0 +1,31 @@
+_dsr	l150_0_sr0	armouredsquareoneside:0	armouredsquaretwosides:0	armouredsquaretwosides:0	armouredangle:0	iceleftright	t:ball_standard	armouredangle:270
+_dsr	l150_0_sr1	bombvertical	pinata	bombsquare	iceleftright	t:ball_standard	t:ball_standard	iceleftright
+_dsr	l150_0_sr2	armouredsquaretwosides:180	armouredsquareoneside:270	armouredsquaretwosides:180	armouredangle:90	randomizer	iceleftright	armouredangle:180
+_dlr	l150_0	0	X	X	X	X	0	l150_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_0	1	X	X	X	X	0	l150_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_0	2	X	X	X	X	0	l150_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l150_1_sr0	iceleftright	none	armouredangle:270	armouredangle:0	armouredangle:270	armouredangle:0	none
+_dsr	l150_1_sr1	none	t:ball_standard	iceleftright	bombsquare	bombsquare	iceleftright	t:ball_standard
+_dsr	l150_1_sr2	none	none	armouredangle:180	armouredangle:90	armouredangle:180	armouredangle:90	none
+_dsr	l150_1_sr3	armouredangle:270	armouredangle:0	none	none	none	armouredangle:270	armouredangle:0
+_dsr	l150_1_sr4	bombvertical	iceleftright	t:ball_standard	none	t:ball_standard	iceleftright	bombvertical
+_dsr	l150_1_sr5	armouredangle:180	armouredangle:90	none	none	none	armouredangle:180	armouredangle:90
+_dsr	l150_1_sr6	none	t:ball_standard	iceleftright	none	squareveryhard	squareveryhard	none
+_dlr	l150_1	0	X	X	X	X	0	l150_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	1	X	X	X	X	0	l150_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	2	X	X	X	X	0	l150_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	3	X	X	X	X	0	l150_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	4	X	X	X	X	0	l150_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	5	X	X	X	X	0	l150_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_1	6	X	X	X	X	0	l150_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l150_2_sr0	armouredangle:0	iceleftright	t:ball_standard	armouredangle:270	armouredsquaretwosides:0	armouredsquaretwosides:0	armouredsquaretwosides:0
+_dsr	l150_2_sr1	iceleftright	t:ball_standard	t:ball_standard	iceleftright	bombvertical	pinata	bombsquare
+_dsr	l150_2_sr2	armouredangle:90	randomizer	iceleftright	armouredangle:180	armouredsquaretwosides:180	armouredsquaretwosides:180	armouredsquaretwosides:180
+_dlr	l150_2	0	X	X	X	X	0	l150_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_2	1	X	X	X	X	0	l150_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l150_2	2	X	X	X	X	0	l150_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	150	main	pinatas	5500	16500	23	21500	8	93175	11	186350	12	3	1	8	3	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l150_0,l150_1,l150_2,l150_1,l150_2,l150_1
+_brec	150	bouncevision,superpiffle

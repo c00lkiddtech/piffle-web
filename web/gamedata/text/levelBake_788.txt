@@ -1,0 +1,27 @@
+_dbc	l788_0_ct0	0	0	100	100	100	100	0
+_dbc	l788_0_ct1	0	0	0	0	100	0	0
+_dbp	l788_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l788_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l788_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l788_0	0	l788_0_ct0	l788_0_ps0	l788_0_bs0	l788_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l788_0	1	l788_0_ct1	l788_0_ps0	l788_0_bs1	l788_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l788_1_ct0	0	0	0	50	100	80	60
+_dbp	l788_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l788_1_bs0	scatter	100	plusonepowerup	100
+_dlr	l788_1	0	l788_1_ct0	l788_1_ps0	l788_1_bs0	l788_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l788_2_ct0	0	0	0	100	100	0	0
+_dbp	l788_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l788_2_bs0	square	100	angle	25	scatter	100	hermit	100
+_dbsv1	l788_2_sec0	scatter	100
+_dlr	l788_2	0	l788_2_ct0	l788_2_ps0	l788_2_bs0	l788_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l788_3_ct0	0	0	35	100	100	45	0
+_dbp	l788_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l788_3_bs0	square	100	angle	70	hermit	100
+_dbsv1	l788_3_sec0	pinata	100
+_dlr	l788_3	0	l788_3_ct0	l788_3_ps0	l788_3_bs0	l788_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	788	main	pinatas	4421	22105	25	66315	8	110525	11	221050	13	4	1	31	34	4|4|10|0|10|pinata|0.4|0.6|0.6|0.8|2|4|?|5|6|8|24|?boulderRolling?pinata?randomizer?|	l788_0,l788_1,l788_2,l788_3,l788_3,l788_2,l788_0,l788_3,l788_1,l788_2,l788_0,l788_3,l788_1,l788_2,l788_2,l788_0,l788_2,l788_2,l788_1,l788_0
+_brec	788	canofballs

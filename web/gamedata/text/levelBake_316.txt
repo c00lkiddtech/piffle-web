@@ -1,0 +1,24 @@
+_dbc	l316_0_ct0	0	0	100	100	0	0	0
+_dbc	l316_0_ct1	0	0	0	0	100	100	0
+_dbp	l316_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l316_0_bs0	pinata	20	jelly	100
+_dbsv1	l316_0_sec0	pinata	100
+_dlr	l316_0	0	l316_0_ct0	l316_0_ps0	l316_0_bs0	l316_0_sec0	0.00	none	0.70	5	1.00	1.00	1.50	2.00
+_dlr	l316_0	1	l316_0_ct1	l316_0_ps0	l316_0_bs0	l316_0_sec0	0.00	none	0.72	5	1.00	1.00	1.50	2.00
+
+_dbc	l316_1_ct0	0	0	100	100	0	0	0
+_dbp	l316_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l316_1_bs0	jelly	100	knock	100
+_dbsv1	l316_1_sec0	jelly	100
+_dlr	l316_1	0	l316_1_ct0	l316_1_ps0	l316_1_bs0	l316_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l316_2_ct0	0	0	0	100	100	0	0
+_dbp	l316_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l316_2_bs0	square	25	angle	10	jelly	100	bombsquare	10
+_dbsv1	l316_2_sec0	goldballcrate	10	ooze	100	bombsquare	15	bombhorizontal	15	bombvertical	15
+_dlr	l316_2	0	l316_2_ct0	l316_2_ps0	l316_2_bs0	l316_2_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	l316_2	1	l316_2_ct0	l316_2_ps0	l316_2_bs0	l316_2_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	l316_2	2	l316_2_ct0	l316_2_ps0	l316_2_bs0	l316_2_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+
+_dlv3	316	main	clearAll	21500	41500	18	61500	8	65725	11	131450	9	3	1	14	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l316_0,l316_1,l316_2,l316_1,l316_0,l316_0,l316_1,l316_2,l316_1,l316_0
+_brec	316	superpiffle

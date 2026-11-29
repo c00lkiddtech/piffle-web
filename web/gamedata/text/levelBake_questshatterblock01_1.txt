@@ -1,0 +1,6 @@
+_dbc	lquestshatterblock01_1_0_ct0	0	0	100	100	100	0	0
+_dbp	lquestshatterblock01_1_0_ps0	0	0	100	100	100	0	0
+_dbsv1	lquestshatterblock01_1_0_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	lquestshatterblock01_1_0	0	lquestshatterblock01_1_0_ct0	lquestshatterblock01_1_0_ps0	lquestshatterblock01_1_0_bs0	lquestshatterblock01_1_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questshatterblock01	clearAll	20	60	11	80	8	2825	11	5650	7	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0,lquestshatterblock01_1_0

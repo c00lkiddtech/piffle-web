@@ -1,0 +1,23 @@
+_dbc	l570_0_ct0	0	0	100	100	0	0	0
+_dbp	l570_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l570_0_bs0	square	100	angle	25	hermit	100
+_dbsv1	l570_0_sec0	pineapple	100
+_dlr	l570_0	0	l570_0_ct0	l570_0_ps0	l570_0_bs0	l570_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l570_1_ct0	0	0	70	70	100	100	100
+_dbp	l570_1_ps0	5	100	100	100	100	100	20
+_dbsv1	l570_1_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	l570_1	0	l570_1_ct0	l570_1_ps0	l570_1_bs0	l570_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l570_2_ct0	0	0	0	50	100	80	60
+_dbp	l570_2_ps0	0	100	100	100	100	100	0
+_dbsv1	l570_2_bs0	scatter	100	plusonepowerup	100
+_dlr	l570_2	0	l570_2_ct0	l570_2_ps0	l570_2_bs0	l570_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l570_3_ct0	0	0	0	0	100	100	100
+_dbp	l570_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l570_3_bs0	angle	100	scatter	100
+_dlr	l570_3	0	l570_3_ct0	l570_3_ps0	l570_3_bs0	l570_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	570	main	pineapples	1601	8005	15	24015	8	40025	11	80050	9	3	1	18	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l570_0,l570_0,l570_1,l570_2,l570_1,l570_0,l570_0,l570_3,l570_0,l570_3,l570_0,l570_1,l570_0,l570_0,l570_3
+_brec	570	canofballs

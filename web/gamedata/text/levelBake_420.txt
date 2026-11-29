@@ -1,0 +1,26 @@
+_dbc	l420_0_ct0	0	0	0	0	0	100	100
+_dbc	l420_0_ct1	0	0	75	100	50	0	0
+_dbc	l420_0_ct2	0	0	0	50	100	75	0
+_dbp	l420_0_ps0	0	100	100	100	100	100	0
+_dbp	l420_0_ps1	0	100	100	100	100	100	100
+_dbsv1	l420_0_bs0	%sb%	armouredsquareoneside	20	armouredsquaretwosides	20	armouredangle	20	goldballcrate	40
+_dbsv1	l420_0_bs1	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	30	goldballcrate	5	ooze	5
+_dbsv1	l420_0_bs2	armouredsquareoneside	25	armouredsquaretwosides	25	armouredangle	25	jelly	10	goldballcrate	5	ooze	10	polymorph	100
+_dbsv1	l420_0_bs3	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	20	ooze	15
+_dbsv1	l420_0_bs4	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	20	goldballcrate	5	ooze	15
+_dbsv1	l420_0_bs5	armouredsquareoneside	25	armouredsquaretwosides	25	armouredangle	25	jelly	10	goldballcrate	5	ooze	10
+_dbsv1	l420_0_sec0
+_dbsv1	l420_0_sec1	bombsquare	75	bombvertical	25
+_dbsv1	l420_0_sec2	bombsquare	10	bombhorizontal	10	bombvertical	5
+_dbsv1	l420_0_sec3	bombsquare	10	bombhorizontal	10	bombvertical	10	squarehard	50	armouredsquareoneside	75	armouredsquaretwosides	70	armouredangle	5
+_dbsv1	l420_0_sec4	bombsquare	10	bombhorizontal	10	bombvertical	5	angle	100	armouredsquareoneside	100
+_dbsv1	l420_0_sec5	bombsquare	10	bombhorizontal	10	bombvertical	5	armouredsquareoneside	75	armouredsquaretwosides	55
+_dlr	l420_0	0	l420_0_ct0	l420_0_ps0	l420_0_bs0	l420_0_sec0	0.00	none	0.00	5	1.00	1.00	1.50	2.00
+_dlr	l420_0	1	l420_0_ct1	l420_0_ps0	l420_0_bs1	l420_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l420_0	2	l420_0_ct2	l420_0_ps0	l420_0_bs2	l420_0_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l420_0	3	l420_0_ct1	l420_0_ps1	l420_0_bs3	l420_0_sec3	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l420_0	4	l420_0_ct1	l420_0_ps0	l420_0_bs4	l420_0_sec4	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l420_0	5	l420_0_ct2	l420_0_ps1	l420_0_bs5	l420_0_sec5	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	420	main	clearAll	1459	7295	18	21885	8	36475	11	72950	9	3	1	13	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l420_0,l420_0,l420_0
+_brec	420	superpiffle

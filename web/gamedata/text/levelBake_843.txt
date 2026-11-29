@@ -1,0 +1,12 @@
+_dbc	l843_0_ct0	0	0	30	100	100	75	0
+_dbp	l843_0_ps0	25	45	100	100	100	45	35
+_dbsv1	l843_0_bs0	square	95	angle	85	knock	60	boulderrolling	100
+_dbsv1	l843_0_sec0	boulderrolling	100	square	10
+_dlr	l843_0	0	l843_0_ct0	l843_0_ps0	l843_0_bs0	l843_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l843_1_ct0	0	0	0	100	100	100	0
+_dbp	l843_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l843_1_bs0	angle	100	boulderrolling	100
+_dlr	l843_1	0	l843_1_ct0	l843_1_ps0	l843_1_bs0	l843_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	843	main	clearAll	1500	12500	18	30000	8	57525	11	115050	15	3	1	24	10	4|4|10|0|10|none|0.3|0.4|0.6|0.7|3|4|?boulder?randomizer?shelled?|3|4|8|16|?boulderRolling?anchor?randomizer?|	l843_0,l843_0,l843_0,l843_1,l843_1,l843_0,l843_1,l843_0,l843_1,l843_0,l843_1,l843_1,l843_0,l843_1,l843_0,l843_1,l843_1,l843_1

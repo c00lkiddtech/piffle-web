@@ -1,0 +1,21 @@
+_dbc	l541_0_ct0	0	0	40	100	100	50	0
+_dbp	l541_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l541_0_bs0	square	100	angle	85	sinkhole	70
+_dlr	l541_0	0	l541_0_ct0	l541_0_ps0	l541_0_bs0	l541_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l541_1_ct0	0	0	0	100	100	100	80
+_dbp	l541_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l541_1_bs0	angle	25	squarehard	100
+_dlr	l541_1	0	l541_1_ct0	l541_1_ps0	l541_1_bs0	l541_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l541_2_ct0	0	0	0	85	75	75	65
+_dbp	l541_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l541_2_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l541_2	0	l541_2_ct0	l541_2_ps0	l541_2_bs0	l541_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l541_3_ct0	0	25	50	100	100	30	0
+_dbp	l541_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l541_3_bs0	square	100	angle	25	plusonepowerup	100	armouredsquareoneside	80	armouredsquaretwosides	75
+_dlr	l541_3	0	l541_3_ct0	l541_3_ps0	l541_3_bs0	l541_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	541	main	clearAll	1712	8560	17	25680	8	42800	11	85600	10	3	1	20	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l541_0,l541_1,l541_2,l541_3,l541_0,l541_2,l541_0,l541_3,l541_2,l541_2,l541_0,l541_2,l541_2,l541_2,l541_0,l541_3,l541_1

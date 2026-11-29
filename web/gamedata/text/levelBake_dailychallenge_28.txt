@@ -1,0 +1,36 @@
+_dbc	ldailychallenge_28_0_ct0	0	0	100	100	100	0	0
+_dbp	ldailychallenge_28_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_0_bs0	square	100	angle	25	hermit	95	plusonepowerup	30
+_dbsv1	ldailychallenge_28_0_sec0	pineapple	100
+_dlr	ldailychallenge_28_0	0	ldailychallenge_28_0_ct0	ldailychallenge_28_0_ps0	ldailychallenge_28_0_bs0	ldailychallenge_28_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_28_1_ct0	0	0	100	100	100	100	0
+_dbp	ldailychallenge_28_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_1_bs0	square	25	knock	90	scatter	100
+_dbsv1	ldailychallenge_28_1_sec0	scatter	100
+_dlr	ldailychallenge_28_1	0	ldailychallenge_28_1_ct0	ldailychallenge_28_1_ps0	ldailychallenge_28_1_bs0	ldailychallenge_28_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_28_2_ct0	0	0	0	100	100	0	0
+_dbp	ldailychallenge_28_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_2_bs0	square	100	angle	25	scatter	100	hermit	100
+_dbsv1	ldailychallenge_28_2_sec0	scatter	100
+_dlr	ldailychallenge_28_2	0	ldailychallenge_28_2_ct0	ldailychallenge_28_2_ps0	ldailychallenge_28_2_bs0	ldailychallenge_28_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_28_3_ct0	0	0	70	100	100	80	0
+_dbp	ldailychallenge_28_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_3_bs0	square	95	angle	85	hermit	90
+_dbsv1	ldailychallenge_28_3_sec0	goldballcrate	100	square	40
+_dlr	ldailychallenge_28_3	0	ldailychallenge_28_3_ct0	ldailychallenge_28_3_ps0	ldailychallenge_28_3_bs0	ldailychallenge_28_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_28_4_ct0	0	0	0	0	100	100	100
+_dbp	ldailychallenge_28_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_4_bs0	scatter	100
+_dlr	ldailychallenge_28_4	0	ldailychallenge_28_4_ct0	ldailychallenge_28_4_ps0	ldailychallenge_28_4_bs0	ldailychallenge_28_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_28_5_ct0	0	0	50	75	100	70	0
+_dbp	ldailychallenge_28_5_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_28_5_bs0	square	100	hermit	100
+_dbsv1	ldailychallenge_28_5_sec0	bombsquare	100	bombhorizontal	100	bombvertical	100	knock	5
+_dlr	ldailychallenge_28_5	0	ldailychallenge_28_5_ct0	ldailychallenge_28_5_ps0	ldailychallenge_28_5_bs0	ldailychallenge_28_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	28	dailychallenge	pineapples	5559	27795	35	83385	8	138975	11	277950	10	3	1	11	76	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldailychallenge_28_0,ldailychallenge_28_1,ldailychallenge_28_2,ldailychallenge_28_3,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_0,ldailychallenge_28_0,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_4,ldailychallenge_28_0,ldailychallenge_28_3,ldailychallenge_28_4,ldailychallenge_28_1,ldailychallenge_28_5,ldailychallenge_28_2,ldailychallenge_28_4,ldailychallenge_28_3,ldailychallenge_28_0,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_4,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_1,ldailychallenge_28_4,ldailychallenge_28_5,ldailychallenge_28_4,ldailychallenge_28_0,ldailychallenge_28_5,ldailychallenge_28_4,ldailychallenge_28_1

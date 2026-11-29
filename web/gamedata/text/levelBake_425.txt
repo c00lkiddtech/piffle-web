@@ -1,0 +1,21 @@
+_dbc	l425_0_ct0	0	0	30	95	100	50	20
+_dbp	l425_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l425_0_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	l425_0	0	l425_0_ct0	l425_0_ps0	l425_0_bs0	l425_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l425_1_ct0	0	0	55	65	90	80	0
+_dbp	l425_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l425_1_bs0	angle	50	bombsquare	60	shelled	100
+_dlr	l425_1	0	l425_1_ct0	l425_1_ps0	l425_1_bs0	l425_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l425_2_ct0	0	0	100	100	0	0	0
+_dbp	l425_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l425_2_bs0	square	100	angle	25	ooze	100
+_dlr	l425_2	0	l425_2_ct0	l425_2_ps0	l425_2_bs0	l425_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l425_3_ct0	0	0	0	0	100	100	0
+_dbp	l425_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l425_3_bs0	square	80	squarehard	40	ooze	100	armouredsquaretwosides	100	polymorph:none	100	jelly	100
+_dlr	l425_3	0	l425_3_ct0	l425_3_ps0	l425_3_bs0	l425_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	425	main	clearAll	2229	11145	19	33435	8	55725	11	111450	12	3	1	22	10	4|4|10|0|0|none|0.3|0.3|0.4|0.6|2|4|?|1|3|5|10|?|	l425_0,l425_0,l425_1,l425_2,l425_1,l425_1,l425_2,l425_0,l425_1,l425_3,l425_1,l425_0,l425_3,l425_0,l425_0,l425_1,l425_3,l425_0,l425_0

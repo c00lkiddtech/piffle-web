@@ -1,0 +1,29 @@
+_dbc	l323_0_ct0	0	0	100	100	100	100	0
+_dbp	l323_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l323_0_bs0	square	100	armouredsquareoneside	100
+_dlr	l323_0	0	l323_0_ct0	l323_0_ps0	l323_0_bs0	l323_0_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l323_1_ct0	0	0	0	100	100	100	0
+_dbp	l323_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l323_1_bs0	square	20	bombsquare	100	none:knock	100	knock	100
+_dbsv1	l323_1_sec0	bombsquare	100
+_dlr	l323_1	0	l323_1_ct0	l323_1_ps0	l323_1_bs0	l323_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l323_2_ct0	0	0	100	50	100	100	0
+_dbp	l323_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l323_2_bs0	polymorph:none	100	bombsquare	100	polymorph	100
+_dbsv1	l323_2_sec0	square	100	angle	100	bombsquare	100
+_dlr	l323_2	0	l323_2_ct0	l323_2_ps0	l323_2_bs0	l323_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l323_3_ct0	0	0	0	100	100	75	55
+_dbp	l323_3_ps0	5	100	100	100	100	100	0
+_dbsv1	l323_3_bs0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	polymorph:none	100	polymorph	100
+_dbsv1	l323_3_sec0	armouredsquareoneside	100	armouredsquaretwosides	75	armouredangle	55
+_dlr	l323_3	0	l323_3_ct0	l323_3_ps0	l323_3_bs0	l323_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l323_4_ct0	0	0	0	0	100	100	0
+_dbp	l323_4_ps0	5	100	100	100	100	100	0
+_dbsv1	l323_4_bs0	armouredsquaretwosides	100	armouredangle	100
+_dlr	l323_4	0	l323_4_ct0	l323_4_ps0	l323_4_bs0	l323_4_sec07	0.30	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	323	main	clearAll	9500	29500	26	52500	35	62025	43	124050	8	3	1	11	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l323_0,l323_1,l323_2,l323_3,l323_2,l323_3,l323_1,l323_3,l323_4,l323_0,l323_1,l323_2,l323_4,l323_1,l323_1,l323_4,l323_2,l323_1,l323_0,l323_1,l323_3,l323_2,l323_4,l323_1,l323_4,l323_1

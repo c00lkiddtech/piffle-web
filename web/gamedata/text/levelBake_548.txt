@@ -1,0 +1,29 @@
+_dbc	l548_0_ct0	0	0	0	0	100	100	100
+_dbc	l548_0_ct1	0	0	0	75	100	100	65
+_dbp	l548_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l548_0_bs0	square	100	squareveryhard	100	shelled	65	sinkhole	30	armouredsquaretwosides	55
+_dbsv1	l548_0_bs1	square	100	squareveryhard	100	shelled	65	sinkhole	40	armouredsquaretwosides	55
+_dbsv1	l548_0_bs2	square	100	angle	70	squareveryhard	100	armouredsquareoneside	100	shelled	100	sinkhole	40
+_dbsv1	l548_0_bs3	square	100	squareveryhard	100	shelled	65	sinkhole	35	armouredsquaretwosides	55
+_dbsv1	l548_0_bs4	square	100	squareveryhard	100	shelled	65	sinkhole	50	armouredsquaretwosides	55
+_dsr	l548_0_sr0	none	none	hermit:pineapple	none	none	none	hermit:pineapple
+_dsr	l548_0_sr1	none	hermit:pineapple	none	none	none	hermit:pineapple	none
+_dsr	l548_0_sr2	none	hermit:pineapple	none	none	hermit:ballcrate	none	none
+_dlr	l548_0	0	l548_0_ct0	l548_0_ps0	l548_0_bs0	l548_0_sec00	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	1	l548_0_ct0	l548_0_ps0	l548_0_bs0	l548_0_sec01	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	2	X	X	X	X	0	l548_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	3	l548_0_ct0	l548_0_ps0	l548_0_bs0	l548_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	4	l548_0_ct0	l548_0_ps0	l548_0_bs1	l548_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	5	X	X	X	X	0	l548_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	6	l548_0_ct0	l548_0_ps0	l548_0_bs2	l548_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	7	l548_0_ct1	l548_0_ps0	l548_0_bs1	l548_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	8	X	X	X	X	0	l548_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	9	l548_0_ct0	l548_0_ps0	l548_0_bs1	l548_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	10	l548_0_ct0	l548_0_ps0	l548_0_bs3	l548_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	11	X	X	X	X	0	l548_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	12	l548_0_ct0	l548_0_ps0	l548_0_bs4	l548_0_sec12	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	13	l548_0_ct0	l548_0_ps0	l548_0_bs3	l548_0_sec13	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l548_0	14	X	X	X	X	0	l548_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	548	main	pineapples	5297	26485	21	79455	8	132425	11	264850	10	3	1	20	18	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l548_0,l548_0
+_brec	548	canofballs

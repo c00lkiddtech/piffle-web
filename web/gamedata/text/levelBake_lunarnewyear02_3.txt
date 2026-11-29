@@ -1,0 +1,26 @@
+_dbc	llunarnewyear02_3_0_ct0	0	0	100	100	100	100	0
+_dbc	llunarnewyear02_3_0_ct1	0	0	0	0	100	100	100
+_dbp	llunarnewyear02_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	llunarnewyear02_3_0_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	llunarnewyear02_3_0_bs1	angle	25	iceleftright	100
+_dlr	llunarnewyear02_3_0	0	llunarnewyear02_3_0_ct0	llunarnewyear02_3_0_ps0	llunarnewyear02_3_0_bs0	llunarnewyear02_3_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_3_0	1	llunarnewyear02_3_0_ct1	llunarnewyear02_3_0_ps0	llunarnewyear02_3_0_bs1	llunarnewyear02_3_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	llunarnewyear02_3_1_ct0	0	0	0	0	100	100	0
+_dbp	llunarnewyear02_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	llunarnewyear02_3_1_bs0	angle	10	plusonepowerup	100
+_dlr	llunarnewyear02_3_1	0	llunarnewyear02_3_1_ct0	llunarnewyear02_3_1_ps0	llunarnewyear02_3_1_bs0	llunarnewyear02_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	llunarnewyear02_3_2_ct0	0	0	75	100	100	75	0
+_dbp	llunarnewyear02_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	llunarnewyear02_3_2_bs0	square	80	angle	25	squareveryhard	80	iceleftright	85	hermit	100
+_dbsv1	llunarnewyear02_3_2_sec0	square	100	squareveryhard	100	iceleftright	100
+_dlr	llunarnewyear02_3_2	0	llunarnewyear02_3_2_ct0	llunarnewyear02_3_2_ps0	llunarnewyear02_3_2_bs0	llunarnewyear02_3_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	llunarnewyear02_3_3_ct0	0	0	0	0	0	100	100
+_dbp	llunarnewyear02_3_3_ps0	100	100	100	100	100	100	100
+_dbsv1	llunarnewyear02_3_3_bs0	iceleftright	100	icerolling	100	randomizer	100
+_dlr	llunarnewyear02_3_3	0	llunarnewyear02_3_3_ct0	llunarnewyear02_3_3_ps0	llunarnewyear02_3_3_bs0	llunarnewyear02_3_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	lunarnewyear02	pineapples	2276	11380	20	34140	8	56900	11	113800	11	3	1	21	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	llunarnewyear02_3_0,llunarnewyear02_3_1,llunarnewyear02_3_2,llunarnewyear02_3_3,llunarnewyear02_3_1,llunarnewyear02_3_2,llunarnewyear02_3_3,llunarnewyear02_3_0,llunarnewyear02_3_3,llunarnewyear02_3_3,llunarnewyear02_3_2,llunarnewyear02_3_0,llunarnewyear02_3_1,llunarnewyear02_3_3,llunarnewyear02_3_2,llunarnewyear02_3_0
+_brec	lunarnewyear02_3	canofballs

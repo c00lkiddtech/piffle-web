@@ -1,0 +1,25 @@
+_dbc	larieleventmap1_57_0_ct0	0	0	100	100	25	0	0
+_dbp	larieleventmap1_57_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_57_0_bs0	square	55	angle	15	squarehard	65	squareveryhard	60	ooze	20	polymorph	100
+_dbsv1	larieleventmap1_57_0_sec0	goldballcrate	100	ooze	5
+_dlr	larieleventmap1_57_0	0	larieleventmap1_57_0_ct0	larieleventmap1_57_0_ps0	larieleventmap1_57_0_bs0	larieleventmap1_57_0_sec0	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_57_1_ct0	0	0	100	100	100	100	0
+_dbp	larieleventmap1_57_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_57_1_bs0	square	60	angle	100	knock	80	squareveryhard	100
+_dbsv1	larieleventmap1_57_1_sec0	square	100	angle	100	squareveryhard	100
+_dlr	larieleventmap1_57_1	0	larieleventmap1_57_1_ct0	larieleventmap1_57_1_ps0	larieleventmap1_57_1_bs0	larieleventmap1_57_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_57_2_ct0	0	0	0	0	100	100	100
+_dbp	larieleventmap1_57_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_57_2_bs0	ooze	100
+_dlr	larieleventmap1_57_2	0	larieleventmap1_57_2_ct0	larieleventmap1_57_2_ps0	larieleventmap1_57_2_bs0	larieleventmap1_57_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_57_3_ct0	0	0	100	100	100	100	0
+_dbp	larieleventmap1_57_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_57_3_bs0	square	100	angle	50	knock	50	ooze	100
+_dbsv1	larieleventmap1_57_3_sec0	ooze	100
+_dlr	larieleventmap1_57_3	0	larieleventmap1_57_3_ct0	larieleventmap1_57_3_ps0	larieleventmap1_57_3_bs0	larieleventmap1_57_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	57	arieleventmap1	clearAll	1625	8125	14	24375	8	40625	11	81250	13	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_57_0,larieleventmap1_57_1,larieleventmap1_57_2,larieleventmap1_57_1,larieleventmap1_57_3,larieleventmap1_57_1,larieleventmap1_57_1,larieleventmap1_57_0,larieleventmap1_57_3,larieleventmap1_57_1,larieleventmap1_57_2,larieleventmap1_57_1,larieleventmap1_57_0,larieleventmap1_57_1,larieleventmap1_57_2
+_brec	arieleventmap1_57	superpiffle

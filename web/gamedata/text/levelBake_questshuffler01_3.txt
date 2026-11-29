@@ -1,0 +1,28 @@
+_dbc	lquestshuffler01_3_0_ct0	0	0	0	0	100	0	0
+_dbp	lquestshuffler01_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_3_0_bs0	scatter	100	none:knock	100
+_dlr	lquestshuffler01_3_0	0	lquestshuffler01_3_0_ct0	lquestshuffler01_3_0_ps0	lquestshuffler01_3_0_bs0	lquestshuffler01_3_0_sec07	-0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_3_1_ct0	0	0	0	100	0	0	0
+_dbp	lquestshuffler01_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_3_1_bs0	square	100
+_dlr	lquestshuffler01_3_1	0	lquestshuffler01_3_1_ct0	lquestshuffler01_3_1_ps0	lquestshuffler01_3_1_bs0	lquestshuffler01_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_3_2_ct0	0	0	0	100	100	65	0
+_dbp	lquestshuffler01_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_3_2_bs0	anchor	100
+_dlr	lquestshuffler01_3_2	0	lquestshuffler01_3_2_ct0	lquestshuffler01_3_2_ps0	lquestshuffler01_3_2_bs0	lquestshuffler01_3_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_3_3_ct0	0	0	0	100	100	100	0
+_dbp	lquestshuffler01_3_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestshuffler01_3_3_bs0	square	80	angle	65	none:knock	100	knock	75
+_dbsv1	lquestshuffler01_3_3_sec0	anchor	100
+_dlr	lquestshuffler01_3_3	0	lquestshuffler01_3_3_ct0	lquestshuffler01_3_3_ps0	lquestshuffler01_3_3_bs0	lquestshuffler01_3_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestshuffler01_3_4_ct0	0	0	0	50	100	80	60
+_dbp	lquestshuffler01_3_4_ps0	0	100	100	100	100	100	0
+_dbsv1	lquestshuffler01_3_4_bs0	scatter	100	plusonepowerup	100
+_dlr	lquestshuffler01_3_4	0	lquestshuffler01_3_4_ct0	lquestshuffler01_3_4_ps0	lquestshuffler01_3_4_bs0	lquestshuffler01_3_4_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	questshuffler01	pineapples	1277	6385	17	19155	8	31925	11	63850	8	3	1	13	24	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestshuffler01_3_0,lquestshuffler01_3_1,lquestshuffler01_3_2,lquestshuffler01_3_3,lquestshuffler01_3_0,lquestshuffler01_3_2,lquestshuffler01_3_1,lquestshuffler01_3_4,lquestshuffler01_3_3,lquestshuffler01_3_1,lquestshuffler01_3_2,lquestshuffler01_3_4,lquestshuffler01_3_3,lquestshuffler01_3_1,lquestshuffler01_3_1,lquestshuffler01_3_2,lquestshuffler01_3_4
+_brec	questshuffler01_3	superpiffle

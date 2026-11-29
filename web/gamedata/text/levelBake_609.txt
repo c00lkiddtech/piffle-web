@@ -1,0 +1,17 @@
+_dbc	l609_0_ct0	0	0	0	85	75	75	65
+_dbp	l609_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l609_0_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l609_0	0	l609_0_ct0	l609_0_ps0	l609_0_bs0	l609_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l609_1_ct0	0	0	0	0	0	100	100
+_dbp	l609_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l609_1_bs0	bombhorizontal	100	bombvertical	100
+_dlr	l609_1	0	l609_1_ct0	l609_1_ps0	l609_1_bs0	l609_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l609_2_ct0	0	0	0	0	65	100	100
+_dbp	l609_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l609_2_bs0	square	100	randomizer	100	pinata	100	squarehard	100	squareveryhard	100
+_dlr	l609_2	0	l609_2_ct0	l609_2_ps0	l609_2_bs0	l609_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	609	main	pinatas	2872	14360	18	43080	8	71800	11	143600	18	3	1	20	18	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|5|7|5|15|?pinata?pinata?angle?|	l609_0,l609_1,l609_2,l609_1,l609_1,l609_2,l609_1,l609_1,l609_2,l609_0,l609_1,l609_2,l609_1,l609_0,l609_1,l609_2,l609_1,l609_0
+_brec	609	superpiffle

@@ -1,0 +1,14 @@
+_dsr	lquestcanofpiffles01_3_0_sr0	plusonepowerup	plusonepowerup	iceleftright	iceleftright	iceleftright	randomizer	none
+_dsr	lquestcanofpiffles01_3_0_sr1	iceleftright	plusonepowerup	plusonepowerup	iceleftright	iceleftright	iceleftright	randomizer
+_dsr	lquestcanofpiffles01_3_0_sr2	iceleftright	iceleftright	plusonepowerup	plusonepowerup	iceleftright	iceleftright	iceleftright
+_dsr	lquestcanofpiffles01_3_0_sr3	randomizer	iceleftright	iceleftright	plusonepowerup	plusonepowerup	iceleftright	iceleftright
+_dlr	lquestcanofpiffles01_3_0	0	X	X	X	X	0	lquestcanofpiffles01_3_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	1	X	X	X	X	0	lquestcanofpiffles01_3_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	2	X	X	X	X	0	lquestcanofpiffles01_3_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	3	X	X	X	X	0	lquestcanofpiffles01_3_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	4	X	X	X	X	0	lquestcanofpiffles01_3_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	5	X	X	X	X	0	lquestcanofpiffles01_3_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	6	X	X	X	X	0	lquestcanofpiffles01_3_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestcanofpiffles01_3_0	7	X	X	X	X	0	lquestcanofpiffles01_3_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	questcanofpiffles01	clearAll	1872	9360	19	28080	8	46800	11	93600	8	3	1	8	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestcanofpiffles01_3_0,lquestcanofpiffles01_3_0,lquestcanofpiffles01_3_0

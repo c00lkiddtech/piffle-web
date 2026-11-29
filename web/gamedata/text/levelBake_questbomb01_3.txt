@@ -1,0 +1,11 @@
+_dbc	lquestbomb01_3_0_ct0	0	0	0	100	100	0	0
+_dbp	lquestbomb01_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestbomb01_3_0_bs0	angle	100	bombvertical	100
+_dlr	lquestbomb01_3_0	0	lquestbomb01_3_0_ct0	lquestbomb01_3_0_ps0	lquestbomb01_3_0_bs0	lquestbomb01_3_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestbomb01_3_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestbomb01_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestbomb01_3_1_bs0	angle	100	scatter	100
+_dlr	lquestbomb01_3_1	0	lquestbomb01_3_1_ct0	lquestbomb01_3_1_ps0	lquestbomb01_3_1_bs0	lquestbomb01_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	questbomb01	clearAll	5100	8000	16	14000	8	2825	11	5650	7	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestbomb01_3_0,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_1,lquestbomb01_3_0,lquestbomb01_3_0,lquestbomb01_3_1,lquestbomb01_3_1

@@ -1,0 +1,22 @@
+_dbc	l303_0_ct0	0	0	0	0	100	100	100
+_dbp	l303_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l303_0_bs0	scatter	100
+_dlr	l303_0	0	l303_0_ct0	l303_0_ps0	l303_0_bs0	l303_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l303_1_ct0	0	0	100	100	100	0	0
+_dbp	l303_1_ps0	0	0	100	100	100	0	0
+_dbsv1	l303_1_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	l303_1	0	l303_1_ct0	l303_1_ps0	l303_1_bs0	l303_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l303_2_ct0	0	0	100	100	100	100	0
+_dbp	l303_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l303_2_bs0	square	25	knock	90	scatter	100
+_dbsv1	l303_2_sec0	scatter	100
+_dlr	l303_2	0	l303_2_ct0	l303_2_ps0	l303_2_bs0	l303_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l303_3_ct0	0	0	100	100	100	0	0
+_dbp	l303_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l303_3_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	l303_3	0	l303_3_ct0	l303_3_ps0	l303_3_bs0	l303_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	303	main	clearAll	978	4890	12	18500	8	24450	11	48900	8	3	1	12	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l303_0,l303_1,l303_2,l303_0,l303_3,l303_2,l303_3,l303_0,l303_2,l303_2,l303_0,l303_2

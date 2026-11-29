@@ -1,0 +1,17 @@
+_dbc	l232_0_ct0	0	0	100	0	0	0	0
+_dbp	l232_0_ps0	0	0	100	100	100	0	0
+_dbsv1	l232_0_bs0	bombhorizontal	100	scatter	100
+_dlr	l232_0	0	l232_0_ct0	l232_0_ps0	l232_0_bs0	l232_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l232_1_ct0	0	0	0	0	100	100	100
+_dbp	l232_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l232_1_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	l232_1	0	l232_1_ct0	l232_1_ps0	l232_1_bs0	l232_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l232_2_ct0	0	0	0	0	100	100	100
+_dbp	l232_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l232_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l232_2	0	l232_2_ct0	l232_2_ps0	l232_2_bs0	l232_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	232	main	pineapples	5500	13550	10	25500	35	22275	43	44550	13	3	1	15	16	4|4|0|0|50|none|0.2|0.2|0.5|0.5|2|4|?|4|6|5|10|?jelly?scatterPiece?pineapple?|	l232_0,l232_1,l232_0,l232_2,l232_1,l232_2,l232_1,l232_0,l232_1,l232_2
+_brec	232	canofballs

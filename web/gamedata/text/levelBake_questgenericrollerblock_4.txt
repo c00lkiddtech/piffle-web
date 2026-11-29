@@ -1,0 +1,17 @@
+_dbc	lquestgenericrollerblock_4_0_ct0	0	0	0	40	100	80	75
+_dbp	lquestgenericrollerblock_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_4_0_bs0	square	25	angle	25	boulderrolling	100	plusonepowerup	10
+_dlr	lquestgenericrollerblock_4_0	0	lquestgenericrollerblock_4_0_ct0	lquestgenericrollerblock_4_0_ps0	lquestgenericrollerblock_4_0_bs0	lquestgenericrollerblock_4_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_4_1_ct0	0	100	100	100	0	0	0
+_dbp	lquestgenericrollerblock_4_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_4_1_bs0	knock	100
+_dbsv1	lquestgenericrollerblock_4_1_sec0	boulderrolling	100
+_dlr	lquestgenericrollerblock_4_1	0	lquestgenericrollerblock_4_1_ct0	lquestgenericrollerblock_4_1_ps0	lquestgenericrollerblock_4_1_bs0	lquestgenericrollerblock_4_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_4_2_ct0	0	0	0	100	100	100	0
+_dbp	lquestgenericrollerblock_4_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_4_2_bs0	angle	100	boulderrolling	100
+_dlr	lquestgenericrollerblock_4_2	0	lquestgenericrollerblock_4_2_ct0	lquestgenericrollerblock_4_2_ps0	lquestgenericrollerblock_4_2_bs0	lquestgenericrollerblock_4_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questgenericrollerblock	clearAll	3135	15675	25	47025	8	78375	11	156750	9	4	1	21	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_1,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_1,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_1,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_2,lquestgenericrollerblock_4_1,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_1,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_0,lquestgenericrollerblock_4_2,lquestgenericrollerblock_4_2,lquestgenericrollerblock_4_2

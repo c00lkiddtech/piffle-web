@@ -1,0 +1,12 @@
+_dsr	l65_0_sr0	none	none	iceleftright	squarehard	iceleftright	none	none
+_dlr	l65_0	0	X	X	X	X	0	l65_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l65_1_sr0	none	t:ball_gold	none	t:ball_gold	none	t:ball_gold	none
+_dlr	l65_1	0	X	X	X	X	0	l65_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l65_2_sr0	none	none	square	ooze	square	none	none
+_dsr	l65_2_sr1	none	none	none	square	none	none	none
+_dlr	l65_2	0	X	X	X	X	0	l65_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l65_2	1	X	X	X	X	0	l65_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	65	main	clearAll	900	3200	14	5000	26	10625	32	21250	9	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l65_0,l65_0,l65_0,l65_0,l65_0,l65_1,l65_2,l65_0,l65_0,l65_0,l65_2,l65_2

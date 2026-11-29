@@ -1,0 +1,26 @@
+_dbc	l73_0_ct0	0	0	100	100	25	100	0
+_dbp	l73_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l73_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	goldballcrate	25
+_dlr	l73_0	0	l73_0_ct0	l73_0_ps0	l73_0_bs0	l73_0_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l73_1_ct0	0	0	100	100	0	0	0
+_dbp	l73_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l73_1_bs0	square	100	angle	25	ooze	100
+_dlr	l73_1	0	l73_1_ct0	l73_1_ps0	l73_1_bs0	l73_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l73_2_sr0	iceleftright	square	none	square	none	square	iceleftright
+_dlr	l73_2	0	X	X	X	X	0	l73_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l73_3_ct0	0	0	0	100	30	75	65
+_dbc	l73_3_ct1	0	0	0	50	100	80	60
+_dbp	l73_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l73_3_bs0	square	100	angle	25
+_dlr	l73_3	0	l73_3_ct0	l73_3_ps0	l73_3_bs0	l73_3_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l73_3	1	l73_3_ct1	l73_3_ps0	l73_3_bs0	l73_3_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l73_4_ct0	0	100	35	0	0	0	0
+_dbp	l73_4_ps0	75	60	70	30	0	0	0
+_dbsv1	l73_4_bs0	square	100	angle	25
+_dlr	l73_4	0	l73_4_ct0	l73_4_ps0	l73_4_bs0	l73_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	73	main	clearAll	4500	9500	24	13500	18	29200	22	58400	8	3	1	6	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l73_0,l73_1,l73_0,l73_0,l73_0,l73_0,l73_0,l73_0,l73_1,l73_2,l73_1,l73_3,l73_0,l73_1,l73_3,l73_4,l73_1,l73_1,l73_0,l73_2,l73_3

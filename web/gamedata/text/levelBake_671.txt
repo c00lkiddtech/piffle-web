@@ -1,0 +1,23 @@
+_dbc	l671_0_ct0	0	0	0	100	0	0	0
+_dbp	l671_0_ps0	0	0	0	100	100	100	100
+_dbsv1	l671_0_bs0	square	100
+_dlr	l671_0	0	l671_0_ct0	l671_0_ps0	l671_0_bs0	l671_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l671_1_ct0	0	0	0	0	100	100	100
+_dbp	l671_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l671_1_bs0	polymorph:none	100	bombsquare	100	square	100	angle	100	squarehard	100	randomizer	75	plusonepowerup	45	polymorph	100
+_dbsv1	l671_1_sec0	bombsquare	100	randomizer	100	scatter	100	anchor	100
+_dlr	l671_1	0	l671_1_ct0	l671_1_ps0	l671_1_bs0	l671_1_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l671_2_ct0	0	0	0	0	100	0	0
+_dbp	l671_2_ps0	60	100	100	80	100	100	100
+_dbsv1	l671_2_bs0	square	100	pinata	100	polymorph:none	100	jelly	100
+_dlr	l671_2	0	l671_2_ct0	l671_2_ps0	l671_2_bs0	l671_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l671_3_ct0	0	0	0	100	100	100	100
+_dbp	l671_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l671_3_bs0	square	100	angle	25	bombhorizontal	100	iceleftright	100	jelly	100
+_dbsv1	l671_3_sec0	square	100	angle	100	bombsquare	100
+_dlr	l671_3	0	l671_3_ct0	l671_3_ps0	l671_3_bs0	l671_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	671	main	pinatas	2066	10330	18	30990	8	51650	11	103300	11	3	1	18	26	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|6|10|20|?pinata?anchor?iceLeftRight?|	l671_0,l671_1,l671_2,l671_1,l671_0,l671_2,l671_2,l671_1,l671_0,l671_3,l671_2,l671_1,l671_0,l671_2,l671_1,l671_0,l671_1,l671_2

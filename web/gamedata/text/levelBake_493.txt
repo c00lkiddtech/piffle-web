@@ -1,0 +1,35 @@
+_dsr	l493_0_sr0	none	hermit:armouredsquareoneside:90	hermit:armouredsquareoneside:0	randomizer	hermit:armouredsquareoneside:90	hermit:armouredsquareoneside:270	none
+_dsr	l493_0_sr1	none	hermit:scatter	hermit:armouredsquareoneside:90	none	hermit:armouredangle:180	hermit:armouredsquareoneside	none
+_dsr	l493_0_sr2	randomizer	hermit:bombhorizontal	hermit:pinata	none	hermit:bombsquare	hermit:bombvertical	randomizer
+_dsr	l493_0_sr3	none	jelly:goldballcrate	jelly:ooze	randomizer	jelly:pinata	knock:hermit	none
+_dsr	l493_0_sr4	none	knock:jelly	jelly:ooze	randomizer	jelly:ooze	polymorph:plusonepowerup	none
+_dlr	l493_0	0	X	X	X	X	0	l493_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_0	1	X	X	X	X	0	l493_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_0	2	X	X	X	X	0	l493_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_0	3	X	X	X	X	0	l493_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_0	4	X	X	X	X	0	l493_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l493_1_sr0	none	hermit:squareveryhard:90	hermit:armouredsquareoneside:0	randomizer	hermit:squareveryhard:90	hermit:armouredsquareoneside:270	none
+_dsr	l493_1_sr1	none	hermit:scatter	hermit:armouredsquareoneside:90	none	hermit:armouredsquaretwosides:180	hermit:armouredsquareoneside	none
+_dsr	l493_1_sr2	randomizer	hermit:bombhorizontal	hermit:pinata	none	hermit:bombsquare	hermit:bombvertical	randomizer
+_dsr	l493_1_sr3	none	jelly:goldballcrate	jelly:ooze	randomizer	jelly:ooze	knock:hermit	none
+_dsr	l493_1_sr4	none	knock:jelly	jelly:pinata	randomizer	jelly:ooze	polymorph:plusonepowerup	none
+_dlr	l493_1	0	X	X	X	X	0	l493_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_1	1	X	X	X	X	0	l493_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_1	2	X	X	X	X	0	l493_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_1	3	X	X	X	X	0	l493_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_1	4	X	X	X	X	0	l493_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l493_2_sr0	none	hermit:squareveryhard:90	hermit:armouredsquareoneside:0	randomizer	hermit:squareveryhard:90	hermit:armouredsquareoneside:270	none
+_dsr	l493_2_sr1	none	hermit:scatter	hermit:armouredsquareoneside:90	none	hermit:armouredsquaretwosides:180	hermit:armouredsquareoneside	none
+_dsr	l493_2_sr2	randomizer	hermit:bombhorizontal	hermit:pinata	none	hermit:bombsquare	hermit:bombvertical	randomizer
+_dsr	l493_2_sr3	none	jelly:goldballcrate	jelly:ooze	randomizer	jelly:ooze	knock:hermit	none
+_dsr	l493_2_sr4	none	knock:jelly	jelly:scatter	randomizer	jelly:bombsquare	polymorph:plusonepowerup	none
+_dlr	l493_2	0	X	X	X	X	0	l493_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_2	1	X	X	X	X	0	l493_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_2	2	X	X	X	X	0	l493_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_2	3	X	X	X	X	0	l493_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l493_2	4	X	X	X	X	0	l493_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	493	main	clearAll	2094	10470	15	31410	8	52350	11	104700	14	3	1	12	10	4|4|10|0|0|none|0.4|0.5|0.5|0.5|2|4|?|1|3|5|10|?|	l493_0,l493_1,l493_2
+_brec	493	superpiffle,bouncevision

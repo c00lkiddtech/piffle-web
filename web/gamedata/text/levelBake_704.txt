@@ -1,0 +1,19 @@
+_dbc	l704_0_ct0	0	0	0	35	100	100	60
+_dbp	l704_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l704_0_bs0	angle	65	rotating	100	direction	40
+_dlr	l704_0	0	l704_0_ct0	l704_0_ps0	l704_0_bs0	l704_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l704_1_ct0	0	0	0	100	100	100	80
+_dbc	l704_1_ct1	0	0	0	0	100	0	0
+_dbp	l704_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l704_1_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	l704_1_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	l704_1	0	l704_1_ct0	l704_1_ps0	l704_1_bs0	l704_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l704_1	1	l704_1_ct1	l704_1_ps0	l704_1_bs1	l704_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l704_2_ct0	0	0	100	100	100	100	0
+_dbp	l704_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l704_2_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l704_2	0	l704_2_ct0	l704_2_ps0	l704_2_bs0	l704_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	704	main	pinatas	2947	14735	25	44205	8	73675	11	147350	11	3	1	18	36	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l704_0,l704_1,l704_2,l704_0,l704_1,l704_2,l704_0,l704_1,l704_2,l704_0,l704_1,l704_1,l704_0,l704_2,l704_2,l704_1,l704_2,l704_2,l704_0

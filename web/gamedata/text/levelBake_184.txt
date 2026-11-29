@@ -1,0 +1,16 @@
+_dbc	l184_0_ct0	0	0	100	0	0	0	0
+_dbc	l184_0_ct1	0	0	100	100	0	0	0
+_dbc	l184_0_ct2	0	0	100	100	100	0	0
+_dbp	l184_0_ps0	0	0	0	100	100	100	0
+_dbp	l184_0_ps1	0	0	100	100	100	100	0
+_dbsv1	l184_0_bs0	square	100	angle	25	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100
+_dbsv1	l184_0_bs1	square	100	angle	25	randomizer	100
+_dbsv1	l184_0_bs2	rotating	100	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100
+_dbsv1	l184_0_bs3	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	rotating	100	randomizer	100	polymorph:none	100
+_dlr	l184_0	0	l184_0_ct0	l184_0_ps0	l184_0_bs0	l184_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l184_0	1	l184_0_ct0	l184_0_ps0	l184_0_bs1	l184_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l184_0	2	l184_0_ct1	l184_0_ps1	l184_0_bs2	l184_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l184_0	3	l184_0_ct2	l184_0_ps0	l184_0_bs3	l184_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	184	main	clearAll	2500	6500	22	8500	35	34475	43	68950	11	3	1	16	26	0|0|0|0|0|none|0.4|0.8000001|0.5|0.9000001|2|4|?armouredSquareOneSide?armouredSquareTwoSides?angle?|2|5|5|25|?rotating?armouredSquareOneSide?armouredSquareTwoSides?|	l184_0,l184_0,l184_0,l184_0,l184_0,l184_0
+_brec	184	bouncevision

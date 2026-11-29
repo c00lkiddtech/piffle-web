@@ -1,0 +1,17 @@
+_dbc	l273_0_ct0	0	0	0	100	100	100	0
+_dbp	l273_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l273_0_bs0	square	100	boulderrolling	100	icerolling	100
+_dlr	l273_0	0	l273_0_ct0	l273_0_ps0	l273_0_bs0	l273_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l273_1_ct0	0	0	0	100	100	50	0
+_dbp	l273_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l273_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	boulderrolling	100	icerolling	100
+_dlr	l273_1	0	l273_1_ct0	l273_1_ps0	l273_1_bs0	l273_1_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l273_2_ct0	0	0	100	100	25	100	0
+_dbp	l273_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l273_2_bs0	icerolling	100
+_dlr	l273_2	0	l273_2_ct0	l273_2_ps0	l273_2_bs0	l273_2_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	273	main	clearAll	2000	6500	13	16000	8	23450	11	46900	9	4	1	17	10	0|0|10|0|0|none|0.3|1|0.5|1|2|4|?|1|3|5|10|?|	l273_0,l273_1,l273_1,l273_2,l273_0,l273_1,l273_1,l273_0,l273_2,l273_2,l273_1,l273_2,l273_0
+_brec	273	bouncevision

@@ -1,0 +1,27 @@
+_dbc	lquestgenericrollerblock_5_0_ct0	0	0	0	0	100	100	0
+_dbp	lquestgenericrollerblock_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_5_0_bs0	angle	10	plusonepowerup	100
+_dlr	lquestgenericrollerblock_5_0	0	lquestgenericrollerblock_5_0_ct0	lquestgenericrollerblock_5_0_ps0	lquestgenericrollerblock_5_0_bs0	lquestgenericrollerblock_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_5_1_ct0	0	0	0	100	100	50	0
+_dbp	lquestgenericrollerblock_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_5_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	boulderrolling	100	icerolling	100
+_dlr	lquestgenericrollerblock_5_1	0	lquestgenericrollerblock_5_1_ct0	lquestgenericrollerblock_5_1_ps0	lquestgenericrollerblock_5_1_bs0	lquestgenericrollerblock_5_1_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_5_2_ct0	0	0	5	100	100	45	0
+_dbp	lquestgenericrollerblock_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_5_2_bs0	boulderrolling	100	randomizer	70
+_dlr	lquestgenericrollerblock_5_2	0	lquestgenericrollerblock_5_2_ct0	lquestgenericrollerblock_5_2_ps0	lquestgenericrollerblock_5_2_bs0	lquestgenericrollerblock_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_5_3_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericrollerblock_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_5_3_bs0	square	100	angle	25	ooze	100
+_dlr	lquestgenericrollerblock_5_3	0	lquestgenericrollerblock_5_3_ct0	lquestgenericrollerblock_5_3_ps0	lquestgenericrollerblock_5_3_bs0	lquestgenericrollerblock_5_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericrollerblock_5_4_ct0	0	0	0	40	100	80	75
+_dbp	lquestgenericrollerblock_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericrollerblock_5_4_bs0	square	25	angle	25	boulderrolling	100	plusonepowerup	10	squareveryhard	60
+_dlr	lquestgenericrollerblock_5_4	0	lquestgenericrollerblock_5_4_ct0	lquestgenericrollerblock_5_4_ps0	lquestgenericrollerblock_5_4_bs0	lquestgenericrollerblock_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericrollerblock	clearAll	1614	8070	20	24210	8	40350	11	80700	9	3	1	17	10	4|4|10|0|0|none|0.2|0.2|0.4|0.6|2|4|?|1|3|5|10|?|	lquestgenericrollerblock_5_0,lquestgenericrollerblock_5_1,lquestgenericrollerblock_5_2,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_2,lquestgenericrollerblock_5_1,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_4,lquestgenericrollerblock_5_4,lquestgenericrollerblock_5_0,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_2,lquestgenericrollerblock_5_4,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_0,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_4,lquestgenericrollerblock_5_3,lquestgenericrollerblock_5_4,lquestgenericrollerblock_5_2
+_brec	questgenericrollerblock_5	superpiffle

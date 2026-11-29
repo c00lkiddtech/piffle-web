@@ -1,0 +1,15 @@
+_dbc	l245_0_ct0	0	0	100	100	100	0	0
+_dbp	l245_0_ps0	0	0	0	100	100	100	100
+_dbsv1	l245_0_bs0	square	80	squarehard	40	bombvertical	100	randomizer	100
+_dlr	l245_0	0	l245_0_ct0	l245_0_ps0	l245_0_bs0	l245_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l245_1_ct0	0	0	100	100	100	100	0
+_dbc	l245_1_ct1	0	0	0	0	100	0	0
+_dbp	l245_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l245_1_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100
+_dbsv1	l245_1_bs1	square	100	angle	25	bombhorizontal	100
+_dlr	l245_1	0	l245_1_ct0	l245_1_ps0	l245_1_bs0	l245_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l245_1	1	l245_1_ct1	l245_1_ps0	l245_1_bs1	l245_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	245	main	clearAll	3500	7000	14	9500	8	23475	11	46950	10	3	1	16	10	4|4|0|10|10|none|0.2|0.2|0.5|0.5|4|7|?squareHard?boulderRolling?rotating?|3|4|6|25|?squareVeryHard?rotating?randomizer?|	l245_0,l245_0,l245_1,l245_0,l245_0,l245_0,l245_0,l245_1,l245_0,l245_0,l245_0,l245_0,l245_0
+_hdlv	245

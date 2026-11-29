@@ -1,0 +1,17 @@
+_dbc	l187_0_ct0	0	0	0	100	100	100	100
+_dbp	l187_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l187_0_bs0	square	100	angle	100	rotating	100	bombsquare	100	icerolling	100	iceleftright	100	randomizer	100	polymorph:none	100
+_dlr	l187_0	0	l187_0_ct0	l187_0_ps0	l187_0_bs0	l187_0_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l187_1_ct0	0	0	0	0	100	100	0
+_dbp	l187_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l187_1_bs0	square	100	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l187_1_sec0	square	100	plusonepowerup	100	randomizer	100
+_dlr	l187_1	0	l187_1_ct0	l187_1_ps0	l187_1_bs0	l187_1_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l187_2_ct0	0	0	0	0	0	0	100
+_dbp	l187_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l187_2_bs0	square	80	squarehard	40
+_dlr	l187_2	0	l187_2_ct0	l187_2_ps0	l187_2_bs0	l187_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	187	main	clearAll	2000	7500	13	13000	35	27775	43	55550	10	3	1	15	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l187_0,l187_0,l187_1,l187_0,l187_0,l187_1,l187_2,l187_0,l187_1,l187_0,l187_0,l187_2,l187_1

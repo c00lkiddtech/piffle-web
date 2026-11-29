@@ -1,0 +1,24 @@
+_dbc	l917_0_ct0	0	0	100	100	100	100	0
+_dbp	l917_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l917_0_bs0	polymorph	100
+_dbsv1	l917_0_sec0	goldballcrate	50	bombsquare	75	plusonepowerup	100	angle	100	squarehard	75
+_dlr	l917_0	0	l917_0_ct0	l917_0_ps0	l917_0_bs0	l917_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l917_1_ct0	0	0	0	0	100	100	100
+_dbc	l917_1_ct1	0	0	100	100	100	100	100
+_dbc	l917_1_ct2	0	0	0	0	0	100	5
+_dbc	l917_1_ct3	0	0	0	0	95	100	100
+_dbp	l917_1_ps0	100	100	100	100	100	0	100
+_dbp	l917_1_ps1	100	100	100	100	0	0	100
+_dbp	l917_1_ps2	100	100	100	100	15	0	100
+_dbsv1	l917_1_bs0	square	100	angle	25	plusonepowerup	100
+_dbsv1	l917_1_bs1	angle	25	squareveryhard	100
+_dbsv1	l917_1_bs2	square	40	angle	25	plusonepowerup	100	squareveryhard	100
+_dbsv1	l917_1_bs3	plusonepowerup	90
+_dlr	l917_1	0	l917_1_ct0	l917_1_ps0	l917_1_bs0	l917_1_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l917_1	1	l917_1_ct1	l917_1_ps1	l917_1_bs1	l917_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l917_1	2	l917_1_ct2	l917_1_ps2	l917_1_bs2	l917_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l917_1	3	l917_1_ct3	l917_1_ps0	l917_1_bs3	l917_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	917	main	pineapples	5083	25415	25	76245	8	127075	11	254150	23	4	1	42	16	4|4|10|0|10|none|0.3|0.4|0.5|0.6|2|4|?|4|5|5|18|?pineapple?randomizer?shelled?|	l917_0,l917_0,l917_1,l917_0,l917_1,l917_0,l917_0,l917_1,l917_0,l917_0,l917_1,l917_0,l917_0,l917_0
+_brec	917	canofballs,superpiffle

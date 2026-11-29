@@ -1,0 +1,12 @@
+_dbc	l111_0_ct0	0	0	0	100	100	100	100
+_dbp	l111_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l111_0_bs0	square	100	angle	25	bombsquare	100	bombhorizontal	100	bombvertical	100	iceleftright	100	randomizer	100	plusonepowerup	100	goldballcrate	25
+_dlr	l111_0	0	l111_0_ct0	l111_0_ps0	l111_0_bs0	l111_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l111_1_ct0	0	0	100	100	100	100	0
+_dbp	l111_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l111_1_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100	bombhorizontal	100	bombvertical	100
+_dlr	l111_1	0	l111_1_ct0	l111_1_ps0	l111_1_bs0	l111_1_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	111	main	clearAll	2500	5500	13	9500	35	14950	43	29900	8	3	1	8	16	5|5|0|20|20|none|0.2|0.2|0.5|0.5|2|4|?ooze?armouredSquareOneSide?ooze?|4|6|10|25|?ooze?ooze?ooze?|	l111_0,l111_1,l111_0,l111_1,l111_0,l111_0,l111_1,l111_1,l111_0,l111_0,l111_0,l111_0,l111_0
+_brec	111	canofballs

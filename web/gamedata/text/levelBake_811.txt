@@ -1,0 +1,22 @@
+_dbc	l811_0_ct0	0	0	100	100	100	100	0
+_dbp	l811_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l811_0_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l811_0	0	l811_0_ct0	l811_0_ps0	l811_0_bs0	l811_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l811_1_ct0	0	0	0	0	100	100	100
+_dbp	l811_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l811_1_bs0	iceleftright	100	randomizer	100
+_dlr	l811_1	0	l811_1_ct0	l811_1_ps0	l811_1_bs0	l811_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l811_2_ct0	0	0	0	100	100	100	100
+_dbp	l811_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l811_2_bs0	iceleftright	100
+_dlr	l811_2	0	l811_2_ct0	l811_2_ps0	l811_2_bs0	l811_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l811_3_ct0	0	0	45	100	35	5	0
+_dbp	l811_3_ps0	100	100	100	0	100	100	100
+_dbsv1	l811_3_bs0	iceleftright	100	plusonepowerup	10	direction	45
+_dlr	l811_3	0	l811_3_ct0	l811_3_ps0	l811_3_bs0	l811_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	811	main	pineapples	3023	15115	20	45345	8	75575	11	151150	20	3	1	50	24	4|4|10|0|10|none|0.3|0.4|0.9000001|1|2|4|?|1|3|5|10|?iceLeftRight?pineapple?randomizer?|	l811_0,l811_1,l811_2,l811_3,l811_0,l811_2,l811_0,l811_0,l811_1,l811_2,l811_3,l811_0,l811_2,l811_0,l811_3,l811_1,l811_0,l811_0,l811_0,l811_2
+_brec	811	canofballs

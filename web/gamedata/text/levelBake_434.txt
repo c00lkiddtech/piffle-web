@@ -1,0 +1,14 @@
+_dbc	l434_0_ct0	0	0	0	0	100	100	0
+_dbp	l434_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l434_0_bs0	iceleftright	100	icerolling	100	jelly	100
+_dlr	l434_0	0	l434_0_ct0	l434_0_ps0	l434_0_bs0	l434_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l434_1_ct0	0	0	100	100	100	100	0
+_dbp	l434_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l434_1_bs0	iceleftright	100	plusonepowerup	100
+_dlr	l434_1	0	l434_1_ct0	l434_1_ps0	l434_1_bs0	l434_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l434_2_sr0	iceleftright	iceleftright	none	iceleftright	plusonepowerup	iceleftright	iceleftright
+_dlr	l434_2	0	X	X	X	X	0	l434_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	434	main	clearAll	1416	7080	17	21240	35	35400	43	70800	10	3	1	18	21	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l434_0,l434_1,l434_0,l434_1,l434_0,l434_1,l434_0,l434_1,l434_0,l434_2,l434_1,l434_0,l434_1,l434_0,l434_1,l434_0,l434_1

@@ -1,0 +1,30 @@
+_dsr	lholiday02_1_0_sr0	t:ball_standard	none	knock:bombsquare	knock:pinata	none	none	t:ball_standard
+_dsr	lholiday02_1_0_sr1	bombsquare	bombsquare	plusonepowerup	none	t:ball_standard	pinata	pinata
+_dsr	lholiday02_1_0_sr2	pinata	pinata	t:ball_standard	none	plusonepowerup	bombsquare	bombsquare
+_dsr	lholiday02_1_0_sr3	pinata	pinata	plusonepowerup	none	t:ball_standard	pinata	pinata
+_dsr	lholiday02_1_0_sr4	iceleftright	pinata	t:ball_standard	none	plusonepowerup	pinata	bombhorizontal
+_dsr	lholiday02_1_0_sr5	bombhorizontal	pinata	t:ball_standard	none	plusonepowerup	pinata	iceleftright
+_dsr	lholiday02_1_0_sr6	knock:pinata	pinata	t:ball_standard	none	plusonepowerup	pinata	pinata
+_dsr	lholiday02_1_0_sr7	iceleftright	pinata	plusonepowerup	none	t:ball_standard	pinata	pinata
+_dsr	lholiday02_1_0_sr8	pinata	knock:pinata	t:ball_standard	none	plusonepowerup	pinata	knock:pinata
+_dsr	lholiday02_1_0_sr9	pinata	pinata	plusonepowerup	none	t:ball_standard	pinata	iceleftright
+_dsr	lholiday02_1_0_sr10	pinata	pinata	t:ball_standard	none	plusonepowerup	knock:pinata	pinata
+_dsr	lholiday02_1_0_sr11	iceleftright	knock:pinata	plusonepowerup	none	t:ball_standard	pinata	pinata
+_dsr	lholiday02_1_0_sr12	pinata	pinata	t:ball_standard	none	plusonepowerup	pinata	pinata
+_dlr	lholiday02_1_0	0	X	X	X	X	0	lholiday02_1_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	1	X	X	X	X	0	lholiday02_1_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	2	X	X	X	X	0	lholiday02_1_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	3	X	X	X	X	0	lholiday02_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	4	X	X	X	X	0	lholiday02_1_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	5	X	X	X	X	0	lholiday02_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	6	X	X	X	X	0	lholiday02_1_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	7	X	X	X	X	0	lholiday02_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	8	X	X	X	X	0	lholiday02_1_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	9	X	X	X	X	0	lholiday02_1_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	10	X	X	X	X	0	lholiday02_1_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	11	X	X	X	X	0	lholiday02_1_0_sr9	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	12	X	X	X	X	0	lholiday02_1_0_sr10	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	13	X	X	X	X	0	lholiday02_1_0_sr11	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lholiday02_1_0	14	X	X	X	X	0	lholiday02_1_0_sr12	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	holiday02	pinatas	2138	10690	15	32070	8	53450	11	106900	11	3	1	10	14	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lholiday02_1_0

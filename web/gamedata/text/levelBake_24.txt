@@ -1,0 +1,10 @@
+_dbc	l24_0_ct0	0	0	100	100	100	100	0
+_dbp	l24_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l24_0_bs0	randomizer	100
+_dlr	l24_0	0	l24_0_ct0	l24_0_ps0	l24_0_bs0	l24_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l24_1_sr0	randomizer	randomizer	square	iceleftright	square	randomizer	randomizer
+_dlr	l24_1	0	X	X	X	X	0	l24_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	24	main	clearAll	135	400	10	590	8	3375	11	6750	6	3	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l24_0,l24_1,l24_0,l24_1,l24_0,l24_1,l24_0,l24_1,l24_0,l24_1
+_brec	24	bouncevision,superpiffle

@@ -1,0 +1,19 @@
+_dbc	lquestgenericlobster_4_0_ct0	0	0	70	100	100	80	0
+_dbp	lquestgenericlobster_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericlobster_4_0_bs0	square	95	angle	85	hermit	90
+_dbsv1	lquestgenericlobster_4_0_sec0	goldballcrate	100	square	40
+_dlr	lquestgenericlobster_4_0	0	lquestgenericlobster_4_0_ct0	lquestgenericlobster_4_0_ps0	lquestgenericlobster_4_0_bs0	lquestgenericlobster_4_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericlobster_4_1_ct0	0	0	35	100	45	40	0
+_dbp	lquestgenericlobster_4_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericlobster_4_1_bs0	square	65	angle	70	hermit	100
+_dbsv1	lquestgenericlobster_4_1_sec0	knock	100
+_dlr	lquestgenericlobster_4_1	0	lquestgenericlobster_4_1_ct0	lquestgenericlobster_4_1_ps0	lquestgenericlobster_4_1_bs0	lquestgenericlobster_4_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericlobster_4_2_ct0	0	0	0	0	0	100	0
+_dbp	lquestgenericlobster_4_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericlobster_4_2_bs0	square	80	squarehard	40
+_dbsv1	lquestgenericlobster_4_2_sec0	angle	100
+_dlr	lquestgenericlobster_4_2	0	lquestgenericlobster_4_2_ct0	lquestgenericlobster_4_2_ps0	lquestgenericlobster_4_2_bs0	lquestgenericlobster_4_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questgenericlobster	clearAll	1582	7910	15	23730	8	39550	11	79100	9	3	1	15	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericlobster_4_0,lquestgenericlobster_4_1,lquestgenericlobster_4_2,lquestgenericlobster_4_1,lquestgenericlobster_4_0,lquestgenericlobster_4_1,lquestgenericlobster_4_2,lquestgenericlobster_4_1,lquestgenericlobster_4_1,lquestgenericlobster_4_1,lquestgenericlobster_4_0,lquestgenericlobster_4_1,lquestgenericlobster_4_2,lquestgenericlobster_4_2,lquestgenericlobster_4_0

@@ -1,0 +1,43 @@
+_dsr	larieltestmap_139_0_sr0	armouredsquareoneside:180	armouredsquareoneside:90	armouredsquareoneside:0	none	none	randomizer	t:ball_standard
+_dsr	larieltestmap_139_0_sr1	armouredsquareoneside:90	armouredsquareoneside:0	armouredsquareoneside:270	plusonepowerup	armouredsquareoneside:180	armouredsquareoneside:90	armouredsquareoneside:0
+_dsr	larieltestmap_139_0_sr2	scatter	pinata	scatter	none	armouredsquareoneside:90	armouredsquareoneside:0	armouredsquareoneside:270
+_dsr	larieltestmap_139_0_sr3	t:ball_standard	t:ball_standard	t:ball_standard	none	scatter	pinata	scatter
+_dlr	larieltestmap_139_0	0	X	X	X	X	0	larieltestmap_139_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_0	1	X	X	X	X	0	larieltestmap_139_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_0	2	X	X	X	X	0	larieltestmap_139_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_0	3	X	X	X	X	0	larieltestmap_139_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_139_1_sr0	t:ball_standard	t:ball_standard	t:ball_standard	none	scatter	pinata	scatter
+_dsr	larieltestmap_139_1_sr1	scatter	pinata	scatter	none	armouredangle:180	armouredsquareoneside:0	armouredsquareoneside:270
+_dsr	larieltestmap_139_1_sr2	armouredsquareoneside:90	armouredsquareoneside:0	armouredsquareoneside:270	none	armouredsquareoneside:180	armouredsquaretwosides:90	armouredangle:180
+_dsr	larieltestmap_139_1_sr3	armouredangle:90	armouredsquaretwosides:90	armouredangle:180	none	t:ball_standard	plusonepowerup	t:ball_standard
+_dsr	larieltestmap_139_1_sr4	pinata	pinata	none	none	none	pinata	pinata
+_dlr	larieltestmap_139_1	0	X	X	X	X	0	larieltestmap_139_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_1	1	X	X	X	X	0	larieltestmap_139_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_1	2	X	X	X	X	0	larieltestmap_139_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_1	3	X	X	X	X	0	larieltestmap_139_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_1	4	X	X	X	X	0	larieltestmap_139_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_139_2_sr0	t:ball_standard	t:ball_standard	t:ball_standard	none	scatter	pinata	scatter
+_dsr	larieltestmap_139_2_sr1	scatter	pinata	scatter	none	armouredsquareoneside:90	armouredsquareoneside:0	armouredsquareoneside:270
+_dsr	larieltestmap_139_2_sr2	armouredsquareoneside:90	armouredsquareoneside:0	armouredsquareoneside:270	plusonepowerup	armouredsquareoneside:180	armouredsquareoneside:90	armouredsquareoneside:0
+_dsr	larieltestmap_139_2_sr3	armouredsquareoneside:180	armouredsquareoneside:90	armouredsquareoneside:0	none	none	randomizer	t:ball_standard
+_dsr	larieltestmap_139_2_sr4	none	pinata	none	none	none	pinata	none
+_dlr	larieltestmap_139_2	0	X	X	X	X	0	larieltestmap_139_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_2	1	X	X	X	X	0	larieltestmap_139_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_2	2	X	X	X	X	0	larieltestmap_139_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_2	3	X	X	X	X	0	larieltestmap_139_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_2	4	X	X	X	X	0	larieltestmap_139_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_139_3_sr0	scatter	pinata	scatter	none	t:ball_standard	t:ball_standard	t:ball_standard
+_dsr	larieltestmap_139_3_sr1	armouredsquareoneside:270	armouredsquareoneside:0	armouredangle:180	none	scatter	pinata	scatter
+_dsr	larieltestmap_139_3_sr2	armouredangle:180	armouredsquaretwosides:90	armouredsquareoneside:180	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredsquareoneside:90
+_dsr	larieltestmap_139_3_sr3	t:ball_standard	plusonepowerup	t:ball_standard	none	armouredangle:180	armouredsquaretwosides:90	armouredangle:90
+_dsr	larieltestmap_139_3_sr4	pinata	pinata	none	none	none	pinata	pinata
+_dlr	larieltestmap_139_3	0	X	X	X	X	0	larieltestmap_139_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_3	1	X	X	X	X	0	larieltestmap_139_3_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_3	2	X	X	X	X	0	larieltestmap_139_3_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_3	3	X	X	X	X	0	larieltestmap_139_3_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_139_3	4	X	X	X	X	0	larieltestmap_139_3_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	139	arieltestmap	pinatas	9000	13000	19	16500	8	2825	11	5650	6	3	1	3	8	4|4|10|0|0|armouredSquareTwoSides|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_139_0,larieltestmap_139_1,larieltestmap_139_2,larieltestmap_139_3

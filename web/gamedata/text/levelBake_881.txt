@@ -1,0 +1,22 @@
+_dsr	l881_0_sr0	knock:jelly	plusonepowerup	t:ball_standard	t:ball_standard	t:ball_standard	knock:goldballcrate	t:ball_standard
+_dsr	l881_0_sr1	t:ball_gold	jelly:gem	bombhorizontal	t:ball_standard	t:ball_standard	jelly:ooze	plusonepowerup
+_dsr	l881_0_sr2	ooze	t:ball_gold	jelly:ooze	t:ball_standard	jelly:ooze	t:ball_gold	bombvertical
+_dsr	l881_0_sr3	t:ball_standard	jelly:ooze	plusonepowerup	t:ball_standard	ooze	jelly:gem	bombhorizontal
+_dsr	l881_0_sr4	knock:gem	t:ball_gold	jelly:gem	none	plusonepowerup	t:ball_gold	jelly:gem
+_dsr	l881_0_sr5	jelly:gem	t:gem	plusonepowerup	none	none	jelly:gem	t:gem
+_dsr	l881_0_sr6	t:gem	t:ball_gold	jelly:gem	none	jelly:ooze	none	plusonepowerup
+_dsr	l881_0_sr7	plusonepowerup	jelly:ooze	t:gem	none	none	none	jelly:ooze
+_dsr	l881_0_sr8	jelly:gem	ooze	plusonepowerup	none	plusonepowerup	jelly:gem	t:gem
+_dsr	l881_0_sr9	plusonepowerup	t:gem	none	t:gem	jelly:ooze	plusonepowerup	t:gem
+_dlr	l881_0	0	X	X	X	X	0	l881_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	1	X	X	X	X	0	l881_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	2	X	X	X	X	0	l881_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	3	X	X	X	X	0	l881_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	4	X	X	X	X	0	l881_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	5	X	X	X	X	0	l881_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	6	X	X	X	X	0	l881_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	7	X	X	X	X	0	l881_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	8	X	X	X	X	0	l881_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l881_0	9	X	X	X	X	0	l881_0_sr9	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	881	main	gems	2582	12910	10	38730	8	64550	11	129100	14	3	1	35	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l881_0

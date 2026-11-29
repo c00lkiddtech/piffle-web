@@ -1,0 +1,24 @@
+_dbc	l521_0_ct0	0	0	100	100	0	0	0
+_dbp	l521_0_ps0	0	0	0	0	100	100	100
+_dbsv1	l521_0_bs0	square	100	bombsquare	100
+_dlr	l521_0	0	l521_0_ct0	l521_0_ps0	l521_0_bs0	l521_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l521_1_ct0	0	0	100	100	100	0	0
+_dbp	l521_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l521_1_bs0	square	100	angle	25	hermit	100
+_dbsv1	l521_1_sec0	bombsquare	100	knock	100
+_dlr	l521_1	0	l521_1_ct0	l521_1_ps0	l521_1_bs0	l521_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l521_2_ct0	0	0	40	100	100	40	0
+_dbp	l521_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l521_2_bs0	square	100	angle	75	hermit	65
+_dbsv1	l521_2_sec0	goldballcrate	100	plusonepowerup	100
+_dlr	l521_2	0	l521_2_ct0	l521_2_ps0	l521_2_bs0	l521_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l521_3_ct0	0	0	0	0	100	5	100
+_dbp	l521_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l521_3_bs0	square	100	jelly	100	armouredsquaretwosides	100	armouredangle	100
+_dlr	l521_3	0	l521_3_ct0	l521_3_ps0	l521_3_bs0	l521_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	521	main	clearAll	1990	9950	16	29850	8	49750	11	99500	10	3	1	20	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l521_0,l521_1,l521_2,l521_3,l521_1,l521_2,l521_3,l521_0,l521_2,l521_1,l521_2,l521_2,l521_1,l521_2,l521_3,l521_0,l521_2
+_brec	521	canofballs

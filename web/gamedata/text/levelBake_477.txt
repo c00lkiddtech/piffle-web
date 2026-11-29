@@ -1,0 +1,22 @@
+_dbc	l477_0_ct0	0	0	100	100	100	100	0
+_dbp	l477_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l477_0_bs0	square	100	angle	25	hermit	100
+_dlr	l477_0	0	l477_0_ct0	l477_0_ps0	l477_0_bs0	l477_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l477_1_ct0	0	0	100	100	100	100	0
+_dbp	l477_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l477_1_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l477_1	0	l477_1_ct0	l477_1_ps0	l477_1_bs0	l477_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l477_2_ct0	0	0	100	100	100	0	0
+_dbp	l477_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l477_2_bs0	square	100	angle	25	hermit	100
+_dbsv1	l477_2_sec0	bombsquare	100	knock	100
+_dlr	l477_2	0	l477_2_ct0	l477_2_ps0	l477_2_bs0	l477_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l477_3_ct0	0	0	0	0	100	100	100
+_dbp	l477_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l477_3_bs0	angle	100	pinata	100
+_dlr	l477_3	0	l477_3_ct0	l477_3_ps0	l477_3_bs0	l477_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	477	main	pinatas	1622	8110	18	24330	8	40550	11	81100	8	3	1	13	38	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l477_0,l477_1,l477_0,l477_2,l477_1,l477_3,l477_0,l477_1,l477_1,l477_1,l477_0,l477_1,l477_1,l477_0,l477_2,l477_1,l477_1,l477_0

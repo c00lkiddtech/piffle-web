@@ -1,0 +1,19 @@
+_dbc	l87_0_ct0	0	0	0	100	100	50	0
+_dbp	l87_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l87_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l87_0	0	l87_0_ct0	l87_0_ps0	l87_0_bs0	l87_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l87_1_ct0	0	0	100	100	100	100	0
+_dbc	l87_1_ct1	0	0	0	0	100	100	100
+_dbp	l87_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l87_1_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	l87_1_bs1	angle	25	iceleftright	100
+_dlr	l87_1	0	l87_1_ct0	l87_1_ps0	l87_1_bs0	l87_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l87_1	1	l87_1_ct1	l87_1_ps0	l87_1_bs1	l87_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l87_2_ct0	0	0	0	0	0	100	100
+_dbp	l87_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l87_2_bs0	iceleftright	100	icerolling	100	randomizer	100
+_dlr	l87_2	0	l87_2_ct0	l87_2_ps0	l87_2_bs0	l87_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	87	main	clearAll	4500	8700	18	12000	28	16825	35	33650	8	3	1	7	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l87_0,l87_1,l87_2,l87_2,l87_1,l87_1,l87_0,l87_1,l87_1,l87_0,l87_2,l87_0,l87_1

@@ -1,0 +1,21 @@
+_dbc	lquesthalloween_5_0_ct0	0	0	0	100	100	100	80
+_dbc	lquesthalloween_5_0_ct1	0	0	0	0	100	0	0
+_dbp	lquesthalloween_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquesthalloween_5_0_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	lquesthalloween_5_0_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	lquesthalloween_5_0	0	lquesthalloween_5_0_ct0	lquesthalloween_5_0_ps0	lquesthalloween_5_0_bs0	lquesthalloween_5_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesthalloween_5_0	1	lquesthalloween_5_0_ct1	lquesthalloween_5_0_ps0	lquesthalloween_5_0_bs1	lquesthalloween_5_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquesthalloween_5_1_sr0	none	ooze	none	none	none	none	none
+_dlr	lquesthalloween_5_1	0	X	X	X	X	0	lquesthalloween_5_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquesthalloween_5_2_ct0	0	0	0	0	0	100	40
+_dbc	lquesthalloween_5_2_ct1	0	0	0	100	0	0	0
+_dbp	lquesthalloween_5_2_ps0	120	120	100	80	100	120	120
+_dbsv1	lquesthalloween_5_2_bs0	squareveryhard	100	squarehard	100
+_dlr	lquesthalloween_5_2	0	lquesthalloween_5_2_ct0	lquesthalloween_5_2_ps0	lquesthalloween_5_2_bs0	lquesthalloween_5_2_sec06	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+_dlr	lquesthalloween_5_2	1	lquesthalloween_5_2_ct1	lquesthalloween_5_2_ps0	lquesthalloween_5_2_bs0	lquesthalloween_5_2_sec07	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+
+_dlv3	5	questhalloween	clearAll	1313	6565	18	19695	25	32825	31	65650	6	3	1	8	10	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|8|11|18|?scatter?scatterPiece?ooze?|	lquesthalloween_5_0,lquesthalloween_5_1,lquesthalloween_5_0,lquesthalloween_5_1,lquesthalloween_5_0,lquesthalloween_5_1,lquesthalloween_5_0,lquesthalloween_5_1,lquesthalloween_5_2,lquesthalloween_5_0,lquesthalloween_5_1,lquesthalloween_5_0
+_hdlv	5
+_brec	questhalloween_5	superpiffle

@@ -1,0 +1,19 @@
+_dbc	l81_0_ct0	0	0	0	100	100	100	100
+_dbp	l81_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l81_0_bs0	rotating	100
+_dlr	l81_0	0	l81_0_ct0	l81_0_ps0	l81_0_bs0	l81_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l81_1_ct0	0	0	100	100	0	0	25
+_dbp	l81_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l81_1_bs0	square	100	angle	25	randomizer	30	plusonepowerup	40
+_dlr	l81_1	0	l81_1_ct0	l81_1_ps0	l81_1_bs0	l81_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l81_2_sr0	iceleftright	none	iceleftright	none	none	none	none
+_dlr	l81_2	0	X	X	X	X	0	l81_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l81_3_ct0	0	0	0	100	100	100	100
+_dbp	l81_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l81_3_bs0	square	100	angle	25	rotating	100
+_dlr	l81_3	0	l81_3_ct0	l81_3_ps0	l81_3_bs0	l81_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	81	main	clearAll	2100	7400	21	8400	23	14525	28	29050	7	3	1	7	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l81_0,l81_1,l81_2,l81_3,l81_1,l81_2,l81_0,l81_1,l81_2,l81_3,l81_1,l81_2,l81_0,l81_1,l81_2,l81_3,l81_1,l81_2,l81_0,l81_1,l81_2,l81_3

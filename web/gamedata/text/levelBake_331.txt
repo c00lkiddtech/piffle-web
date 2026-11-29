@@ -1,0 +1,17 @@
+_dbc	l331_0_ct0	0	40	100	100	0	0	0
+_dbp	l331_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l331_0_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l331_0	0	l331_0_ct0	l331_0_ps0	l331_0_bs0	l331_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l331_1_ct0	0	0	60	85	75	25	0
+_dbp	l331_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l331_1_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l331_1	0	l331_1_ct0	l331_1_ps0	l331_1_bs0	l331_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l331_2_ct0	0	0	0	5	100	100	0
+_dbp	l331_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l331_2_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l331_2	0	l331_2_ct0	l331_2_ps0	l331_2_bs0	l331_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	331	main	clearAll	3650	7650	16	19500	35	38250	43	76500	12	4	1	17	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l331_0,l331_1,l331_1,l331_1,l331_2,l331_2,l331_2,l331_0,l331_2,l331_2,l331_2,l331_0,l331_2,l331_2,l331_2,l331_2
+_brec	331	canofballs

@@ -1,0 +1,17 @@
+_dbc	larieltestmap_170_0_ct0	0	0	100	100	0	0	0
+_dbp	larieltestmap_170_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_170_0_bs0	jelly	100	knock	100
+_dbsv1	larieltestmap_170_0_sec0	jelly	100
+_dlr	larieltestmap_170_0	0	larieltestmap_170_0_ct0	larieltestmap_170_0_ps0	larieltestmap_170_0_bs0	larieltestmap_170_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_170_1_ct0	0	0	0	0	100	100	100
+_dbp	larieltestmap_170_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_170_1_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	larieltestmap_170_1	0	larieltestmap_170_1_ct0	larieltestmap_170_1_ps0	larieltestmap_170_1_bs0	larieltestmap_170_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_170_2_ct0	0	0	0	100	100	100	100
+_dbp	larieltestmap_170_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_170_2_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	larieltestmap_170_2	0	larieltestmap_170_2_ct0	larieltestmap_170_2_ps0	larieltestmap_170_2_bs0	larieltestmap_170_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	170	arieltestmap	pinatas	2264	11320	19	33960	8	56600	11	113200	6	3	1	17	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_170_0,larieltestmap_170_1,larieltestmap_170_0,larieltestmap_170_2,larieltestmap_170_1,larieltestmap_170_0,larieltestmap_170_1,larieltestmap_170_1,larieltestmap_170_0,larieltestmap_170_2,larieltestmap_170_0,larieltestmap_170_2,larieltestmap_170_0,larieltestmap_170_1,larieltestmap_170_2,larieltestmap_170_0,larieltestmap_170_1,larieltestmap_170_1,larieltestmap_170_2

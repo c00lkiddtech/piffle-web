@@ -1,0 +1,50 @@
+_dbc	ldailychallenge_31_0_ct0	0	0	0	0	100	100	100
+_dbp	ldailychallenge_31_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_0_bs0	angle	100	pinata	100
+_dlr	ldailychallenge_31_0	0	ldailychallenge_31_0_ct0	ldailychallenge_31_0_ps0	ldailychallenge_31_0_bs0	ldailychallenge_31_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_1_ct0	0	0	100	100	100	100	0
+_dbp	ldailychallenge_31_1_ps0	0	0	100	100	100	0	0
+_dbsv1	ldailychallenge_31_1_bs0	square	55	angle	65	knock	90	bombsquare	100	pinata	100	squareveryhard	80
+_dbsv1	ldailychallenge_31_1_sec0	square	100	squareveryhard	85	pinata	80
+_dlr	ldailychallenge_31_1	0	ldailychallenge_31_1_ct0	ldailychallenge_31_1_ps0	ldailychallenge_31_1_bs0	ldailychallenge_31_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_2_ct0	0	0	100	100	100	100	0
+_dbp	ldailychallenge_31_2_ps0	0	0	30	100	100	100	100
+_dbsv1	ldailychallenge_31_2_bs0	angle	100	knock	90	bombsquare	100	pinata	100
+_dbsv1	ldailychallenge_31_2_sec0	square	100	squareveryhard	85	pinata	80
+_dlr	ldailychallenge_31_2	0	ldailychallenge_31_2_ct0	ldailychallenge_31_2_ps0	ldailychallenge_31_2_bs0	ldailychallenge_31_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_3_ct0	0	0	100	100	25	0	0
+_dbp	ldailychallenge_31_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100	goldballcrate	15
+_dlr	ldailychallenge_31_3	0	ldailychallenge_31_3_ct0	ldailychallenge_31_3_ps0	ldailychallenge_31_3_bs0	ldailychallenge_31_3_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_4_ct0	0	0	0	0	65	100	100
+_dbp	ldailychallenge_31_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_4_bs0	square	100	randomizer	100	pinata	100	squarehard	100	squareveryhard	100
+_dlr	ldailychallenge_31_4	0	ldailychallenge_31_4_ct0	ldailychallenge_31_4_ps0	ldailychallenge_31_4_bs0	ldailychallenge_31_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_5_ct0	0	0	0	70	100	100	0
+_dbp	ldailychallenge_31_5_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_5_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	ldailychallenge_31_5_sec0	pinata	100
+_dlr	ldailychallenge_31_5	0	ldailychallenge_31_5_ct0	ldailychallenge_31_5_ps0	ldailychallenge_31_5_bs0	ldailychallenge_31_5_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_6_ct0	0	0	100	100	25	0	0
+_dbp	ldailychallenge_31_6_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_6_bs0	square	55	angle	15	squarehard	65	squareveryhard	60	ooze	20	polymorph	100
+_dbsv1	ldailychallenge_31_6_sec0	goldballcrate	100	ooze	5
+_dlr	ldailychallenge_31_6	0	ldailychallenge_31_6_ct0	ldailychallenge_31_6_ps0	ldailychallenge_31_6_bs0	ldailychallenge_31_6_sec0	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_7_ct0	0	0	45	70	80	60	0
+_dbp	ldailychallenge_31_7_ps0	25	100	100	30	100	100	100
+_dbsv1	ldailychallenge_31_7_bs0	square	100	angle	100	rotating	100	bombsquare	100	icerolling	80	pinata	100	armouredsquaretwosides	55	jelly	80
+_dlr	ldailychallenge_31_7	0	ldailychallenge_31_7_ct0	ldailychallenge_31_7_ps0	ldailychallenge_31_7_bs0	ldailychallenge_31_7_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_31_8_ct0	0	0	0	0	5	100	100
+_dbp	ldailychallenge_31_8_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_31_8_bs0	square	100	angle	25	pinata	100
+_dlr	ldailychallenge_31_8	0	ldailychallenge_31_8_ct0	ldailychallenge_31_8_ps0	ldailychallenge_31_8_bs0	ldailychallenge_31_8_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	31	dailychallenge	clearAll	4947	24735	30	74205	8	123675	11	247350	10	3	1	15	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldailychallenge_31_0,ldailychallenge_31_1,ldailychallenge_31_0,ldailychallenge_31_2,ldailychallenge_31_3,ldailychallenge_31_1,ldailychallenge_31_4,ldailychallenge_31_5,ldailychallenge_31_6,ldailychallenge_31_7,ldailychallenge_31_8,ldailychallenge_31_6,ldailychallenge_31_5,ldailychallenge_31_6,ldailychallenge_31_1,ldailychallenge_31_0,ldailychallenge_31_1,ldailychallenge_31_0,ldailychallenge_31_1,ldailychallenge_31_6,ldailychallenge_31_0,ldailychallenge_31_5,ldailychallenge_31_7,ldailychallenge_31_0,ldailychallenge_31_7,ldailychallenge_31_6,ldailychallenge_31_5,ldailychallenge_31_7,ldailychallenge_31_1,ldailychallenge_31_8

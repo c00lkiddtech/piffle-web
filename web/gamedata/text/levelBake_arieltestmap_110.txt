@@ -1,0 +1,16 @@
+_dbc	larieltestmap_110_0_ct0	0	0	0	100	100	65	0
+_dbp	larieltestmap_110_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_110_0_bs0	anchor	100
+_dlr	larieltestmap_110_0	0	larieltestmap_110_0_ct0	larieltestmap_110_0_ps0	larieltestmap_110_0_bs0	larieltestmap_110_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_110_1_ct0	0	0	100	100	0	0	0
+_dbp	larieltestmap_110_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_110_1_bs0	square	100	angle	25	ooze	100
+_dlr	larieltestmap_110_1	0	larieltestmap_110_1_ct0	larieltestmap_110_1_ps0	larieltestmap_110_1_bs0	larieltestmap_110_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_110_2_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_110_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_110_2_bs0	square	100
+_dlr	larieltestmap_110_2	0	larieltestmap_110_2_ct0	larieltestmap_110_2_ps0	larieltestmap_110_2_bs0	larieltestmap_110_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	110	arieltestmap	clearAll	178	890	11	2670	8	4450	11	8900	7	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_110_0,larieltestmap_110_1,larieltestmap_110_0,larieltestmap_110_1,larieltestmap_110_0,larieltestmap_110_1,larieltestmap_110_2,larieltestmap_110_1,larieltestmap_110_0,larieltestmap_110_1,larieltestmap_110_0

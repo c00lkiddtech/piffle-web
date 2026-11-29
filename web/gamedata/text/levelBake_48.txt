@@ -1,0 +1,29 @@
+_dbc	l48_0_ct0	0	0	0	0	100	100	100
+_dbc	l48_0_ct1	0	0	0	100	100	100	0
+_dbp	l48_0_ps0	100	100	0	100	100	100	100
+_dbp	l48_0_ps1	100	100	100	100	100	100	100
+_dbsv1	l48_0_bs0	squarehard	40	scatter	100	pinata	100
+_dbsv1	l48_0_bs1	square	100	angle	25	scatter	100
+_dlr	l48_0	0	l48_0_ct0	l48_0_ps0	l48_0_bs0	l48_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_0	1	l48_0_ct1	l48_0_ps1	l48_0_bs1	l48_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l48_1_ct0	0	0	100	100	100	0	0
+_dbc	l48_1_ct1	0	0	0	-5	100	5	0
+_dbp	l48_1_ps0	100	100	100	100	100	100	100
+_dbp	l48_1_ps1	75	60	70	30	0	0	0
+_dbsv1	l48_1_bs0	square	100	angle	25	squarehard	100	bombsquare	100	iceleftright	100	randomizer	100	plusonepowerup	100	scatter	100	pinata	100
+_dbsv1	l48_1_bs1	square	100	angle	25
+_dsr	l48_1_sr0	none	none	pinata	none	pinata	none	none
+_dsr	l48_1_sr1	none	pinata	pinata	none	pinata	pinata	none
+_dsr	l48_1_sr2	pinata	scatter	scatter	none	scatter	scatter	pinata
+_dsr	l48_1_sr3	pinata	scatter	none	scatter	none	scatter	pinata
+_dlr	l48_1	0	X	X	X	X	0	l48_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	1	X	X	X	X	0	l48_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	2	X	X	X	X	0	l48_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	3	X	X	X	X	0	l48_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	4	X	X	X	X	0	l48_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	5	l48_1_ct0	l48_1_ps0	l48_1_bs0	l48_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	6	l48_1_ct1	l48_1_ps1	l48_1_bs1	l48_1_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l48_1	7	l48_1_ct1	l48_1_ps1	l48_1_bs1	l48_1_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	48	main	pinatas	4500	18000	18	31000	25	23125	31	46250	7	3	1	5	21	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l48_0,l48_1,l48_1,l48_1

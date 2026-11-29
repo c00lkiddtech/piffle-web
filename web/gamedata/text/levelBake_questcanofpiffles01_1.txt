@@ -1,0 +1,6 @@
+_dbc	lquestcanofpiffles01_1_0_ct0	0	0	100	100	100	100	0
+_dbp	lquestcanofpiffles01_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestcanofpiffles01_1_0_bs0	iceleftright	100	plusonepowerup	100
+_dlr	lquestcanofpiffles01_1_0	0	lquestcanofpiffles01_1_0_ct0	lquestcanofpiffles01_1_0_ps0	lquestcanofpiffles01_1_0_bs0	lquestcanofpiffles01_1_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questcanofpiffles01	clearAll	220	1100	12	3300	8	5500	11	11000	7	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0,lquestcanofpiffles01_1_0

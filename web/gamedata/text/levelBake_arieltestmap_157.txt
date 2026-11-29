@@ -1,0 +1,33 @@
+_dsr	larieltestmap_157_0_sr0	boulderrolling	knock:boulderrolling	boulderrolling	boulderrolling	t:ball_standard	boulderrolling	pinata
+_dsr	larieltestmap_157_0_sr1	boulderrolling	pinata	t:ball_standard	boulderrolling	pinata	boulderrolling	boulderrolling
+_dsr	larieltestmap_157_0_sr2	t:ball_standard	boulderrolling	boulderrolling	boulderrolling	boulderrolling	boulderrolling	knock:boulderrolling
+_dsr	larieltestmap_157_0_sr3	boulderrolling	boulderrolling	pinata	boulderrolling	boulderrolling	boulderrolling	t:ball_standard
+_dsr	larieltestmap_157_0_sr4	pinata	boulderrolling	t:ball_standard	boulderrolling	boulderrolling	pinata	boulderrolling
+_dsr	larieltestmap_157_0_sr5	boulderrolling	boulderrolling	boulderrolling	boulderrolling	t:ball_standard	boulderrolling	boulderrolling
+_dlr	larieltestmap_157_0	0	X	X	X	X	0	larieltestmap_157_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_0	1	X	X	X	X	0	larieltestmap_157_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_0	2	X	X	X	X	0	larieltestmap_157_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_0	3	X	X	X	X	0	larieltestmap_157_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_0	4	X	X	X	X	0	larieltestmap_157_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_0	5	X	X	X	X	0	larieltestmap_157_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_157_1_ct0	0	0	0	0	100	100	100
+_dbp	larieltestmap_157_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_157_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	larieltestmap_157_1	0	larieltestmap_157_1_ct0	larieltestmap_157_1_ps0	larieltestmap_157_1_bs0	larieltestmap_157_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_157_2_sr0	iceleftright	t:ball_standard	iceleftright	plusonepowerup	iceleftright	iceleftright	t:ball_standard
+_dsr	larieltestmap_157_2_sr1	plusonepowerup	iceleftright	t:ball_standard	iceleftright	iceleftright	knock:pinata	iceleftright
+_dsr	larieltestmap_157_2_sr2	t:ball_standard	iceleftright	iceleftright	t:ball_standard	iceleftright	plusonepowerup	pinata
+_dsr	larieltestmap_157_2_sr3	iceleftright	pinata	knock:iceleftright	iceleftright	t:ball_standard	knock:iceleftright	plusonepowerup
+_dsr	larieltestmap_157_2_sr4	pinata	iceleftright	plusonepowerup	pinata	iceleftright	t:ball_standard	iceleftright
+_dsr	larieltestmap_157_2_sr5	iceleftright	t:ball_standard	iceleftright	iceleftright	knock:iceleftright	iceleftright	t:ball_standard
+_dlr	larieltestmap_157_2	0	X	X	X	X	0	larieltestmap_157_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_2	1	X	X	X	X	0	larieltestmap_157_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_2	2	X	X	X	X	0	larieltestmap_157_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_2	3	X	X	X	X	0	larieltestmap_157_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_2	4	X	X	X	X	0	larieltestmap_157_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_157_2	5	X	X	X	X	0	larieltestmap_157_2_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	157	arieltestmap	pinatas	1813	9065	14	27195	8	45325	11	90650	9	3	1	11	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_157_0,larieltestmap_157_1,larieltestmap_157_2,larieltestmap_157_1
+_brec	arieltestmap_157	canofballs

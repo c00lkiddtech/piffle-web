@@ -1,0 +1,23 @@
+_dbc	l791_0_ct0	0	0	100	50	100	0	0
+_dbp	l791_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l791_0_bs0	bombvertical	100	jelly	100
+_dlr	l791_0	0	l791_0_ct0	l791_0_ps0	l791_0_bs0	l791_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l791_1_ct0	0	0	0	0	100	100	100
+_dbp	l791_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l791_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l791_1	0	l791_1_ct0	l791_1_ps0	l791_1_bs0	l791_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l791_2_ct0	0	0	50	75	100	70	0
+_dbp	l791_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l791_2_bs0	square	100	hermit	75	angle	100	squareveryhard	65
+_dbsv1	l791_2_sec0	bombsquare	15	bombhorizontal	30	bombvertical	70	knock	5	painting	100
+_dlr	l791_2	0	l791_2_ct0	l791_2_ps0	l791_2_bs0	l791_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l791_3_ct0	0	0	0	0	100	100	0
+_dbp	l791_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l791_3_bs0	angle	10	plusonepowerup	100
+_dlr	l791_3	0	l791_3_ct0	l791_3_ps0	l791_3_bs0	l791_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	791	main	painting	1833	9165	17	27495	8	45825	11	91650	11	3	1	17	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l791_0,l791_1,l791_2,l791_0,l791_3,l791_2,l791_0,l791_1,l791_2,l791_2,l791_1,l791_3,l791_2,l791_2,l791_0,l791_0,l791_2
+_brec	791	bouncevision

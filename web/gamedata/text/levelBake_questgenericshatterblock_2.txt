@@ -1,0 +1,16 @@
+_dbc	lquestgenericshatterblock_2_0_ct0	0	0	0	70	100	100	0
+_dbp	lquestgenericshatterblock_2_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_2_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	lquestgenericshatterblock_2_0	0	lquestgenericshatterblock_2_0_ct0	lquestgenericshatterblock_2_0_ps0	lquestgenericshatterblock_2_0_bs0	lquestgenericshatterblock_2_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_2_1_ct0	0	0	100	100	100	0	0
+_dbp	lquestgenericshatterblock_2_1_ps0	0	0	100	100	100	0	0
+_dbsv1	lquestgenericshatterblock_2_1_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	lquestgenericshatterblock_2_1	0	lquestgenericshatterblock_2_1_ct0	lquestgenericshatterblock_2_1_ps0	lquestgenericshatterblock_2_1_bs0	lquestgenericshatterblock_2_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericshatterblock_2_2_ct0	0	0	100	100	100	0	0
+_dbp	lquestgenericshatterblock_2_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericshatterblock_2_2_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	lquestgenericshatterblock_2_2	0	lquestgenericshatterblock_2_2_ct0	lquestgenericshatterblock_2_2_ps0	lquestgenericshatterblock_2_2_bs0	lquestgenericshatterblock_2_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	questgenericshatterblock	clearAll	911	4555	16	13665	8	22775	11	45550	7	3	1	7	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_2,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_1,lquestgenericshatterblock_2_0,lquestgenericshatterblock_2_0

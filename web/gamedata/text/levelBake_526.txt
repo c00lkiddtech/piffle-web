@@ -1,0 +1,25 @@
+_dbc	l526_0_ct0	0	0	100	100	0	0	0
+_dbp	l526_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l526_0_bs0	square	100	angle	25
+_dsr	l526_0_sr0	sinkhole	none	square	none	square	none	t:pineapple
+_dsr	l526_0_sr1	square	none	t:pineapple	sinkhole	square	plusonepowerup	squareveryhard
+_dsr	l526_0_sr2	t:pineapple	none	square	sinkhole	none	none	square
+_dsr	l526_0_sr3	sinkhole	none	angle:180	squareveryhard	squareveryhard	none	t:pineapple
+_dlr	l526_0	0	X	X	X	X	0	l526_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	1	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	2	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	3	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	4	X	X	X	X	0	l526_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	5	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	6	X	X	X	X	0	l526_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	7	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	8	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	9	l526_0_ct0	l526_0_ps0	l526_0_bs0	l526_0_sec11	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l526_0	10	X	X	X	X	0	l526_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l526_1_ct0	0	0	0	100	0	0	0
+_dbp	l526_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l526_1_bs0	square	100
+_dlr	l526_1	0	l526_1_ct0	l526_1_ps0	l526_1_bs0	l526_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	526	main	pineapples	705	3525	11	10575	8	17625	11	35250	13	3	1	13	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l526_0,l526_1

@@ -1,0 +1,31 @@
+_dbc	lbenjellytest_17_0_ct0	0	0	0	100	100	0	0
+_dbp	lbenjellytest_17_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_17_0_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	lbenjellytest_17_0_sec0
+_dlr	lbenjellytest_17_0	0	lbenjellytest_17_0_ct0	lbenjellytest_17_0_ps0	lbenjellytest_17_0_bs0	lbenjellytest_17_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_0	1	lbenjellytest_17_0_ct0	lbenjellytest_17_0_ps0	lbenjellytest_17_0_bs0	lbenjellytest_17_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_0	2	lbenjellytest_17_0_ct0	lbenjellytest_17_0_ps0	lbenjellytest_17_0_bs0	lbenjellytest_17_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_0	3	lbenjellytest_17_0_ct0	lbenjellytest_17_0_ps0	lbenjellytest_17_0_bs0	lbenjellytest_17_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_0	4	lbenjellytest_17_0_ct0	lbenjellytest_17_0_ps0	lbenjellytest_17_0_bs0	lbenjellytest_17_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_17_1_ct0	0	0	0	0	100	100	0
+_dbp	lbenjellytest_17_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_17_1_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	lbenjellytest_17_1_sec0
+_dlr	lbenjellytest_17_1	0	lbenjellytest_17_1_ct0	lbenjellytest_17_1_ps0	lbenjellytest_17_1_bs0	lbenjellytest_17_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_1	1	lbenjellytest_17_1_ct0	lbenjellytest_17_1_ps0	lbenjellytest_17_1_bs0	lbenjellytest_17_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_1	2	lbenjellytest_17_1_ct0	lbenjellytest_17_1_ps0	lbenjellytest_17_1_bs0	lbenjellytest_17_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_1	3	lbenjellytest_17_1_ct0	lbenjellytest_17_1_ps0	lbenjellytest_17_1_bs0	lbenjellytest_17_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_1	4	lbenjellytest_17_1_ct0	lbenjellytest_17_1_ps0	lbenjellytest_17_1_bs0	lbenjellytest_17_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_17_2_ct0	0	0	0	0	0	100	100
+_dbp	lbenjellytest_17_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_17_2_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	lbenjellytest_17_2_sec0
+_dlr	lbenjellytest_17_2	0	lbenjellytest_17_2_ct0	lbenjellytest_17_2_ps0	lbenjellytest_17_2_bs0	lbenjellytest_17_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_2	1	lbenjellytest_17_2_ct0	lbenjellytest_17_2_ps0	lbenjellytest_17_2_bs0	lbenjellytest_17_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_2	2	lbenjellytest_17_2_ct0	lbenjellytest_17_2_ps0	lbenjellytest_17_2_bs0	lbenjellytest_17_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_2	3	lbenjellytest_17_2_ct0	lbenjellytest_17_2_ps0	lbenjellytest_17_2_bs0	lbenjellytest_17_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_17_2	4	lbenjellytest_17_2_ct0	lbenjellytest_17_2_ps0	lbenjellytest_17_2_bs0	lbenjellytest_17_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	17	benjellytest	clearAll	3000	6500	15	9500	8	2825	11	5650	5	3	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_17_0,lbenjellytest_17_1,lbenjellytest_17_2

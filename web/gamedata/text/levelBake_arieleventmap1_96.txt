@@ -1,0 +1,24 @@
+_dbc	larieleventmap1_96_0_ct0	0	0	0	100	100	100	0
+_dbp	larieleventmap1_96_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_96_0_bs0	square	100	randomizer	100	plusonepowerup	100
+_dlr	larieleventmap1_96_0	0	larieleventmap1_96_0_ct0	larieleventmap1_96_0_ps0	larieleventmap1_96_0_bs0	larieleventmap1_96_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_96_1_ct0	0	0	100	100	45	0	0
+_dbp	larieleventmap1_96_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_96_1_bs0	square	60	iceleftright	100
+_dlr	larieleventmap1_96_1	0	larieleventmap1_96_1_ct0	larieleventmap1_96_1_ps0	larieleventmap1_96_1_bs0	larieleventmap1_96_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_96_2_ct0	0	0	0	0	0	100	100
+_dbc	larieleventmap1_96_2_ct1	0	0	0	0	100	100	100
+_dbp	larieleventmap1_96_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_96_2_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	larieleventmap1_96_2_bs1	angle	25	iceleftright	100
+_dlr	larieleventmap1_96_2	0	larieleventmap1_96_2_ct0	larieleventmap1_96_2_ps0	larieleventmap1_96_2_bs0	larieleventmap1_96_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_96_2	1	larieleventmap1_96_2_ct1	larieleventmap1_96_2_ps0	larieleventmap1_96_2_bs1	larieleventmap1_96_2_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_96_3_ct0	0	0	100	100	100	100	0
+_dbp	larieleventmap1_96_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_96_3_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	larieleventmap1_96_3	0	larieleventmap1_96_3_ct0	larieleventmap1_96_3_ps0	larieleventmap1_96_3_bs0	larieleventmap1_96_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	96	arieleventmap1	clearAll	842	4210	14	12630	13	21050	16	42100	6	3	1	10	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_96_0,larieleventmap1_96_1,larieleventmap1_96_2,larieleventmap1_96_1,larieleventmap1_96_0,larieleventmap1_96_3,larieleventmap1_96_2,larieleventmap1_96_1,larieleventmap1_96_0,larieleventmap1_96_1,larieleventmap1_96_2,larieleventmap1_96_0

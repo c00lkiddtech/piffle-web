@@ -1,0 +1,20 @@
+_dsr	larieltestmap_94_0_sr0	t:ball_standard	t:ball_standard	scatter	t:ball_standard	scatter	t:ball_standard	t:ball_standard
+_dsr	larieltestmap_94_0_sr1	angle:270	scatter	t:ball_standard	plusonepowerup	t:ball_standard	scatter	angle:0
+_dsr	larieltestmap_94_0_sr2	square	angle:90	angle:90	angleedge:180	angle:180	angle:180	square
+_dsr	larieltestmap_94_0_sr3	square	scatter	plusonepowerup	plusonepowerup	plusonepowerup	scatter	square
+_dsr	larieltestmap_94_0_sr4	square	angle:270	angleedge:0	angleedge:0	angleedge:0	angle:0	square
+_dsr	larieltestmap_94_0_sr5	angle:180	squarehard	squarehard	squarehard	squarehard	squarehard	angle:90
+_dsr	larieltestmap_94_0_sr6	t:ball_standard	squarehard	bombhorizontal	squarehard	bombhorizontal	squarehard	t:ball_standard
+_dsr	larieltestmap_94_0_sr7	none	squarehard	angle:90	none	angle:180	squarehard	none
+_dsr	larieltestmap_94_0_sr8	pinata	pinata	none	none	none	pinata	pinata
+_dlr	larieltestmap_94_0	0	X	X	X	X	0	larieltestmap_94_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	1	X	X	X	X	0	larieltestmap_94_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	2	X	X	X	X	0	larieltestmap_94_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	3	X	X	X	X	0	larieltestmap_94_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	4	X	X	X	X	0	larieltestmap_94_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	5	X	X	X	X	0	larieltestmap_94_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	6	X	X	X	X	0	larieltestmap_94_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	7	X	X	X	X	0	larieltestmap_94_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_94_0	8	X	X	X	X	0	larieltestmap_94_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	94	arieltestmap	clearAll	3500	5000	9	9000	8	2825	11	5650	6	5	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_94_0

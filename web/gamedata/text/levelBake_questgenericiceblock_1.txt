@@ -1,0 +1,25 @@
+_dbc	lquestgenericiceblock_1_0_ct0	0	0	100	100	30	75	65
+_dbp	lquestgenericiceblock_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericiceblock_1_0_bs0	square	100	randomizer	100	plusonepowerup	100	squarehard	100	squareveryhard	100
+_dlr	lquestgenericiceblock_1_0	0	lquestgenericiceblock_1_0_ct0	lquestgenericiceblock_1_0_ps0	lquestgenericiceblock_1_0_bs0	lquestgenericiceblock_1_0_sec07	0.80	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericiceblock_1_1_ct0	0	0	5	85	85	70	5
+_dbp	lquestgenericiceblock_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericiceblock_1_1_bs0	square	35	angle	25	squareveryhard	10	iceleftright	100	randomizer	20	plusonepowerup	35
+_dlr	lquestgenericiceblock_1_1	0	lquestgenericiceblock_1_1_ct0	lquestgenericiceblock_1_1_ps0	lquestgenericiceblock_1_1_bs0	lquestgenericiceblock_1_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericiceblock_1_2_ct0	0	0	100	100	0	0	0
+_dbc	lquestgenericiceblock_1_2_ct1	0	0	0	0	100	100	0
+_dbp	lquestgenericiceblock_1_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericiceblock_1_2_bs0	iceleftright	100	square	100	ballcrate	15
+_dbsv1	lquestgenericiceblock_1_2_bs1	angle	25	iceleftright	100	square	100
+_dlr	lquestgenericiceblock_1_2	0	lquestgenericiceblock_1_2_ct0	lquestgenericiceblock_1_2_ps0	lquestgenericiceblock_1_2_bs0	lquestgenericiceblock_1_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericiceblock_1_2	1	lquestgenericiceblock_1_2_ct1	lquestgenericiceblock_1_2_ps0	lquestgenericiceblock_1_2_bs1	lquestgenericiceblock_1_2_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquestgenericiceblock_1_3_sr0	iceleftright	iceleftright	plusonepowerup	iceleftright	iceleftright	iceleftright	t:ball_standard
+_dlr	lquestgenericiceblock_1_3	0	X	X	X	X	0	lquestgenericiceblock_1_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	lquestgenericiceblock_1_4_sr0	iceleftright	iceleftright	none	iceleftright	t:ball_standard	iceleftright	none
+_dlr	lquestgenericiceblock_1_4	0	X	X	X	X	0	lquestgenericiceblock_1_4_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericiceblock	clearAll	871	4355	17	13065	8	21775	11	43550	7	3	1	6	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericiceblock_1_0,lquestgenericiceblock_1_1,lquestgenericiceblock_1_2,lquestgenericiceblock_1_0,lquestgenericiceblock_1_1,lquestgenericiceblock_1_3,lquestgenericiceblock_1_0,lquestgenericiceblock_1_4,lquestgenericiceblock_1_2,lquestgenericiceblock_1_0,lquestgenericiceblock_1_0,lquestgenericiceblock_1_2,lquestgenericiceblock_1_0,lquestgenericiceblock_1_0

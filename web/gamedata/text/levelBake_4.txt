@@ -1,0 +1,20 @@
+_dbc	l4_0_ct0	0	0	0	0	100	100	0
+_dbc	l4_0_ct1	0	0	0	0	100	100	100
+_dbp	l4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l4_0_bs0	square	100	angle	25	plusonepowerup	100
+_dbsv1	l4_0_bs1	square	80	squarehard	40	plusonepowerup	100
+_dsr	l4_0_sr0	plusonepowerup	plusonepowerup	plusonepowerup	plusonepowerup	square	none	plusonepowerup
+_dsr	l4_0_sr1	plusonepowerup	plusonepowerup	square	square	plusonepowerup	square	none
+_dsr	l4_0_sr2	plusonepowerup	square	square	plusonepowerup	square	none	none
+_dsr	l4_0_sr3	square	square	plusonepowerup	square	plusonepowerup	plusonepowerup	none
+_dlr	l4_0	0	l4_0_ct0	l4_0_ps0	l4_0_bs0	l4_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	1	l4_0_ct1	l4_0_ps0	l4_0_bs0	l4_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	2	l4_0_ct0	l4_0_ps0	l4_0_bs1	l4_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	3	l4_0_ct0	l4_0_ps0	l4_0_bs1	l4_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	4	X	X	X	X	0	l4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	5	X	X	X	X	0	l4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	6	X	X	X	X	0	l4_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	7	X	X	X	X	0	l4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l4_0	8	X	X	X	X	0	l4_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	main	clearAll	50	350	16	500	8	2825	11	5650	5	3	1	1	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l4_0,l4_0

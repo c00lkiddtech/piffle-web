@@ -1,0 +1,26 @@
+_dbc	ldailychallenge_3_0_ct0	0	0	25	100	100	55	55
+_dbp	ldailychallenge_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_3_0_bs0	square	100	angle	95	rotating	100	squarehard	80	squareveryhard	85	bombsquare	5	iceleftright	100	icerolling	75	randomizer	25	plusonepowerup	5
+_dlr	ldailychallenge_3_0	0	ldailychallenge_3_0_ct0	ldailychallenge_3_0_ps0	ldailychallenge_3_0_bs0	ldailychallenge_3_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_3_1_ct0	0	0	0	50	100	80	35
+_dbp	ldailychallenge_3_1_ps0	0	100	100	100	100	100	0
+_dbsv1	ldailychallenge_3_1_bs0	angle	100	armouredangle	65
+_dlr	ldailychallenge_3_1	0	ldailychallenge_3_1_ct0	ldailychallenge_3_1_ps0	ldailychallenge_3_1_bs0	ldailychallenge_3_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_3_2_ct0	0	0	0	100	100	100	0
+_dbp	ldailychallenge_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_3_2_bs0	square	100	randomizer	100	plusonepowerup	100
+_dlr	ldailychallenge_3_2	0	ldailychallenge_3_2_ct0	ldailychallenge_3_2_ps0	ldailychallenge_3_2_bs0	ldailychallenge_3_2_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_3_3_ct0	0	0	50	100	50	0	0
+_dbp	ldailychallenge_3_3_ps0	100	100	0	0	0	100	100
+_dbsv1	ldailychallenge_3_3_bs0	square	100	armouredsquareoneside	100	ooze	100	armouredsquaretwosides	100
+_dlr	ldailychallenge_3_3	0	ldailychallenge_3_3_ct0	ldailychallenge_3_3_ps0	ldailychallenge_3_3_bs0	ldailychallenge_3_3_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	ldailychallenge_3_4_ct0	0	0	0	15	100	100	65
+_dbp	ldailychallenge_3_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_3_4_bs0	square	70	angle	25	squarehard	100	squareveryhard	100
+_dlr	ldailychallenge_3_4	0	ldailychallenge_3_4_ct0	ldailychallenge_3_4_ps0	ldailychallenge_3_4_bs0	ldailychallenge_3_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	dailychallenge	clearAll	4104	20520	35	61560	8	102600	11	205200	8	3	1	11	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_1,ldailychallenge_3_2,ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_2,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_1,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_2,ldailychallenge_3_4,ldailychallenge_3_1,ldailychallenge_3_0,ldailychallenge_3_4,ldailychallenge_3_4,ldailychallenge_3_2,ldailychallenge_3_4,ldailychallenge_3_3,ldailychallenge_3_4,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_0,ldailychallenge_3_0,ldailychallenge_3_3,ldailychallenge_3_0

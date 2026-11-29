@@ -1,0 +1,21 @@
+_dsr	l831_0_sr0	painting	painting	painting	iceleftright	t:ball_standard	none	ooze
+_dsr	l831_0_sr1	ooze	painting	knock:painting	t:ball_standard	none	none	ooze
+_dsr	l831_0_sr2	iceleftright	none	t:ball_standard	t:ball_standard	none	painting	t:ball_standard
+_dsr	l831_0_sr3	none	painting	painting	none	painting	painting	painting
+_dsr	l831_0_sr4	t:ball_gold	painting	none	iceleftright	none	none	ooze
+_dsr	l831_0_sr5	ooze	painting	none	none	knock:painting	ooze	none
+_dsr	l831_0_sr6	t:ball_standard	ooze	iceleftright	none	none	t:ball_standard	none
+_dsr	l831_0_sr7	iceleftright	none	none	painting	painting	painting	none
+_dsr	l831_0_sr8	ooze	knock:painting	t:ball_standard	none	ooze	painting	ooze
+_dlr	l831_0	0	X	X	X	X	0	l831_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	1	X	X	X	X	0	l831_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	2	X	X	X	X	0	l831_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	3	X	X	X	X	0	l831_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	4	X	X	X	X	0	l831_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	5	X	X	X	X	0	l831_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	6	X	X	X	X	0	l831_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	7	X	X	X	X	0	l831_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l831_0	8	X	X	X	X	0	l831_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	831	main	painting	1665	8325	9	24975	8	41625	11	83250	13	4	1	11	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l831_0,l831_0
+_brec	831	superpiffle

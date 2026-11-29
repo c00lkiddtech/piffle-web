@@ -1,0 +1,27 @@
+_dbc	l716_0_ct0	0	0	0	0	40	100	100
+_dbc	l716_0_ct1	0	0	75	100	50	0	0
+_dbc	l716_0_ct2	0	0	0	50	100	75	0
+_dbp	l716_0_ps0	0	100	100	100	100	100	0
+_dbp	l716_0_ps1	0	100	100	100	100	100	60
+_dbp	l716_0_ps2	0	100	100	100	100	100	100
+_dbsv1	l716_0_bs0	%sb%	armouredsquareoneside	20	armouredsquaretwosides	20	armouredangle	20	goldballcrate	40
+_dbsv1	l716_0_bs1	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	30	goldballcrate	5	ooze	5
+_dbsv1	l716_0_bs2	armouredsquareoneside	25	armouredsquaretwosides	25	armouredangle	25	jelly	10	goldballcrate	5	ooze	10	polymorph	100
+_dbsv1	l716_0_bs3	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	20	ooze	15
+_dbsv1	l716_0_bs4	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	20	goldballcrate	5	ooze	15
+_dbsv1	l716_0_bs5	armouredsquareoneside	25	armouredsquaretwosides	25	armouredangle	25	jelly	10	goldballcrate	5	ooze	10
+_dbsv1	l716_0_sec0
+_dbsv1	l716_0_sec1	bombsquare	75	bombvertical	25
+_dbsv1	l716_0_sec2	bombsquare	10	bombhorizontal	10	bombvertical	5
+_dbsv1	l716_0_sec3	bombsquare	10	bombhorizontal	10	bombvertical	10	squarehard	50	armouredsquareoneside	75	armouredsquaretwosides	70	armouredangle	5
+_dbsv1	l716_0_sec4	bombsquare	10	bombhorizontal	10	bombvertical	5	angle	100	armouredsquareoneside	100
+_dbsv1	l716_0_sec5	bombsquare	10	bombhorizontal	10	bombvertical	5	armouredsquareoneside	75	armouredsquaretwosides	55
+_dlr	l716_0	0	l716_0_ct0	l716_0_ps0	l716_0_bs0	l716_0_sec0	0.00	none	0.00	5	1.00	1.00	1.50	2.00
+_dlr	l716_0	1	l716_0_ct1	l716_0_ps0	l716_0_bs1	l716_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l716_0	2	l716_0_ct2	l716_0_ps0	l716_0_bs2	l716_0_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l716_0	3	l716_0_ct1	l716_0_ps1	l716_0_bs3	l716_0_sec3	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l716_0	4	l716_0_ct1	l716_0_ps0	l716_0_bs4	l716_0_sec4	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l716_0	5	l716_0_ct2	l716_0_ps2	l716_0_bs5	l716_0_sec5	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	716	main	clearAll	1737	8685	18	26055	8	43425	11	86850	11	3	1	18	10	4|4|10|0|10|none|0.4|0.5|0.6|0.7|2|4|?|3|5|10|16|?anchor?shelled?randomizer?|	l716_0,l716_0,l716_0
+_brec	716	superpiffle

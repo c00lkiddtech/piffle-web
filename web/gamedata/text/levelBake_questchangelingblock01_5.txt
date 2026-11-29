@@ -1,0 +1,22 @@
+_dbc	lquestchangelingblock01_5_0_ct0	0	0	40	100	100	50	25
+_dbp	lquestchangelingblock01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchangelingblock01_5_0_bs0	square	100	angle	25	bombsquare	100
+_dlr	lquestchangelingblock01_5_0	0	lquestchangelingblock01_5_0_ct0	lquestchangelingblock01_5_0_ps0	lquestchangelingblock01_5_0_bs0	lquestchangelingblock01_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchangelingblock01_5_1_ct0	0	0	0	100	100	100	0
+_dbc	lquestchangelingblock01_5_1_ct1	0	0	0	100	100	0	0
+_dbp	lquestchangelingblock01_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchangelingblock01_5_1_bs0	ooze	100	polymorph	100
+_dbsv1	lquestchangelingblock01_5_1_bs1	ooze	50	polymorph	95
+_dbsv1	lquestchangelingblock01_5_1_bs2	ooze	100	polymorph	70
+_dbsv1	lquestchangelingblock01_5_1_sec0	square	75	bombsquare	65
+_dbsv1	lquestchangelingblock01_5_1_sec1	square	100	bombsquare	65	ooze	15
+_dbsv1	lquestchangelingblock01_5_1_sec2	square	100	bombsquare	65
+_dbsv1	lquestchangelingblock01_5_1_sec3	square	100	bombsquare	65	ooze	5
+_dlr	lquestchangelingblock01_5_1	0	lquestchangelingblock01_5_1_ct0	lquestchangelingblock01_5_1_ps0	lquestchangelingblock01_5_1_bs0	lquestchangelingblock01_5_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestchangelingblock01_5_1	1	lquestchangelingblock01_5_1_ct1	lquestchangelingblock01_5_1_ps0	lquestchangelingblock01_5_1_bs1	lquestchangelingblock01_5_1_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestchangelingblock01_5_1	2	lquestchangelingblock01_5_1_ct1	lquestchangelingblock01_5_1_ps0	lquestchangelingblock01_5_1_bs2	lquestchangelingblock01_5_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestchangelingblock01_5_1	3	lquestchangelingblock01_5_1_ct0	lquestchangelingblock01_5_1_ps0	lquestchangelingblock01_5_1_bs2	lquestchangelingblock01_5_1_sec3	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questchangelingblock01	clearAll	1536	7680	20	23040	8	38400	11	76800	12	3	1	11	16	4|4|0|20|10|none|0.2|0.2|0.5|0.5|3|5|?square?randomizer?ballCrate?|4|7|16|30|?angle?rotating?randomizer?|	lquestchangelingblock01_5_0,lquestchangelingblock01_5_1,lquestchangelingblock01_5_0,lquestchangelingblock01_5_1,lquestchangelingblock01_5_1,lquestchangelingblock01_5_0,lquestchangelingblock01_5_1,lquestchangelingblock01_5_0
+_brec	questchangelingblock01_5	superpiffle

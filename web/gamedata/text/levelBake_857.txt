@@ -1,0 +1,17 @@
+_dbc	l857_0_ct0	0	0	25	100	100	60	0
+_dbp	l857_0_ps0	20	80	75	0	100	85	70
+_dbsv1	l857_0_bs0	square	100	angle	90	gem	40	plusonepowerup	10
+_dlr	l857_0	0	l857_0_ct0	l857_0_ps0	l857_0_bs0	l857_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l857_1_ct0	0	0	25	100	100	60	15
+_dbp	l857_1_ps0	0	80	75	100	100	85	0
+_dbsv1	l857_1_bs0	square	100	angle	70	gem	40	plusonepowerup	10	squareveryhard	80	pinata	100
+_dbsv1	l857_1_sec0	goldballcrate	5	squareveryhard	55	bombsquare	25	bombhorizontal	10	iceleftright	65	gem	60
+_dlr	l857_1	0	l857_1_ct0	l857_1_ps0	l857_1_bs0	l857_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l857_2_ct0	0	0	0	0	100	100	100
+_dbp	l857_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l857_2_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	l857_2	0	l857_2_ct0	l857_2_ps0	l857_2_bs0	l857_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	857	main	gems	4016	20080	20	60240	8	100400	11	200800	22	3	1	40	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l857_0,l857_1,l857_2,l857_2,l857_1,l857_2,l857_0,l857_2,l857_1,l857_2,l857_0,l857_2,l857_1,l857_2,l857_0,l857_1,l857_2,l857_0,l857_1,l857_2

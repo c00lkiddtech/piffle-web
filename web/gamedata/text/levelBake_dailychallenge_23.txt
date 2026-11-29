@@ -1,0 +1,22 @@
+_dbc	ldailychallenge_23_0_ct0	0	0	0	25	100	100	25
+_dbp	ldailychallenge_23_0_ps0	55	100	100	15	100	100	100
+_dbsv1	ldailychallenge_23_0_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	ldailychallenge_23_0	0	ldailychallenge_23_0_ct0	ldailychallenge_23_0_ps0	ldailychallenge_23_0_bs0	ldailychallenge_23_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_23_1_ct0	0	0	65	100	100	100	0
+_dbp	ldailychallenge_23_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_23_1_bs0	square	100	angle	80	iceleftright	100	scatter	100	sinkhole	70	hermit	50
+_dbsv1	ldailychallenge_23_1_sec0	ballcrate	100	goldballcrate	40	plusonepowerup	80
+_dlr	ldailychallenge_23_1	0	ldailychallenge_23_1_ct0	ldailychallenge_23_1_ps0	ldailychallenge_23_1_bs0	ldailychallenge_23_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_23_2_ct0	0	0	0	0	100	100	100
+_dbp	ldailychallenge_23_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_23_2_bs0	scatter	100
+_dlr	ldailychallenge_23_2	0	ldailychallenge_23_2_ct0	ldailychallenge_23_2_ps0	ldailychallenge_23_2_bs0	ldailychallenge_23_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldailychallenge_23_3_ct0	0	0	65	100	100	100	20
+_dbp	ldailychallenge_23_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldailychallenge_23_3_bs0	square	100	angle	80	squareveryhard	100	bombsquare	20	iceleftright	85	boulderrolling	80	scatter	65	pinata	55	shelled	100
+_dlr	ldailychallenge_23_3	0	ldailychallenge_23_3_ct0	ldailychallenge_23_3_ps0	ldailychallenge_23_3_bs0	ldailychallenge_23_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	23	dailychallenge	clearAll	5343	26715	33	80145	8	133575	11	267150	9	3	1	13	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldailychallenge_23_0,ldailychallenge_23_0,ldailychallenge_23_1,ldailychallenge_23_2,ldailychallenge_23_3,ldailychallenge_23_0,ldailychallenge_23_2,ldailychallenge_23_0,ldailychallenge_23_0,ldailychallenge_23_1,ldailychallenge_23_0,ldailychallenge_23_2,ldailychallenge_23_3,ldailychallenge_23_0,ldailychallenge_23_1,ldailychallenge_23_0,ldailychallenge_23_3,ldailychallenge_23_2,ldailychallenge_23_0,ldailychallenge_23_1,ldailychallenge_23_0,ldailychallenge_23_2,ldailychallenge_23_0,ldailychallenge_23_1,ldailychallenge_23_2,ldailychallenge_23_1,ldailychallenge_23_2,ldailychallenge_23_1,ldailychallenge_23_2,ldailychallenge_23_3,ldailychallenge_23_3,ldailychallenge_23_2,ldailychallenge_23_1

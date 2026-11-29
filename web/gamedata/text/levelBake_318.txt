@@ -1,0 +1,18 @@
+_dbc	l318_0_ct0	0	100	100	100	0	0	0
+_dbp	l318_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l318_0_bs0	knock	100
+_dbsv1	l318_0_sec0	boulderrolling	100
+_dlr	l318_0	0	l318_0_ct0	l318_0_ps0	l318_0_bs0	l318_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l318_1_ct0	0	0	0	0	100	0	0
+_dbp	l318_1_ps0	100	100	80	100	80	100	100
+_dbsv1	l318_1_bs0	square	100
+_dlr	l318_1	0	l318_1_ct0	l318_1_ps0	l318_1_bs0	l318_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l318_2_ct0	0	0	0	0	0	0	100
+_dbp	l318_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l318_2_bs0	square	80	squarehard	40
+_dlr	l318_2	0	l318_2_ct0	l318_2_ps0	l318_2_bs0	l318_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	318	main	clearAll	3500	8500	18	17500	8	36525	11	73050	9	3	1	12	10	3|3|0|10|5|none|0.2|0.2|0.5|0.5|4|13|?boulderRolling?boulderRolling?iceLeftRight?|5|12|5|10|?boulderRolling?boulderRolling?randomizer?|	l318_0,l318_1,l318_0,l318_1,l318_2,l318_0,l318_1,l318_2,l318_1,l318_0,l318_1,l318_1,l318_0,l318_2,l318_0,l318_2,l318_1,l318_0
+_hdlv	318

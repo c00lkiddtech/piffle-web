@@ -1,0 +1,11 @@
+_dbc	l489_0_ct0	0	0	100	50	100	0	0
+_dbp	l489_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l489_0_bs0	bombvertical	100	jelly	100
+_dlr	l489_0	0	l489_0_ct0	l489_0_ps0	l489_0_bs0	l489_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l489_1_ct0	0	0	0	0	100	100	100
+_dbp	l489_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l489_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l489_1	0	l489_1_ct0	l489_1_ps0	l489_1_bs0	l489_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	489	main	pineapples	1873	9365	14	28095	35	46825	43	93650	13	3	1	19	11	0|0|0|0|50|none|0.2|0|0.5|0.5|2|4|?|6|8|5|10|?jelly?ooze?pineapple?|	l489_0,l489_1,l489_0,l489_0,l489_1,l489_1,l489_1,l489_1,l489_1,l489_0,l489_0,l489_1,l489_0,l489_1

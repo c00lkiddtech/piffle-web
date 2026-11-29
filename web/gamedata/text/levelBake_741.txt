@@ -1,0 +1,16 @@
+_dbc	l741_0_ct0	0	0	0	50	100	80	60
+_dbp	l741_0_ps0	0	100	100	100	100	100	0
+_dbsv1	l741_0_bs0	scatter	100	plusonepowerup	100
+_dlr	l741_0	0	l741_0_ct0	l741_0_ps0	l741_0_bs0	l741_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l741_1_ct0	0	0	0	0	100	0	0
+_dbp	l741_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l741_1_bs0	scatter	100	none:knock	100
+_dlr	l741_1	0	l741_1_ct0	l741_1_ps0	l741_1_bs0	l741_1_sec07	-0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l741_2_ct0	0	0	0	0	100	100	100
+_dbp	l741_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l741_2_bs0	scatter	100
+_dlr	l741_2	0	l741_2_ct0	l741_2_ps0	l741_2_bs0	l741_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	741	main	clearAll	2956	14780	19	44340	8	73900	11	147800	13	3	1	22	10	3|3|0|15|10|none|0.4|0.6|0.6|0.9000001|2|5|?armouredSquareOneSide?jelly?|4|6|8|22|?squareHard?scatter?armouredSquareOneSide?|	l741_0,l741_0,l741_1,l741_0,l741_2,l741_2,l741_1,l741_0,l741_0,l741_2,l741_0,l741_1,l741_0,l741_2,l741_1,l741_0,l741_0,l741_2,l741_2

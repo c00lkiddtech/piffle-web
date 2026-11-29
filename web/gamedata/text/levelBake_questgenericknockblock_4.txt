@@ -1,0 +1,17 @@
+_dbc	lquestgenericknockblock_4_0_ct0	0	0	70	70	100	100	100
+_dbp	lquestgenericknockblock_4_0_ps0	5	100	100	100	100	100	20
+_dbsv1	lquestgenericknockblock_4_0_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	lquestgenericknockblock_4_0	0	lquestgenericknockblock_4_0_ct0	lquestgenericknockblock_4_0_ps0	lquestgenericknockblock_4_0_bs0	lquestgenericknockblock_4_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_4_1_ct0	0	0	0	0	100	0	0
+_dbp	lquestgenericknockblock_4_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericknockblock_4_1_bs0	scatter	100	none:knock	100
+_dlr	lquestgenericknockblock_4_1	0	lquestgenericknockblock_4_1_ct0	lquestgenericknockblock_4_1_ps0	lquestgenericknockblock_4_1_bs0	lquestgenericknockblock_4_1_sec07	-0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_4_2_ct0	0	0	0	0	100	0	0
+_dbp	lquestgenericknockblock_4_2_ps0	100	100	80	100	100	100	80
+_dbsv1	lquestgenericknockblock_4_2_bs0	square	100
+_dlr	lquestgenericknockblock_4_2	0	lquestgenericknockblock_4_2_ct0	lquestgenericknockblock_4_2_ps0	lquestgenericknockblock_4_2_bs0	lquestgenericknockblock_4_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questgenericknockblock	clearAll	2539	12695	20	38085	8	63475	11	126950	7	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|3|5|5|15|?pineapple?scatter?randomizer?|	lquestgenericknockblock_4_0,lquestgenericknockblock_4_0,lquestgenericknockblock_4_1,lquestgenericknockblock_4_2,lquestgenericknockblock_4_0,lquestgenericknockblock_4_0,lquestgenericknockblock_4_1,lquestgenericknockblock_4_2,lquestgenericknockblock_4_0,lquestgenericknockblock_4_0,lquestgenericknockblock_4_0,lquestgenericknockblock_4_1,lquestgenericknockblock_4_0,lquestgenericknockblock_4_2,lquestgenericknockblock_4_0,lquestgenericknockblock_4_1,lquestgenericknockblock_4_2,lquestgenericknockblock_4_2,lquestgenericknockblock_4_1,lquestgenericknockblock_4_0
+_brec	questgenericknockblock_4	canofballs

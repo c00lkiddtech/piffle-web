@@ -1,0 +1,22 @@
+_dbc	l621_0_ct0	0	0	100	100	100	100	0
+_dbp	l621_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l621_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l621_0	0	l621_0_ct0	l621_0_ps0	l621_0_bs0	l621_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l621_1_ct0	0	0	0	100	100	50	0
+_dbp	l621_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l621_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	boulderrolling	100	icerolling	100
+_dlr	l621_1	0	l621_1_ct0	l621_1_ps0	l621_1_bs0	l621_1_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l621_2_ct0	0	0	40	100	100	50	0
+_dbp	l621_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l621_2_bs0	square	100	angle	55	sinkhole	75	squareveryhard	75
+_dlr	l621_2	0	l621_2_ct0	l621_2_ps0	l621_2_bs0	l621_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l621_3_ct0	0	0	0	0	100	50	100
+_dbp	l621_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l621_3_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	l621_3_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	l621_3	0	l621_3_ct0	l621_3_ps0	l621_3_bs0	l621_3_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	621	main	pinatas	1025	5125	15	15375	35	25625	43	51250	11	3	1	15	30	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l621_0,l621_1,l621_2,l621_3,l621_0,l621_2,l621_1,l621_0,l621_2,l621_1,l621_2,l621_3,l621_0,l621_2,l621_0

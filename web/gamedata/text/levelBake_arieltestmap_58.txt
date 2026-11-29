@@ -1,0 +1,14 @@
+_dsr	larieltestmap_58_0_sr0	armouredangle:90	none	rotating	none	none	armouredangle:90	plusonepowerup
+_dsr	larieltestmap_58_0_sr1	none	plusonepowerup	none	none	rotating	none	none
+_dsr	larieltestmap_58_0_sr2	none	none	armouredangle:270	none	plusonepowerup	armouredangle:270	none
+_dsr	larieltestmap_58_0_sr3	armouredangle:0	none	rotating	none	rotating	none	none
+_dsr	larieltestmap_58_0_sr4	none	plusonepowerup	none	none	armouredangle:270	none	armouredangle:270
+_dsr	larieltestmap_58_0_sr5	plusonepowerup	rotating	armouredangle:90	none	rotating	none	plusonepowerup
+_dlr	larieltestmap_58_0	0	X	X	X	X	0	larieltestmap_58_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_58_0	1	X	X	X	X	0	larieltestmap_58_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_58_0	2	X	X	X	X	0	larieltestmap_58_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_58_0	3	X	X	X	X	0	larieltestmap_58_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_58_0	4	X	X	X	X	0	larieltestmap_58_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_58_0	5	X	X	X	X	0	larieltestmap_58_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	58	arieltestmap	clearAll	50	100	6	150	8	2825	11	5650	6	3	1	6	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_58_0

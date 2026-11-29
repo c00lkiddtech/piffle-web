@@ -1,0 +1,21 @@
+_dbc	l249_0_ct0	0	0	100	100	100	0	0
+_dbp	l249_0_ps0	0	0	100	100	100	0	0
+_dbsv1	l249_0_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	l249_0	0	l249_0_ct0	l249_0_ps0	l249_0_bs0	l249_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l249_1_ct0	0	0	0	100	0	0	0
+_dbp	l249_1_ps0	100	100	100	100	100	0	100
+_dbsv1	l249_1_bs0	square	100
+_dlr	l249_1	0	l249_1_ct0	l249_1_ps0	l249_1_bs0	l249_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l249_2_ct0	0	0	0	100	0	0	0
+_dbp	l249_2_ps0	0	0	0	100	100	100	100
+_dbsv1	l249_2_bs0	square	100
+_dlr	l249_2	0	l249_2_ct0	l249_2_ps0	l249_2_bs0	l249_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l249_3_ct0	0	0	100	100	0	0	0
+_dbp	l249_3_ps0	0	0	0	100	100	100	100
+_dbsv1	l249_3_bs0	square	100	randomizer	100
+_dlr	l249_3	0	l249_3_ct0	l249_3_ps0	l249_3_bs0	l249_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	249	main	clearAll	4500	5200	15	8500	8	23125	11	46250	12	3	1	16	16	0|3|0|10|10|none|0.2|0.2|0.5|0.5|6|7|?scatter?scatterPiece?squareHard?|7|8|5|10|?scatterPiece?scatter?scatter?|	l249_0,l249_1,l249_0,l249_1,l249_0,l249_1,l249_1,l249_0,l249_1,l249_2,l249_3,l249_0,l249_0,l249_3,l249_1

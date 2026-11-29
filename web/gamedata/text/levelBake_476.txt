@@ -1,0 +1,16 @@
+_dsr	l476_0_sr0	bombsquare	hermit:pineapple	none	t:ball_standard	none	none	iceleftright
+_dsr	l476_0_sr1	none	bombsquare	hermit:pineapple	none	none	iceleftright	none
+_dsr	l476_0_sr2	randomizer	none	bombsquare	hermit:pineapple	iceleftright	none	t:ball_standard
+_dsr	l476_0_sr3	none	t:ball_standard	none	bombhorizontal	hermit:pineapple	none	none
+_dsr	l476_0_sr4	hermit:pineapple	none	iceleftright	none	bombsquare	none	t:ball_standard
+_dsr	l476_0_sr5	none	iceleftright	none	hermit:pineapple	none	bombsquare	none
+_dsr	l476_0_sr6	iceleftright	hermit:pineapple	none	randomizer	none	hermit:pineapple	bombsquare
+_dlr	l476_0	0	X	X	X	X	0	l476_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	1	X	X	X	X	0	l476_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	2	X	X	X	X	0	l476_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	3	X	X	X	X	0	l476_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	4	X	X	X	X	0	l476_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	5	X	X	X	X	0	l476_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l476_0	6	X	X	X	X	0	l476_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	476	main	pineapples	1227	6135	14	18405	8	30675	11	61350	9	3	1	12	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l476_0,l476_0

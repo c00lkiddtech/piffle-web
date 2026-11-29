@@ -1,0 +1,11 @@
+_dbc	lquestgenericooze_1_0_ct0	0	0	0	0	100	100	0
+_dbp	lquestgenericooze_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericooze_1_0_bs0	angle	10	plusonepowerup	100
+_dlr	lquestgenericooze_1_0	0	lquestgenericooze_1_0_ct0	lquestgenericooze_1_0_ps0	lquestgenericooze_1_0_bs0	lquestgenericooze_1_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericooze_1_1_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericooze_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericooze_1_1_bs0	square	100	angle	25	ooze	100
+_dlr	lquestgenericooze_1_1	0	lquestgenericooze_1_1_ct0	lquestgenericooze_1_1_ps0	lquestgenericooze_1_1_bs0	lquestgenericooze_1_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericooze	clearAll	330	1650	13	4950	8	8250	11	16500	9	3	1	8	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericooze_1_0,lquestgenericooze_1_1,lquestgenericooze_1_1,lquestgenericooze_1_0,lquestgenericooze_1_1,lquestgenericooze_1_1,lquestgenericooze_1_0,lquestgenericooze_1_1,lquestgenericooze_1_1,lquestgenericooze_1_0,lquestgenericooze_1_1,lquestgenericooze_1_1,lquestgenericooze_1_0

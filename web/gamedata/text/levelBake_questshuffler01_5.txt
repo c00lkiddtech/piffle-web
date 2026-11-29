@@ -1,0 +1,13 @@
+_dsr	lquestshuffler01_5_0_sr0	t:ball_standard	anchor	none	armouredangle:180	armouredsquaretwosides:0	armouredsquareoneside:90	plusonepowerup
+_dsr	lquestshuffler01_5_0_sr1	randomizer	plusonepowerup	armouredangle:0	icerolling	t:pineapple	none	t:ball_standard
+_dsr	lquestshuffler01_5_0_sr2	t:ball_standard	anchor	plusonepowerup	t:pineapple	armouredsquareoneside:0	armouredsquareoneside:270	none
+_dsr	lquestshuffler01_5_0_sr3	t:pineapple	none	armouredangle:0	icerolling	t:pineapple	none	t:ball_standard
+_dsr	lquestshuffler01_5_0_sr4	t:ball_standard	anchor	none	armouredangle:180	anchor	t:pineapple	none
+_dlr	lquestshuffler01_5_0	0	X	X	X	X	0	lquestshuffler01_5_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestshuffler01_5_0	1	X	X	X	X	0	lquestshuffler01_5_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestshuffler01_5_0	2	X	X	X	X	0	lquestshuffler01_5_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestshuffler01_5_0	3	X	X	X	X	0	lquestshuffler01_5_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestshuffler01_5_0	4	X	X	X	X	0	lquestshuffler01_5_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questshuffler01	pineapples	2644	13220	20	39660	8	66100	11	132200	12	3	1	18	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestshuffler01_5_0,lquestshuffler01_5_0,lquestshuffler01_5_0,lquestshuffler01_5_0
+_brec	questshuffler01_5	canofballs,bouncevision

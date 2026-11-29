@@ -1,0 +1,12 @@
+_dbc	lbenjellytest_58_0_ct0	0	0	0	0	0	0	100
+_dbp	lbenjellytest_58_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_58_0_bs0	square	80	squarehard	40
+_dlr	lbenjellytest_58_0	0	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	1	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	2	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	3	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	4	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	5	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lbenjellytest_58_0	6	lbenjellytest_58_0_ct0	lbenjellytest_58_0_ps0	lbenjellytest_58_0_bs0	lbenjellytest_58_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	58	benjellytest	clearAll	50	100	7	150	8	2825	11	5650	3	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_58_0

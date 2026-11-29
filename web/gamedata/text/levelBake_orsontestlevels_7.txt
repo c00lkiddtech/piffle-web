@@ -1,0 +1,43 @@
+_dbc	lorsontestlevels_7_0_ct0	0	0	75	100	50	0	0
+_dbc	lorsontestlevels_7_0_ct1	0	0	0	50	75	100	0
+_dbp	lorsontestlevels_7_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lorsontestlevels_7_0_bs0	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	40
+_dbsv1	lorsontestlevels_7_0_bs1	armouredsquareoneside	50	armouredsquaretwosides	5	armouredangle	5	jelly	40
+_dbsv1	lorsontestlevels_7_0_sec0	bombsquare	50	blobgreen	75
+_dbsv1	lorsontestlevels_7_0_sec1	bombsquare	10	blobgreen	90
+_dlr	lorsontestlevels_7_0	0	lorsontestlevels_7_0_ct0	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs0	lorsontestlevels_7_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_0	1	lorsontestlevels_7_0_ct0	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs0	lorsontestlevels_7_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_0	2	lorsontestlevels_7_0_ct1	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs1	lorsontestlevels_7_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_0	3	lorsontestlevels_7_0_ct0	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs0	lorsontestlevels_7_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_0	4	lorsontestlevels_7_0_ct0	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs0	lorsontestlevels_7_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_0	5	lorsontestlevels_7_0_ct1	lorsontestlevels_7_0_ps0	lorsontestlevels_7_0_bs1	lorsontestlevels_7_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lorsontestlevels_7_1_ct0	0	0	0	0	0	100	100
+_dbc	lorsontestlevels_7_1_ct1	0	0	75	100	50	0	0
+_dbc	lorsontestlevels_7_1_ct2	0	0	0	50	100	75	0
+_dbp	lorsontestlevels_7_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lorsontestlevels_7_1_bs0	%sb%	armouredsquareoneside	20	armouredsquaretwosides	20	armouredangle	20	goldballcrate	40
+_dbsv1	lorsontestlevels_7_1_bs1	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	30	goldballcrate	5	ooze	5
+_dbsv1	lorsontestlevels_7_1_bs2	armouredsquareoneside	25	armouredsquaretwosides	25	armouredangle	25	jelly	10	goldballcrate	5	ooze	10
+_dbsv1	lorsontestlevels_7_1_bs3	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	20	goldballcrate	5	ooze	15
+_dbsv1	lorsontestlevels_7_1_sec0
+_dbsv1	lorsontestlevels_7_1_sec1	bombsquare	75	bombvertical	25
+_dbsv1	lorsontestlevels_7_1_sec2	bombsquare	10	blobgreen	75	bombhorizontal	10	bombvertical	5
+_dlr	lorsontestlevels_7_1	0	lorsontestlevels_7_1_ct0	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs0	lorsontestlevels_7_1_sec0	0.00	none	0.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_1	1	lorsontestlevels_7_1_ct1	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs1	lorsontestlevels_7_1_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_1	2	lorsontestlevels_7_1_ct2	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs2	lorsontestlevels_7_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_1	3	lorsontestlevels_7_1_ct1	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs3	lorsontestlevels_7_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_1	4	lorsontestlevels_7_1_ct1	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs3	lorsontestlevels_7_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_1	5	lorsontestlevels_7_1_ct2	lorsontestlevels_7_1_ps0	lorsontestlevels_7_1_bs2	lorsontestlevels_7_1_sec2	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lorsontestlevels_7_2_ct0	0	0	0	0	50	100	25
+_dbp	lorsontestlevels_7_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lorsontestlevels_7_2_bs0	%sb%	armouredsquareoneside	30	armouredsquaretwosides	15	armouredangle	15	jelly	30	ooze	10
+_dbsv1	lorsontestlevels_7_2_sec0	bombsquare	75	bombvertical	25
+_dlr	lorsontestlevels_7_2	0	lorsontestlevels_7_2_ct0	lorsontestlevels_7_2_ps0	lorsontestlevels_7_2_bs0	lorsontestlevels_7_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_2	1	lorsontestlevels_7_2_ct0	lorsontestlevels_7_2_ps0	lorsontestlevels_7_2_bs0	lorsontestlevels_7_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_2	2	lorsontestlevels_7_2_ct0	lorsontestlevels_7_2_ps0	lorsontestlevels_7_2_bs0	lorsontestlevels_7_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_2	3	lorsontestlevels_7_2_ct0	lorsontestlevels_7_2_ps0	lorsontestlevels_7_2_bs0	lorsontestlevels_7_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lorsontestlevels_7_2	4	lorsontestlevels_7_2_ct0	lorsontestlevels_7_2_ps0	lorsontestlevels_7_2_bs0	lorsontestlevels_7_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	7	orsontestlevels	clearAll	7000	8500	17	10000	8	2825	11	5650	6	3	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lorsontestlevels_7_0,lorsontestlevels_7_1,lorsontestlevels_7_2

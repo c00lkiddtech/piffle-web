@@ -1,0 +1,20 @@
+_dbc	lquestjellyblock01_5_0_ct0	0	0	0	100	100	0	0
+_dbp	lquestjellyblock01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestjellyblock01_5_0_bs0	square	25	angle	25	jelly	100
+_dbsv1	lquestjellyblock01_5_0_sec0	goldballcrate	30	ooze	100
+_dbsv1	lquestjellyblock01_5_0_sec1	goldballcrate	15	ooze	100
+_dlr	lquestjellyblock01_5_0	0	lquestjellyblock01_5_0_ct0	lquestjellyblock01_5_0_ps0	lquestjellyblock01_5_0_bs0	lquestjellyblock01_5_0_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_5_0	1	lquestjellyblock01_5_0_ct0	lquestjellyblock01_5_0_ps0	lquestjellyblock01_5_0_bs0	lquestjellyblock01_5_0_sec0	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_5_0	2	lquestjellyblock01_5_0_ct0	lquestjellyblock01_5_0_ps0	lquestjellyblock01_5_0_bs0	lquestjellyblock01_5_0_sec1	0.00	none	0.26	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestjellyblock01_5_1_ct0	0	0	0	0	100	100	0
+_dbp	lquestjellyblock01_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestjellyblock01_5_1_bs0	square	25	angle	25	jelly	100
+_dbsv1	lquestjellyblock01_5_1_sec0	bombsquare	100	bombhorizontal	100	bombvertical	100
+_dlr	lquestjellyblock01_5_1	0	lquestjellyblock01_5_1_ct0	lquestjellyblock01_5_1_ps0	lquestjellyblock01_5_1_bs0	lquestjellyblock01_5_1_sec0	0.00	none	0.42	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_5_1	1	lquestjellyblock01_5_1_ct0	lquestjellyblock01_5_1_ps0	lquestjellyblock01_5_1_bs0	lquestjellyblock01_5_1_sec0	0.00	none	0.42	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_5_1	2	lquestjellyblock01_5_1_ct0	lquestjellyblock01_5_1_ps0	lquestjellyblock01_5_1_bs0	lquestjellyblock01_5_1_sec0	0.00	none	0.42	5	1.00	1.00	1.50	2.00
+_dlr	lquestjellyblock01_5_1	3	lquestjellyblock01_5_1_ct0	lquestjellyblock01_5_1_ps0	lquestjellyblock01_5_1_bs0	lquestjellyblock01_5_1_sec0	0.00	none	0.42	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questjellyblock01	clearAll	4000	20000	17	42000	8	74950	11	149900	14	3	1	16	10	5|5|0|0|10|jelly|0.2|0.4|0.5|0.5|3|5|?ooze?squareVeryHard?armouredSquareTwoSides?|4|5|20|25|?ooze?squareHard?randomizer?|	lquestjellyblock01_5_0,lquestjellyblock01_5_1,lquestjellyblock01_5_0,lquestjellyblock01_5_1,lquestjellyblock01_5_0
+_brec	questjellyblock01_5	superpiffle,canofballs

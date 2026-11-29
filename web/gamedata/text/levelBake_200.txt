@@ -1,0 +1,23 @@
+_dsr	l200_0_sr0	armouredsquareoneside:0	armouredsquaretwosides:0	armouredsquaretwosides:0	armouredangle:0	iceleftright	t:ball_standard	armouredangle:270
+_dsr	l200_0_sr1	bombvertical	pinata	bombsquare	iceleftright	t:ball_standard	t:ball_standard	iceleftright
+_dsr	l200_0_sr2	armouredsquaretwosides:180	armouredsquareoneside:270	armouredsquaretwosides:180	armouredangle:90	randomizer	iceleftright	armouredangle:180
+_dlr	l200_0	0	X	X	X	X	0	l200_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l200_0	1	X	X	X	X	0	l200_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l200_0	2	X	X	X	X	0	l200_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l200_1_ct0	0	0	100	100	25	0	0
+_dbp	l200_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l200_1_bs0	square	55	angle	15	squarehard	65	squareveryhard	60	ooze	20	polymorph	100
+_dbsv1	l200_1_sec0	goldballcrate	100	ooze	5
+_dlr	l200_1	0	l200_1_ct0	l200_1_ps0	l200_1_bs0	l200_1_sec0	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l200_2_sr0	armouredangle:0	iceleftright	t:ball_standard	armouredangle:270	armouredsquaretwosides:0	armouredsquaretwosides:0	armouredsquaretwosides:0
+_dsr	l200_2_sr1	iceleftright	t:ball_standard	t:ball_standard	iceleftright	bombvertical	pinata	bombsquare
+_dsr	l200_2_sr2	armouredangle:90	randomizer	iceleftright	armouredangle:180	armouredsquaretwosides:180	armouredsquaretwosides:180	armouredsquaretwosides:180
+_dlr	l200_2	0	X	X	X	X	0	l200_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l200_2	1	X	X	X	X	0	l200_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l200_2	2	X	X	X	X	0	l200_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	200	main	clearAll	5000	15000	18	19500	8	59475	11	118950	11	3	1	14	5	4|4|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l200_0,l200_1,l200_1,l200_0,l200_1,l200_1,l200_2,l200_1,l200_1,l200_2
+_hdlv	200
+_brec	200	bouncevision,canofballs

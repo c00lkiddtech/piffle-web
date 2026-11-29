@@ -1,0 +1,12 @@
+_dbc	l311_0_ct0	0	0	100	100	100	100	0
+_dbp	l311_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l311_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l311_0	0	l311_0_ct0	l311_0_ps0	l311_0_bs0	l311_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l311_1_ct0	0	0	100	75	35	0	0
+_dbp	l311_1_ps0	30	100	65	65	0	100	0
+_dbsv1	l311_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	l311_1	0	l311_1_ct0	l311_1_ps0	l311_1_bs0	l311_1_sec07	0.40	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	311	main	pinatas	6500	15500	13	28500	35	28850	43	57700	12	3	1	16	20	4|4|10|0|0|pinata|0.8000001|0.8|0.7|0.9000001|2|4|?|1|3|5|10|?|	l311_0,l311_0,l311_0,l311_0,l311_1,l311_0,l311_0,l311_0,l311_0,l311_0,l311_0,l311_0,l311_0
+_brec	311	canofballs

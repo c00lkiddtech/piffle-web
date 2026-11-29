@@ -1,0 +1,6 @@
+_dsr	l178_0_sr0	squarehard	polymorph:armouredsquareoneside	squarehard	polymorph:bombsquare	squarehard	polymorph:ooze	squarehard
+_dsr	l178_0_sr1	polymorph:ooze	squarehard	polymorph:ballcrate	squarehard	polymorph:iceleftright	squarehard	polymorph:goldballcrate
+_dlr	l178_0	0	X	X	X	X	0	l178_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l178_0	1	X	X	X	X	0	l178_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	178	main	clearAll	1200	4200	6	6100	8	16350	11	32700	12	3	1	10	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l178_0,l178_0,l178_0

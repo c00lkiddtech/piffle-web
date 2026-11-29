@@ -1,0 +1,16 @@
+_dbc	l128_0_ct0	0	0	100	100	100	100	0
+_dbp	l128_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l128_0_bs0	square	100	armouredsquareoneside	100
+_dlr	l128_0	0	l128_0_ct0	l128_0_ps0	l128_0_bs0	l128_0_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l128_1_ct0	0	0	20	100	100	5	0
+_dbp	l128_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l128_1_bs0	square	100	angle	50	squarehard	50	squareveryhard	60	bombsquare	60
+_dlr	l128_1	0	l128_1_ct0	l128_1_ps0	l128_1_bs0	l128_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l128_2_ct0	0	0	100	100	0	0	0
+_dbp	l128_2_ps0	0	0	0	100	100	100	100
+_dbsv1	l128_2_bs0	square	100	randomizer	100
+_dlr	l128_2	0	l128_2_ct0	l128_2_ps0	l128_2_bs0	l128_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	128	main	clearAll	500	1250	15	3000	35	18625	43	37250	8	4	1	9	16	5|5|0|20|0|none|0.2|0.2|0.5|0.5|4|5|?armouredSquareTwoSides?rotating?armouredSquareTwoSides?|3|3|5|10|?|	l128_0,l128_1,l128_0,l128_2,l128_0,l128_2,l128_1,l128_0,l128_0,l128_1,l128_0,l128_1,l128_2,l128_0,l128_0

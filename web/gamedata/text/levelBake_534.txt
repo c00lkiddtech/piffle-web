@@ -1,0 +1,21 @@
+_dbc	l534_0_ct0	0	0	100	100	100	100	0
+_dbc	l534_0_ct1	0	0	0	0	100	0	0
+_dbp	l534_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l534_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l534_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l534_0	0	l534_0_ct0	l534_0_ps0	l534_0_bs0	l534_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l534_0	1	l534_0_ct1	l534_0_ps0	l534_0_bs1	l534_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l534_1_ct0	0	0	40	95	100	65	0
+_dbp	l534_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l534_1_bs0	hermit	100
+_dbsv1	l534_1_sec0	ballcrate	100	goldballcrate	100	bombsquare	100	bombhorizontal	100	bombvertical	100	iceleftright	100	boulderrolling	100	ooze	100	armouredsquareoneside	100	polymorph	100	knock	100	shelled	100
+_dlr	l534_1	0	l534_1_ct0	l534_1_ps0	l534_1_bs0	l534_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l534_2_ct0	0	0	0	100	100	100	100
+_dbp	l534_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l534_2_bs0	square	100	angle	25	rotating	100
+_dlr	l534_2	0	l534_2_ct0	l534_2_ps0	l534_2_bs0	l534_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	534	main	clearAll	1699	8495	14	25485	8	42475	11	84950	12	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l534_0,l534_1,l534_0,l534_1,l534_2,l534_2,l534_1,l534_2,l534_2,l534_0,l534_1
+_brec	534	canofballs

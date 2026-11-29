@@ -1,0 +1,21 @@
+_dbc	l236_0_ct0	0	0	100	100	100	100	0
+_dbc	l236_0_ct1	0	0	0	0	100	0	0
+_dbp	l236_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l236_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l236_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l236_0	0	l236_0_ct0	l236_0_ps0	l236_0_bs0	l236_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l236_0	1	l236_0_ct1	l236_0_ps0	l236_0_bs1	l236_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l236_1_ct0	0	0	0	100	100	75	55
+_dbp	l236_1_ps0	5	100	100	100	100	100	0
+_dbsv1	l236_1_bs0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	polymorph:none	100	polymorph	100
+_dbsv1	l236_1_sec0	armouredsquareoneside	100	armouredsquaretwosides	75	armouredangle	55
+_dlr	l236_1	0	l236_1_ct0	l236_1_ps0	l236_1_bs0	l236_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l236_2_ct0	0	0	0	0	0	100	100
+_dbp	l236_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l236_2_bs0	bombhorizontal	100	bombvertical	100
+_dlr	l236_2	0	l236_2_ct0	l236_2_ps0	l236_2_bs0	l236_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	236	main	clearAll	4500	11500	16	19500	8	38675	11	77350	12	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l236_0,l236_1,l236_0,l236_1,l236_2,l236_1,l236_0,l236_1,l236_1,l236_0,l236_1,l236_2
+_brec	236	bouncevision

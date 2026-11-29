@@ -1,0 +1,11 @@
+_dbc	l385_0_ct0	0	0	100	100	100	100	0
+_dbc	l385_0_ct1	0	0	0	0	100	0	0
+_dbp	l385_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l385_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l385_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l385_0	0	l385_0_ct0	l385_0_ps0	l385_0_bs0	l385_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l385_0	1	l385_0_ct1	l385_0_ps0	l385_0_bs1	l385_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	385	main	clearAll	2057	10285	22	30855	8	51425	11	102850	9	3	1	16	10	3|3|0|20|20|none|0.2|0.2|0.5|0.5|7|8|?armouredSquareTwoSides?shelled?ooze?|6|7|8|10|?rotating?shelled?pinata?|	l385_0,l385_0,l385_0,l385_0,l385_0,l385_0,l385_0,l385_0,l385_0,l385_0,l385_0
+_hdlv	385
+_brec	385	superpiffle

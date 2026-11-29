@@ -1,0 +1,17 @@
+_dbc	lquestgenericsnowballblock_1_0_ct0	0	0	0	100	100	100	0
+_dbp	lquestgenericsnowballblock_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericsnowballblock_1_0_bs0	square	100	boulderrolling	100	icerolling	100
+_dlr	lquestgenericsnowballblock_1_0	0	lquestgenericsnowballblock_1_0_ct0	lquestgenericsnowballblock_1_0_ps0	lquestgenericsnowballblock_1_0_bs0	lquestgenericsnowballblock_1_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericsnowballblock_1_1_ct0	0	0	0	100	100	50	0
+_dbp	lquestgenericsnowballblock_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericsnowballblock_1_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	boulderrolling	100	icerolling	100
+_dlr	lquestgenericsnowballblock_1_1	0	lquestgenericsnowballblock_1_1_ct0	lquestgenericsnowballblock_1_1_ps0	lquestgenericsnowballblock_1_1_bs0	lquestgenericsnowballblock_1_1_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericsnowballblock_1_2_ct0	0	0	100	100	25	100	0
+_dbp	lquestgenericsnowballblock_1_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericsnowballblock_1_2_bs0	icerolling	100
+_dlr	lquestgenericsnowballblock_1_2	0	lquestgenericsnowballblock_1_2_ct0	lquestgenericsnowballblock_1_2_ps0	lquestgenericsnowballblock_1_2_bs0	lquestgenericsnowballblock_1_2_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericsnowballblock	clearAll	527	2635	13	7905	8	13175	11	26350	9	4	1	7	10	0|0|10|0|0|none|0.3|1|0.5|1|2|4|?|1|3|5|10|?|	lquestgenericsnowballblock_1_0,lquestgenericsnowballblock_1_1,lquestgenericsnowballblock_1_1,lquestgenericsnowballblock_1_2,lquestgenericsnowballblock_1_0,lquestgenericsnowballblock_1_1,lquestgenericsnowballblock_1_1,lquestgenericsnowballblock_1_0,lquestgenericsnowballblock_1_2,lquestgenericsnowballblock_1_2,lquestgenericsnowballblock_1_1,lquestgenericsnowballblock_1_2,lquestgenericsnowballblock_1_0
+_brec	questgenericsnowballblock_1	bouncevision

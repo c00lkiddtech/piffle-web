@@ -1,0 +1,17 @@
+_dbc	l623_0_ct0	0	0	100	100	100	100	0
+_dbc	l623_0_ct1	0	0	0	0	100	0	0
+_dbp	l623_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l623_0_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	l623_0_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	l623_0	0	l623_0_ct0	l623_0_ps0	l623_0_bs0	l623_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l623_0	1	l623_0_ct1	l623_0_ps0	l623_0_bs1	l623_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l623_1_ct0	100	100	100	100	100	100	100
+_dbp	l623_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l623_1_bs0	square	100	angle	25
+_dsr	l623_1_sr0	angle:270	square	none	square	randomizer	square	square
+_dlr	l623_1	0	l623_1_ct0	l623_1_ps0	l623_1_bs0	l623_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l623_1	1	l623_1_ct0	l623_1_ps0	l623_1_bs0	l623_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l623_1	2	X	X	X	X	0	l623_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	623	main	pineapples	1413	7065	17	21195	18	35325	22	70650	11	3	1	15	26	0|0|0|0|0|none|0.2|0.2|0.5|0.5|2|4|?|5|9|9|18|?rotating?square?angleSmall?|	l623_0,l623_1,l623_0,l623_0,l623_1,l623_0,l623_1

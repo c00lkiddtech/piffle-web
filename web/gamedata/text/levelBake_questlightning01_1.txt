@@ -1,0 +1,25 @@
+_dbc	lquestlightning01_1_0_ct0	0	0	0	0	100	100	0
+_dbc	lquestlightning01_1_0_ct1	0	0	0	0	100	100	100
+_dbp	lquestlightning01_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestlightning01_1_0_bs0	square	100	angle	25	plusonepowerup	100
+_dbsv1	lquestlightning01_1_0_bs1	square	80	squarehard	40	plusonepowerup	100
+_dsr	lquestlightning01_1_0_sr0	plusonepowerup	plusonepowerup	plusonepowerup	plusonepowerup	square	none	plusonepowerup
+_dsr	lquestlightning01_1_0_sr1	plusonepowerup	plusonepowerup	square	square	plusonepowerup	square	none
+_dsr	lquestlightning01_1_0_sr2	plusonepowerup	square	square	plusonepowerup	square	none	none
+_dsr	lquestlightning01_1_0_sr3	square	square	plusonepowerup	square	plusonepowerup	plusonepowerup	none
+_dlr	lquestlightning01_1_0	0	lquestlightning01_1_0_ct0	lquestlightning01_1_0_ps0	lquestlightning01_1_0_bs0	lquestlightning01_1_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	1	lquestlightning01_1_0_ct1	lquestlightning01_1_0_ps0	lquestlightning01_1_0_bs0	lquestlightning01_1_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	2	lquestlightning01_1_0_ct0	lquestlightning01_1_0_ps0	lquestlightning01_1_0_bs1	lquestlightning01_1_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	3	lquestlightning01_1_0_ct0	lquestlightning01_1_0_ps0	lquestlightning01_1_0_bs1	lquestlightning01_1_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	4	X	X	X	X	0	lquestlightning01_1_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	5	X	X	X	X	0	lquestlightning01_1_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	6	X	X	X	X	0	lquestlightning01_1_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	7	X	X	X	X	0	lquestlightning01_1_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestlightning01_1_0	8	X	X	X	X	0	lquestlightning01_1_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestlightning01_1_1_ct0	0	0	0	100	0	0	0
+_dbp	lquestlightning01_1_1_ps0	0	0	0	100	100	100	100
+_dbsv1	lquestlightning01_1_1_bs0	square	100
+_dlr	lquestlightning01_1_1	0	lquestlightning01_1_1_ct0	lquestlightning01_1_1_ps0	lquestlightning01_1_1_bs0	lquestlightning01_1_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questlightning01	clearAll	200	800	9	1100	8	4850	11	9700	7	3	1	3	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestlightning01_1_0,lquestlightning01_1_1

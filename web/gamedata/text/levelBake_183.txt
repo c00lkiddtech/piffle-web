@@ -1,0 +1,7 @@
+_dbc	l183_0_ct0	0	0	100	100	0	0	0
+_dbp	l183_0_ps0	100	100	100	100	0	0	0
+_dbsv1	l183_0_bs0	square	100	iceleftright	100
+_dlr	l183_0	0	l183_0_ct0	l183_0_ps0	l183_0_bs0	l183_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	183	main	clearAll	2000	6500	15	9500	8	19625	11	39250	10	3	1	15	10	4|4|0|10|10|none|0.2|0.2|0.5|0.5|5|6|?iceRolling?armouredSquareTwoSides?armouredAngle?|5|8|5|30|?armouredSquareTwoSides?armouredAngle?scatterPiece?|	l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0,l183_0
+_hdlv	183

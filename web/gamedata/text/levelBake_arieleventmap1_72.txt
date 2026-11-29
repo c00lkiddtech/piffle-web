@@ -1,0 +1,31 @@
+_dbc	larieleventmap1_72_0_ct0	0	0	0	100	100	0	0
+_dbp	larieleventmap1_72_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_72_0_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	larieleventmap1_72_0_sec0
+_dlr	larieleventmap1_72_0	0	larieleventmap1_72_0_ct0	larieleventmap1_72_0_ps0	larieleventmap1_72_0_bs0	larieleventmap1_72_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_0	1	larieleventmap1_72_0_ct0	larieleventmap1_72_0_ps0	larieleventmap1_72_0_bs0	larieleventmap1_72_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_0	2	larieleventmap1_72_0_ct0	larieleventmap1_72_0_ps0	larieleventmap1_72_0_bs0	larieleventmap1_72_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_0	3	larieleventmap1_72_0_ct0	larieleventmap1_72_0_ps0	larieleventmap1_72_0_bs0	larieleventmap1_72_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_0	4	larieleventmap1_72_0_ct0	larieleventmap1_72_0_ps0	larieleventmap1_72_0_bs0	larieleventmap1_72_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_72_1_ct0	0	0	0	0	100	100	0
+_dbp	larieleventmap1_72_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_72_1_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	larieleventmap1_72_1_sec0
+_dlr	larieleventmap1_72_1	0	larieleventmap1_72_1_ct0	larieleventmap1_72_1_ps0	larieleventmap1_72_1_bs0	larieleventmap1_72_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_1	1	larieleventmap1_72_1_ct0	larieleventmap1_72_1_ps0	larieleventmap1_72_1_bs0	larieleventmap1_72_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_1	2	larieleventmap1_72_1_ct0	larieleventmap1_72_1_ps0	larieleventmap1_72_1_bs0	larieleventmap1_72_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_1	3	larieleventmap1_72_1_ct0	larieleventmap1_72_1_ps0	larieleventmap1_72_1_bs0	larieleventmap1_72_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_1	4	larieleventmap1_72_1_ct0	larieleventmap1_72_1_ps0	larieleventmap1_72_1_bs0	larieleventmap1_72_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_72_2_ct0	0	0	0	0	0	100	100
+_dbp	larieleventmap1_72_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_72_2_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	larieleventmap1_72_2_sec0
+_dlr	larieleventmap1_72_2	0	larieleventmap1_72_2_ct0	larieleventmap1_72_2_ps0	larieleventmap1_72_2_bs0	larieleventmap1_72_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_2	1	larieleventmap1_72_2_ct0	larieleventmap1_72_2_ps0	larieleventmap1_72_2_bs0	larieleventmap1_72_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_2	2	larieleventmap1_72_2_ct0	larieleventmap1_72_2_ps0	larieleventmap1_72_2_bs0	larieleventmap1_72_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_2	3	larieleventmap1_72_2_ct0	larieleventmap1_72_2_ps0	larieleventmap1_72_2_bs0	larieleventmap1_72_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_72_2	4	larieleventmap1_72_2_ct0	larieleventmap1_72_2_ps0	larieleventmap1_72_2_bs0	larieleventmap1_72_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	72	arieleventmap1	clearAll	3000	6500	17	9500	8	2825	11	5650	5	3	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_72_0,larieleventmap1_72_1,larieleventmap1_72_2,larieleventmap1_72_2

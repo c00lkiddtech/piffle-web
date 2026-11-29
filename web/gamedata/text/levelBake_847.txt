@@ -1,0 +1,19 @@
+_dbc	l847_0_ct0	0	0	100	100	100	100	0
+_dbp	l847_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l847_0_bs0	square	100	angle	25	plusonepowerup	100	painting	100
+_dlr	l847_0	0	l847_0_ct0	l847_0_ps0	l847_0_bs0	l847_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l847_1_ct0	0	0	100	100	0	0	0
+_dbc	l847_1_ct1	0	0	0	0	100	100	0
+_dbp	l847_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l847_1_bs0	pinata	20	jelly	100
+_dbsv1	l847_1_sec0	pinata	100
+_dlr	l847_1	0	l847_1_ct0	l847_1_ps0	l847_1_bs0	l847_1_sec0	0.00	none	0.70	5	1.00	1.00	1.50	2.00
+_dlr	l847_1	1	l847_1_ct1	l847_1_ps0	l847_1_bs0	l847_1_sec0	0.00	none	0.72	5	1.00	1.00	1.50	2.00
+
+_dbc	l847_2_ct0	0	0	30	85	100	25	0
+_dbp	l847_2_ps0	0	25	100	100	100	30	0
+_dbsv1	l847_2_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l847_2	0	l847_2_ct0	l847_2_ps0	l847_2_bs0	l847_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	847	main	painting	6279	31395	26	94185	8	156975	11	313950	18	3	1	35	16	4|4|10|10|10|painting|0.2|0.2|0.7|0.8000001|3|5|?pinata?jelly?anchor?|3|4|5|20|?boulderRolling?iceRolling?pinata?|	l847_0,l847_1,l847_2,l847_1,l847_0,l847_0,l847_1,l847_2,l847_0,l847_1,l847_1,l847_0,l847_2,l847_0,l847_1,l847_1,l847_2,l847_0,l847_0

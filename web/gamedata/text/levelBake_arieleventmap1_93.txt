@@ -1,0 +1,20 @@
+_dbc	larieleventmap1_93_0_ct0	0	0	0	100	100	100	80
+_dbc	larieleventmap1_93_0_ct1	0	0	0	0	100	0	0
+_dbp	larieleventmap1_93_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_93_0_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	larieleventmap1_93_0_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	larieleventmap1_93_0	0	larieleventmap1_93_0_ct0	larieleventmap1_93_0_ps0	larieleventmap1_93_0_bs0	larieleventmap1_93_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_93_0	1	larieleventmap1_93_0_ct1	larieleventmap1_93_0_ps0	larieleventmap1_93_0_bs1	larieleventmap1_93_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_93_1_sr0	none	ooze	none	none	none	none	none
+_dlr	larieleventmap1_93_1	0	X	X	X	X	0	larieleventmap1_93_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_93_2_ct0	0	0	0	0	0	100	40
+_dbc	larieleventmap1_93_2_ct1	0	0	0	100	0	0	0
+_dbp	larieleventmap1_93_2_ps0	120	120	100	80	100	120	120
+_dbsv1	larieleventmap1_93_2_bs0	squareveryhard	100	squarehard	100
+_dlr	larieleventmap1_93_2	0	larieleventmap1_93_2_ct0	larieleventmap1_93_2_ps0	larieleventmap1_93_2_bs0	larieleventmap1_93_2_sec06	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+_dlr	larieleventmap1_93_2	1	larieleventmap1_93_2_ct1	larieleventmap1_93_2_ps0	larieleventmap1_93_2_bs0	larieleventmap1_93_2_sec07	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+
+_dlv3	93	arieleventmap1	clearAll	1313	6565	18	19695	25	32825	31	65650	6	3	1	8	10	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|8|11|18|?scatter?scatterPiece?ooze?|	larieleventmap1_93_0,larieleventmap1_93_1,larieleventmap1_93_0,larieleventmap1_93_1,larieleventmap1_93_0,larieleventmap1_93_1,larieleventmap1_93_0,larieleventmap1_93_1,larieleventmap1_93_2,larieleventmap1_93_0,larieleventmap1_93_1,larieleventmap1_93_0
+_brec	arieleventmap1_93	superpiffle

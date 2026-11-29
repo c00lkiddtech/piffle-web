@@ -1,0 +1,42 @@
+_dbc	lquestthanksgiving01_5_0_ct0	0	0	0	100	100	100	100
+_dbp	lquestthanksgiving01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_0_bs0	square	100	jelly	100	randomizer	100
+_dbsv1	lquestthanksgiving01_5_0_sec0	pineapple	100
+_dlr	lquestthanksgiving01_5_0	0	lquestthanksgiving01_5_0_ct0	lquestthanksgiving01_5_0_ps0	lquestthanksgiving01_5_0_bs0	lquestthanksgiving01_5_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestthanksgiving01_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_1_bs0	scatter	100
+_dlr	lquestthanksgiving01_5_1	0	lquestthanksgiving01_5_1_ct0	lquestthanksgiving01_5_1_ps0	lquestthanksgiving01_5_1_bs0	lquestthanksgiving01_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_2_ct0	0	0	0	100	100	100	0
+_dbp	lquestthanksgiving01_5_2_ps0	0	0	0	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_2_bs0	polymorph:none	100
+_dbsv1	lquestthanksgiving01_5_2_sec0	angle	40	squarehard	40	bombsquare	10	iceleftright	75	scatter	80	pinata	100
+_dlr	lquestthanksgiving01_5_2	0	lquestthanksgiving01_5_2_ct0	lquestthanksgiving01_5_2_ps0	lquestthanksgiving01_5_2_bs0	lquestthanksgiving01_5_2_sec0	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_3_ct0	0	0	0	0	100	100	100
+_dbp	lquestthanksgiving01_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	lquestthanksgiving01_5_3	0	lquestthanksgiving01_5_3_ct0	lquestthanksgiving01_5_3_ps0	lquestthanksgiving01_5_3_bs0	lquestthanksgiving01_5_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_4_ct0	0	0	0	0	0	100	0
+_dbp	lquestthanksgiving01_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_4_bs0	square	80	squarehard	40
+_dbsv1	lquestthanksgiving01_5_4_sec0	angle	100
+_dlr	lquestthanksgiving01_5_4	0	lquestthanksgiving01_5_4_ct0	lquestthanksgiving01_5_4_ps0	lquestthanksgiving01_5_4_bs0	lquestthanksgiving01_5_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_5_ct0	0	0	45	100	100	35	10
+_dbp	lquestthanksgiving01_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_5_bs0	square	85	angle	75	squarehard	100	squareveryhard	45	polymorph	40
+_dbsv1	lquestthanksgiving01_5_5_sec0	shelled	100
+_dlr	lquestthanksgiving01_5_5	0	lquestthanksgiving01_5_5_ct0	lquestthanksgiving01_5_5_ps0	lquestthanksgiving01_5_5_bs0	lquestthanksgiving01_5_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestthanksgiving01_5_6_ct0	0	0	100	100	100	100	0
+_dbp	lquestthanksgiving01_5_6_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestthanksgiving01_5_6_bs0	square	100	angle	50	knock	50	jelly	100
+_dbsv1	lquestthanksgiving01_5_6_sec0	jelly	100
+_dlr	lquestthanksgiving01_5_6	0	lquestthanksgiving01_5_6_ct0	lquestthanksgiving01_5_6_ps0	lquestthanksgiving01_5_6_bs0	lquestthanksgiving01_5_6_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questthanksgiving01	pineapples	3292	16460	23	49380	8	82300	11	164600	16	3	1	16	40	4|4|10|0|0|none|0.5|0.8000001|0.5|0.8000001|2|4|?|4|6|8|14|?scatter?pineapple?randomizer?|	lquestthanksgiving01_5_0,lquestthanksgiving01_5_1,lquestthanksgiving01_5_2,lquestthanksgiving01_5_0,lquestthanksgiving01_5_3,lquestthanksgiving01_5_4,lquestthanksgiving01_5_2,lquestthanksgiving01_5_3,lquestthanksgiving01_5_0,lquestthanksgiving01_5_0,lquestthanksgiving01_5_0,lquestthanksgiving01_5_2,lquestthanksgiving01_5_5,lquestthanksgiving01_5_6,lquestthanksgiving01_5_0,lquestthanksgiving01_5_2,lquestthanksgiving01_5_3,lquestthanksgiving01_5_0,lquestthanksgiving01_5_2,lquestthanksgiving01_5_4,lquestthanksgiving01_5_3,lquestthanksgiving01_5_0,lquestthanksgiving01_5_1
+_brec	questthanksgiving01_5	superpiffle

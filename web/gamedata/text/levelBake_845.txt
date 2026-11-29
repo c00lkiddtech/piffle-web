@@ -1,0 +1,34 @@
+_dbc	l845_0_ct0	0	0	25	100	100	100	40
+_dbp	l845_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l845_0_bs0	jelly	100	sinkhole	25	randomizer	5
+_dbsv1	l845_0_sec0	ballcrate	100	angle	100	squareveryhard	100	bombsquare	100	iceleftright	100	boulderrolling	100	plusonepowerup	100
+_dlr	l845_0	0	l845_0_ct0	l845_0_ps0	l845_0_bs0	l845_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l845_1_ct0	0	0	50	75	100	70	0
+_dbp	l845_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l845_1_bs0	square	100	hermit	75	angle	100	squareveryhard	65
+_dbsv1	l845_1_sec0	bombsquare	15	bombhorizontal	30	bombvertical	70	knock	5	painting	100
+_dlr	l845_1	0	l845_1_ct0	l845_1_ps0	l845_1_bs0	l845_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l845_2_ct0	0	0	40	100	100	40	0
+_dbp	l845_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l845_2_bs0	square	100	angle	75	hermit	65
+_dbsv1	l845_2_sec0	goldballcrate	100	plusonepowerup	100
+_dlr	l845_2	0	l845_2_ct0	l845_2_ps0	l845_2_bs0	l845_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l845_3_sr0	t:ball_gold	t:ball_gold	none	none	none	none	none
+_dlr	l845_3	0	X	X	X	X	0	l845_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l845_4_ct0	0	0	0	50	100	75	0
+_dbp	l845_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l845_4_bs0	angle	50	squareveryhard	40	jelly	100
+_dbsv1	l845_4_sec0	rotating	100	pinata	100
+_dlr	l845_4	0	l845_4_ct0	l845_4_ps0	l845_4_bs0	l845_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l845_5_ct0	0	0	70	100	100	80	0
+_dbp	l845_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l845_5_bs0	square	95	angle	85	hermit	90
+_dbsv1	l845_5_sec0	goldballcrate	100	square	40
+_dlr	l845_5	0	l845_5_ct0	l845_5_ps0	l845_5_bs0	l845_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	845	main	painting	5304	26520	16	79560	8	132600	11	265200	17	3	1	50	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l845_0,l845_1,l845_2,l845_3,l845_0,l845_4,l845_2,l845_4,l845_5,l845_4,l845_0,l845_2,l845_1,l845_4,l845_1,l845_0

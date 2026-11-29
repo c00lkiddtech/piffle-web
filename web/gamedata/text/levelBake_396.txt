@@ -1,0 +1,13 @@
+_dbc	l396_0_ct0	0	0	0	80	85	70	0
+_dbp	l396_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l396_0_bs0	angle	80	plusonepowerup	65	shelled	95	squareveryhard	100
+_dlr	l396_0	0	l396_0_ct0	l396_0_ps0	l396_0_bs0	l396_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l396_1_ct0	0	0	100	50	100	100	0
+_dbp	l396_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l396_1_bs0	polymorph:none	100	bombsquare	100	polymorph	100
+_dbsv1	l396_1_sec0	square	100	angle	100	bombsquare	100
+_dlr	l396_1	0	l396_1_ct0	l396_1_ps0	l396_1_bs0	l396_1_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	396	main	clearAll	1916	9580	18	28740	8	47900	11	95800	9	3	1	18	20	3|3|10|10|0|none|0.3|0.6|0.5|0.8000001|6|7|?shelled?shelled?rotating?|1|3|5|10|?|	l396_0,l396_1,l396_0,l396_0,l396_1,l396_0,l396_0,l396_0,l396_1,l396_0,l396_1,l396_0,l396_1,l396_0,l396_0,l396_0,l396_1,l396_0
+_hdlv	396

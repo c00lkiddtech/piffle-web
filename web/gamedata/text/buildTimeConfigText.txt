@@ -1,0 +1,10 @@
+bundleVersion	4.606.20560
+buildNumber	20560
+customurlscheme	piffle-support
+showDebugButtons	NO
+enablePlatformCloud	YES
+TenjinKey	8MGUAYAZX2YM1LNWHTKRYNQVZ8WTAFS6
+AppLovinSdkKey	UPMxSiTQ-Dd_QIyHMpM0BncZhtPVEB2ibPd26AS5O45pN15lrSl1DMbwD_QRAS9mtnpzyF3KK88i9DR_fB0uXb
+adProvider	applovin
+sendanalytics	NO
+marketplaceforlinking	iOS

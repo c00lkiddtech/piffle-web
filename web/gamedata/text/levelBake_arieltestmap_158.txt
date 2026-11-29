@@ -1,0 +1,16 @@
+_dbc	larieltestmap_158_0_ct0	0	0	100	100	100	0	0
+_dbp	larieltestmap_158_0_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_158_0_bs0	square	80	squarehard	40	polymorph	100
+_dbsv1	larieltestmap_158_0_sec0	square	100	squarehard	100
+_dlr	larieltestmap_158_0	0	larieltestmap_158_0_ct0	larieltestmap_158_0_ps0	larieltestmap_158_0_bs0	larieltestmap_158_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_158_1_ct0	0	0	100	100	100	100	0
+_dbc	larieltestmap_158_1_ct1	0	0	0	0	100	0	0
+_dbp	larieltestmap_158_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_158_1_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	larieltestmap_158_1_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	larieltestmap_158_1	0	larieltestmap_158_1_ct0	larieltestmap_158_1_ps0	larieltestmap_158_1_bs0	larieltestmap_158_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_158_1	1	larieltestmap_158_1_ct1	larieltestmap_158_1_ps0	larieltestmap_158_1_bs1	larieltestmap_158_1_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	158	arieltestmap	clearAll	1249	6245	16	18735	8	31225	11	62450	12	3	1	15	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_158_0,larieltestmap_158_0,larieltestmap_158_1,larieltestmap_158_0,larieltestmap_158_0,larieltestmap_158_1,larieltestmap_158_0,larieltestmap_158_0,larieltestmap_158_1,larieltestmap_158_0,larieltestmap_158_0,larieltestmap_158_1
+_brec	arieltestmap_158	bouncevision

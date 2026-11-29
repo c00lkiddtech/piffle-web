@@ -1,0 +1,25 @@
+_dbc	l229_0_ct0	0	0	0	100	0	0	0
+_dbp	l229_0_ps0	100	100	100	100	100	0	100
+_dbsv1	l229_0_bs0	square	100
+_dlr	l229_0	0	l229_0_ct0	l229_0_ps0	l229_0_bs0	l229_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l229_1_ct0	0	0	0	100	0	0	0
+_dbp	l229_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l229_1_bs0	square	100
+_dlr	l229_1	0	l229_1_ct0	l229_1_ps0	l229_1_bs0	l229_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l229_2_ct0	0	0	0	100	30	75	65
+_dbc	l229_2_ct1	0	0	0	50	100	80	60
+_dbp	l229_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l229_2_bs0	square	100	angle	25
+_dlr	l229_2	0	l229_2_ct0	l229_2_ps0	l229_2_bs0	l229_2_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l229_2	1	l229_2_ct1	l229_2_ps0	l229_2_bs0	l229_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l229_3_ct0	0	0	0	0	0	100	0
+_dbp	l229_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l229_3_bs0	square	80	squarehard	40
+_dbsv1	l229_3_sec0	angle	100
+_dlr	l229_3	0	l229_3_ct0	l229_3_ps0	l229_3_bs0	l229_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	229	main	clearAll	2062	10310	17	30930	35	51550	43	103100	15	3	1	19	16	3|3|0|10|10|none|0.2|0.2|0.5|0.5|9|10|?boulderRolling?randomizer?rotating?|6|8|10|20|?squareVeryHard?armouredSquareTwoSides?iceLeftRight?|	l229_0,l229_1,l229_2,l229_2,l229_3,l229_0,l229_2,l229_2,l229_2,l229_3,l229_2
+_brec	229	canofballs

@@ -1,0 +1,11 @@
+_dbc	l291_0_ct0	0	0	0	0	100	100	100
+_dbp	l291_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l291_0_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	l291_0	0	l291_0_ct0	l291_0_ps0	l291_0_bs0	l291_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l291_1_ct0	0	0	100	100	0	0	0
+_dbp	l291_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l291_1_bs0	square	100	randomizer	100
+_dlr	l291_1	0	l291_1_ct0	l291_1_ps0	l291_1_bs0	l291_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	291	main	pineapples	644	3220	11	9660	35	16100	43	32200	8	3	1	14	16	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|5|6|10|24|?scatterPiece?boulderRolling?randomizer?|	l291_0,l291_1,l291_0,l291_0,l291_1,l291_0,l291_0,l291_1,l291_0,l291_1,l291_0

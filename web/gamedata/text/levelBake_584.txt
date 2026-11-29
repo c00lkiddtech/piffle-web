@@ -1,0 +1,24 @@
+_dbc	l584_0_ct0	0	0	100	30	0	0	0
+_dbc	l584_0_ct1	0	0	100	0	0	0	0
+_dbp	l584_0_ps0	0	0	100	100	100	0	0
+_dbsv1	l584_0_bs0	rotating	50	jelly	60	sinkhole	100
+_dbsv1	l584_0_bs1	rotating	100	icerolling	100	jelly	100
+_dbsv1	l584_0_bs2	jelly	90	bombvertical	35	iceleftright	60	sinkhole	25
+_dlr	l584_0	0	l584_0_ct0	l584_0_ps0	l584_0_bs0	l584_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l584_0	1	l584_0_ct1	l584_0_ps0	l584_0_bs1	l584_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l584_0	2	l584_0_ct1	l584_0_ps0	l584_0_bs2	l584_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l584_1_ct0	0	0	100	100	0	0	0
+_dbp	l584_1_ps0	0	0	100	100	100	0	0
+_dbsv1	l584_1_bs0	square	100	angle	25	rotating	100	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	15
+_dbsv1	l584_1_bs1	square	100	angle	25	rotating	100	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	15	squarehard	100	squareveryhard	100	angleedge	100	randomizer	100	plusonepowerup	100
+_dbsv1	l584_1_sec0
+_dlr	l584_1	0	l584_1_ct0	l584_1_ps0	l584_1_bs0	l584_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l584_1	1	l584_1_ct0	l584_1_ps0	l584_1_bs1	l584_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l584_2_ct0	0	0	30	85	100	25	0
+_dbp	l584_2_ps0	0	25	100	100	100	30	0
+_dbsv1	l584_2_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l584_2	0	l584_2_ct0	l584_2_ps0	l584_2_bs0	l584_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	584	main	clearAll	1978	9890	24	29670	8	49450	11	98900	13	3	1	24	10	3|3|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|8|5|15|?scatter?iceRolling?boulderRolling?|	l584_0,l584_1,l584_2,l584_0,l584_1,l584_1,l584_0,l584_2,l584_1,l584_0,l584_1,l584_2

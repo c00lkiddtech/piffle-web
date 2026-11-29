@@ -1,0 +1,21 @@
+_dbc	l290_0_ct0	0	0	100	100	100	100	0
+_dbc	l290_0_ct1	0	0	100	100	100	0	0
+_dbc	l290_0_ct2	0	0	100	100	0	0	0
+_dbp	l290_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l290_0_bs0	square	100	angle	25	bombvertical	100	scatter	100
+_dbsv1	l290_0_bs1	square	100	angle	25	randomizer	100	scatter	100
+_dbsv1	l290_0_bs2	square	100	angle	25	randomizer	100	scatter	100	plusonepowerup	100
+_dsr	l290_0_sr0	jelly:pineapple	jelly:boulderrolling	t:ball_standard	randomizer	t:ball_standard	jelly:pineapple	jelly:goldballcrate
+_dsr	l290_0_sr1	jelly:ooze	jelly:pineapple	icerolling	none	none	jelly:pineapple	jelly:ooze
+_dsr	l290_0_sr2	jelly:goldballcrate	jelly:ooze	none	none	t:ball_standard	jelly:armouredsquareoneside	jelly:pineapple
+_dsr	l290_0_sr3	jelly:scatter	jelly:armouredsquareoneside	t:ball_standard	none	icerolling	jelly:pineapple	jelly:ooze
+_dlr	l290_0	0	X	X	X	X	0	l290_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	1	X	X	X	X	0	l290_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	2	X	X	X	X	0	l290_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	3	X	X	X	X	0	l290_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	4	l290_0_ct0	l290_0_ps0	l290_0_bs0	l290_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	5	l290_0_ct1	l290_0_ps0	l290_0_bs1	l290_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l290_0	6	l290_0_ct2	l290_0_ps0	l290_0_bs2	l290_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	290	main	pineapples	7500	11500	14	26500	8	52750	11	105500	13	3	1	15	12	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l290_0,l290_0
+_brec	290	bouncevision,canofballs

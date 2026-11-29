@@ -1,0 +1,6 @@
+_dbc	lquestpigatablock01_2_0_ct0	0	0	100	100	100	100	0
+_dbp	lquestpigatablock01_2_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestpigatablock01_2_0_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100	bombhorizontal	100	bombvertical	100
+_dlr	lquestpigatablock01_2_0	0	lquestpigatablock01_2_0_ct0	lquestpigatablock01_2_0_ps0	lquestpigatablock01_2_0_bs0	lquestpigatablock01_2_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	questpigatablock01	pinatas	509	2545	10	7635	8	12725	11	25450	9	3	1	12	18	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0,lquestpigatablock01_2_0

@@ -1,0 +1,24 @@
+_dsr	l118_0_sr0	armouredsquareoneside:270	icerolling	none	armouredsquareoneside:90	t:ball_standard	armouredsquareoneside:270	none
+_dsr	l118_0_sr1	plusonepowerup	armouredsquareoneside:270	none	icerolling	armouredsquareoneside:270	none	none
+_dsr	l118_0_sr2	t:ball_standard	armouredsquareoneside:270	none	armouredsquareoneside:90	armouredsquareoneside:270	t:ball_standard	none
+_dsr	l118_0_sr3	armouredsquareoneside:270	none	none	icerolling	armouredsquareoneside:90	armouredsquareoneside:270	none
+_dsr	l118_0_sr4	t:ball_standard	armouredsquareoneside:270	t:ball_standard	armouredsquareoneside:90	armouredsquareoneside:270	plusonepowerup	none
+_dlr	l118_0	0	X	X	X	X	0	l118_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_0	1	X	X	X	X	0	l118_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_0	2	X	X	X	X	0	l118_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_0	3	X	X	X	X	0	l118_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_0	4	X	X	X	X	0	l118_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l118_1_sr0	icerolling	armouredsquareoneside:90	armouredsquareoneside:270	icerolling	none	armouredsquareoneside:90	t:ball_standard
+_dsr	l118_1_sr1	none	none	plusonepowerup	armouredsquareoneside:270	none	icerolling	armouredsquareoneside:270
+_dsr	l118_1_sr2	t:ball_standard	none	t:ball_standard	armouredsquareoneside:270	none	armouredsquareoneside:90	armouredsquareoneside:270
+_dsr	l118_1_sr3	none	armouredsquareoneside:90	armouredsquareoneside:270	none	none	icerolling	armouredsquareoneside:90
+_dsr	l118_1_sr4	plusonepowerup	none	t:ball_standard	armouredsquareoneside:270	t:ball_standard	armouredsquareoneside:90	armouredsquareoneside:270
+_dlr	l118_1	0	X	X	X	X	0	l118_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_1	1	X	X	X	X	0	l118_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_1	2	X	X	X	X	0	l118_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_1	3	X	X	X	X	0	l118_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l118_1	4	X	X	X	X	0	l118_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	118	main	clearAll	1200	3650	15	5200	8	25150	11	50300	9	3	1	8	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l118_0,l118_1,l118_0
+_brec	118	bouncevision

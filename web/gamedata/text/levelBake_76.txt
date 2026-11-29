@@ -1,0 +1,4 @@
+_dsr	l76_0_sr0	plusonepowerup	rotating	t:ball_standard	rotating	none	rotating	randomizer
+_dlr	l76_0	0	X	X	X	X	0	l76_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	76	main	clearAll	850	1350	8	2150	22	8400	27	16800	7	3	1	7	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l76_0,l76_0,l76_0,l76_0,l76_0,l76_0,l76_0,l76_0

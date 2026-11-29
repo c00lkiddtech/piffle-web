@@ -1,0 +1,24 @@
+_dbc	l925_0_ct0	0	0	30	100	100	70	0
+_dbp	l925_0_ps0	100	100	100	0	100	100	100
+_dbsv1	l925_0_bs0	angle	25	squareveryhard	100	polymorph	100
+_dbsv1	l925_0_sec0	bombhorizontal	100	iceleftright	100	boulderrolling	100	icerolling	105	pinata	100	anchor	100
+_dlr	l925_0	0	l925_0_ct0	l925_0_ps0	l925_0_bs0	l925_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l925_1_ct0	0	0	10	100	100	60	5
+_dbp	l925_1_ps0	0	80	75	0	100	85	0
+_dbsv1	l925_1_bs0	square	40	angle	50	gem	40	plusonepowerup	10	squarehard	85	squareveryhard	95	randomizer	15	scatter	100
+_dlr	l925_1	0	l925_1_ct0	l925_1_ps0	l925_1_bs0	l925_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l925_2_ct0	0	0	0	0	100	100	0
+_dbp	l925_2_ps0	0	100	100	100	100	100	0
+_dbp	l925_2_ps1	0	100	100	100	100	100	100
+_dbsv1	l925_2_bs0	%sb%	iceleftright	15	armouredsquareoneside	100	squarehard	15	armouredangle	100
+_dbsv1	l925_2_bs1	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	squarehard	15	armouredangle	100
+_dbsv1	l925_2_sec0
+_dlr	l925_2	0	l925_2_ct0	l925_2_ps0	l925_2_bs0	l925_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l925_2	1	l925_2_ct0	l925_2_ps0	l925_2_bs1	l925_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l925_2	2	l925_2_ct0	l925_2_ps1	l925_2_bs1	l925_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l925_2	3	l925_2_ct0	l925_2_ps1	l925_2_bs0	l925_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l925_2	4	l925_2_ct0	l925_2_ps1	l925_2_bs1	l925_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	925	main	gems	10139	50695	33	152085	8	253475	11	506950	20	4	1	50	40	4|4|10|0|10|none|0.5|0.6|0.6|0.7|2|4|?|2|4|5|10|?shelled?boulderRolling?gem?|	l925_0,l925_1,l925_1,l925_1,l925_1,l925_2,l925_1,l925_0,l925_0,l925_1,l925_1,l925_2,l925_1,l925_1,l925_0,l925_1,l925_2,l925_0,l925_0,l925_1,l925_1

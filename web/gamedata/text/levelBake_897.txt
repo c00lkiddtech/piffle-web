@@ -1,0 +1,20 @@
+_dbc	l897_0_ct0	0	0	0	100	100	100	80
+_dbc	l897_0_ct1	0	0	0	0	100	0	0
+_dbp	l897_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l897_0_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	l897_0_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	l897_0	0	l897_0_ct0	l897_0_ps0	l897_0_bs0	l897_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l897_0	1	l897_0_ct1	l897_0_ps0	l897_0_bs1	l897_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l897_1_ct0	0	0	100	100	100	100	0
+_dbp	l897_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l897_1_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	l897_1	0	l897_1_ct0	l897_1_ps0	l897_1_bs0	l897_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l897_2_ct0	0	0	0	100	100	100	100
+_dbp	l897_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l897_2_bs0	iceleftright	100
+_dlr	l897_2	0	l897_2_ct0	l897_2_ps0	l897_2_bs0	l897_2_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dlv3	897	main	clearAll	2220	11100	17	33300	16	55500	20	111000	13	3	1	27	10	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|2|5|5|25|?scatter?squareVeryHard?boulderRolling?|	l897_0,l897_1,l897_2,l897_0,l897_1,l897_2,l897_0,l897_2,l897_0,l897_2,l897_1,l897_0
+_brec	897	canofballs

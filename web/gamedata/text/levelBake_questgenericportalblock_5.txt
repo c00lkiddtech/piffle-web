@@ -1,0 +1,35 @@
+_dbc	lquestgenericportalblock_5_0_ct0	0	0	100	100	100	0	0
+_dbp	lquestgenericportalblock_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_5_0_bs0	square	100	angle	25	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	hermit	100
+_dbsv1	lquestgenericportalblock_5_0_sec0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100
+_dlr	lquestgenericportalblock_5_0	0	lquestgenericportalblock_5_0_ct0	lquestgenericportalblock_5_0_ps0	lquestgenericportalblock_5_0_bs0	lquestgenericportalblock_5_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_5_1_ct0	0	0	0	100	100	100	100
+_dbp	lquestgenericportalblock_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_5_1_bs0	square	100	angle	25	bombsquare	100	iceleftright	100	pinata	100
+_dlr	lquestgenericportalblock_5_1	0	lquestgenericportalblock_5_1_ct0	lquestgenericportalblock_5_1_ps0	lquestgenericportalblock_5_1_bs0	lquestgenericportalblock_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_5_2_ct0	0	0	0	0	100	100	0
+_dbp	lquestgenericportalblock_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_5_2_bs0	angle	10	plusonepowerup	100
+_dlr	lquestgenericportalblock_5_2	0	lquestgenericportalblock_5_2_ct0	lquestgenericportalblock_5_2_ps0	lquestgenericportalblock_5_2_bs0	lquestgenericportalblock_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_5_3_ct0	0	0	0	50	100	80	60
+_dbp	lquestgenericportalblock_5_3_ps0	0	100	100	100	100	100	0
+_dbsv1	lquestgenericportalblock_5_3_bs0	scatter	100	plusonepowerup	100
+_dlr	lquestgenericportalblock_5_3	0	lquestgenericportalblock_5_3_ct0	lquestgenericportalblock_5_3_ps0	lquestgenericportalblock_5_3_bs0	lquestgenericportalblock_5_3_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_5_4_ct0	0	0	35	100	100	45	0
+_dbp	lquestgenericportalblock_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_5_4_bs0	square	100	angle	70	hermit	100
+_dbsv1	lquestgenericportalblock_5_4_sec0	pinata	100
+_dlr	lquestgenericportalblock_5_4	0	lquestgenericportalblock_5_4_ct0	lquestgenericportalblock_5_4_ps0	lquestgenericportalblock_5_4_bs0	lquestgenericportalblock_5_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_5_5_ct0	0	0	0	0	0	100	0
+_dbp	lquestgenericportalblock_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_5_5_bs0	square	80	squarehard	40
+_dbsv1	lquestgenericportalblock_5_5_sec0	angle	100
+_dlr	lquestgenericportalblock_5_5	0	lquestgenericportalblock_5_5_ct0	lquestgenericportalblock_5_5_ps0	lquestgenericportalblock_5_5_bs0	lquestgenericportalblock_5_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericportalblock	pinatas	15000	45000	25	80500	8	75775	11	151550	12	3	1	20	53	4|4|0|10|10|none|0.2|0.2|0.5|0.5|2|4|?pinata?randomizer?scatterPiece?|4|6|10|20|?pinata?iceRolling?shelled?|	lquestgenericportalblock_5_0,lquestgenericportalblock_5_1,lquestgenericportalblock_5_0,lquestgenericportalblock_5_2,lquestgenericportalblock_5_1,lquestgenericportalblock_5_0,lquestgenericportalblock_5_3,lquestgenericportalblock_5_0,lquestgenericportalblock_5_2,lquestgenericportalblock_5_4,lquestgenericportalblock_5_2,lquestgenericportalblock_5_5,lquestgenericportalblock_5_0,lquestgenericportalblock_5_5,lquestgenericportalblock_5_1,lquestgenericportalblock_5_4,lquestgenericportalblock_5_0,lquestgenericportalblock_5_3,lquestgenericportalblock_5_4,lquestgenericportalblock_5_2,lquestgenericportalblock_5_5,lquestgenericportalblock_5_3,lquestgenericportalblock_5_2,lquestgenericportalblock_5_4,lquestgenericportalblock_5_4
+_hdlv	5

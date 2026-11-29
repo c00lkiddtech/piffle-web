@@ -1,0 +1,8 @@
+_dbc	l113_0_ct0	0	0	100	100	100	100	0
+_dbp	l113_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l113_0_bs0	square	100	armouredsquareoneside	100
+_dlr	l113_0	0	l113_0_ct0	l113_0_ps0	l113_0_bs0	l113_0_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	113	main	clearAll	2500	5500	14	7000	35	23375	43	46750	13	3	1	9	13	5|5|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|3|3|5|17|?armouredSquareOneSide?bombSquare?squareVeryHard?|	l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0,l113_0
+_hdlv	113
+_brec	113	superpiffle

@@ -1,0 +1,30 @@
+_dbc	larieleventmap1_99_0_ct0	0	0	100	100	100	100	0
+_dbp	larieleventmap1_99_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_99_0_bs0	iceleftright	100	plusonepowerup	100
+_dlr	larieleventmap1_99_0	0	larieleventmap1_99_0_ct0	larieleventmap1_99_0_ps0	larieleventmap1_99_0_bs0	larieleventmap1_99_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_99_1_ct0	0	0	0	0	100	100	100
+_dbp	larieleventmap1_99_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_99_1_bs0	angle	100	pinata	100
+_dlr	larieleventmap1_99_1	0	larieleventmap1_99_1_ct0	larieleventmap1_99_1_ps0	larieleventmap1_99_1_bs0	larieleventmap1_99_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_99_2_ct0	0	0	100	100	0	0	0
+_dbp	larieleventmap1_99_2_ps0	0	0	0	0	100	100	100
+_dbsv1	larieleventmap1_99_2_bs0	square	100	bombsquare	100
+_dlr	larieleventmap1_99_2	0	larieleventmap1_99_2_ct0	larieleventmap1_99_2_ps0	larieleventmap1_99_2_bs0	larieleventmap1_99_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_99_3_ct0	0	0	0	100	100	100	80
+_dbp	larieleventmap1_99_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_99_3_bs0	angle	25	squarehard	100
+_dlr	larieleventmap1_99_3	0	larieleventmap1_99_3_ct0	larieleventmap1_99_3_ps0	larieleventmap1_99_3_bs0	larieleventmap1_99_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_99_4_ct0	0	0	0	0	0	100	100
+_dbc	larieleventmap1_99_4_ct1	0	0	0	0	100	100	100
+_dbp	larieleventmap1_99_4_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_99_4_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	larieleventmap1_99_4_bs1	angle	25	iceleftright	100
+_dlr	larieleventmap1_99_4	0	larieleventmap1_99_4_ct0	larieleventmap1_99_4_ps0	larieleventmap1_99_4_bs0	larieleventmap1_99_4_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_99_4	1	larieleventmap1_99_4_ct1	larieleventmap1_99_4_ps0	larieleventmap1_99_4_bs1	larieleventmap1_99_4_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	99	arieleventmap1	clearAll	2875	14375	22	43125	8	71875	11	143750	9	3	1	15	10	4|4|10|0|30|none|0.2|0.2|0.5|0.5|2|4|?|3|4|8|15|?scatter?pinata?rotating?|	larieleventmap1_99_0,larieleventmap1_99_1,larieleventmap1_99_1,larieleventmap1_99_0,larieleventmap1_99_2,larieleventmap1_99_3,larieleventmap1_99_3,larieleventmap1_99_2,larieleventmap1_99_4,larieleventmap1_99_3,larieleventmap1_99_4,larieleventmap1_99_2,larieleventmap1_99_0,larieleventmap1_99_1,larieleventmap1_99_0,larieleventmap1_99_2,larieleventmap1_99_3,larieleventmap1_99_1,larieleventmap1_99_4
+_brec	arieleventmap1_99	superpiffle

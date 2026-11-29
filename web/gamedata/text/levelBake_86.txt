@@ -1,0 +1,11 @@
+_dbc	l86_0_ct0	0	0	100	100	40	0	0
+_dbp	l86_0_ps0	100	100	100	100	0	0	0
+_dbsv1	l86_0_bs0	square	100	angle	25	rotating	100	scatter	100	ballcrate	15
+_dlr	l86_0	0	l86_0_ct0	l86_0_ps0	l86_0_bs0	l86_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l86_1_ct0	0	0	100	100	100	100	100
+_dbp	l86_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l86_1_bs0	rotating	100	iceleftright	100	boulderrolling	100	randomizer	100	ballcrate	15
+_dlr	l86_1	0	l86_1_ct0	l86_1_ps0	l86_1_bs0	l86_1_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	86	main	clearAll	2100	5500	18	8120	35	12400	43	24800	8	3	1	7	18	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l86_0,l86_1,l86_0,l86_0,l86_1,l86_0,l86_0,l86_0,l86_1,l86_0,l86_1,l86_0,l86_0,l86_1,l86_0,l86_0,l86_0,l86_1,l86_0

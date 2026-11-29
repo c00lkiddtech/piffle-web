@@ -1,0 +1,12 @@
+_dbc	l465_0_ct0	0	0	50	75	100	70	0
+_dbp	l465_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l465_0_bs0	square	100	hermit	100
+_dbsv1	l465_0_sec0	bombsquare	100	bombhorizontal	100	bombvertical	100
+_dlr	l465_0	0	l465_0_ct0	l465_0_ps0	l465_0_bs0	l465_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l465_1_ct0	0	0	100	100	100	0	0
+_dbp	l465_1_ps0	0	0	100	100	100	0	0
+_dbsv1	l465_1_bs0	squarehard	100	bombvertical	15	randomizer	100	scatter	100	rotating	100
+_dlr	l465_1	0	l465_1_ct0	l465_1_ps0	l465_1_bs0	l465_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	465	main	pineapples	1392	6960	16	20880	8	34800	11	69600	10	3	1	15	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l465_0,l465_1,l465_1,l465_0,l465_1,l465_1,l465_0,l465_1,l465_1,l465_0,l465_1,l465_1,l465_0,l465_1,l465_0,l465_1

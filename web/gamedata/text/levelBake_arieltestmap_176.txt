@@ -1,0 +1,17 @@
+_dsr	larieltestmap_176_0_sr0	none	sand	none	sand	none	sand	none
+_dsr	larieltestmap_176_0_sr1	sand	none	boulderrolling	none	boulderrolling	none	sand
+_dsr	larieltestmap_176_0_sr2	none	blobgreen	blobgreen	none	boulderrolling	blobgreen	none
+_dsr	larieltestmap_176_0_sr3	boulderrolling	blobgreen	none	blobgreen	boulderrolling	blobgreen	boulderrolling
+_dsr	larieltestmap_176_0_sr4	none	none	none	none	blobgreen	none	none
+_dlr	larieltestmap_176_0	0	X	X	X	X	0	larieltestmap_176_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_176_0	1	X	X	X	X	0	larieltestmap_176_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_176_0	2	X	X	X	X	0	larieltestmap_176_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_176_0	3	X	X	X	X	0	larieltestmap_176_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_176_0	4	X	X	X	X	0	larieltestmap_176_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_176_1_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_176_1_ps0	100	100	100	100	100	0	100
+_dbsv1	larieltestmap_176_1_bs0	square	100
+_dlr	larieltestmap_176_1	0	larieltestmap_176_1_ct0	larieltestmap_176_1_ps0	larieltestmap_176_1_bs0	larieltestmap_176_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	176	arieltestmap	clearAll	512	2560	13	7680	8	12800	11	25600	7	1	1	8	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_176_0,larieltestmap_176_1,larieltestmap_176_1,larieltestmap_176_1,larieltestmap_176_0

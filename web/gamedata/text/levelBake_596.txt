@@ -1,0 +1,7 @@
+_dbc	l596_0_ct0	0	0	0	100	100	100	0
+_dbp	l596_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l596_0_bs0	square	100	angle	25	bombsquare	100	randomizer	100	scatter	100	polymorph	100	jelly	100
+_dlr	l596_0	0	l596_0_ct0	l596_0_ps0	l596_0_bs0	l596_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	596	main	clearAll	2089	10445	20	31335	35	52225	43	104450	10	3	1	19	16	3|3|10|0|10|none|0.4|0.6|0.5|0.9000001|2|4|?|4|6|10|16|?scatter?sinkHole?rotating?|	l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0,l596_0
+_brec	596	canofballs

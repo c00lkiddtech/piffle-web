@@ -1,0 +1,10 @@
+_dsr	larieleventmap1_133_0_sr0	ooze	none	armouredsquaretwosides:0	armouredsquareoneside:180	armouredangle:0	none	ooze
+_dsr	larieleventmap1_133_0_sr1	ooze	none	armouredsquaretwosides:90	knock:ooze	armouredsquareoneside:90	none	ooze
+_dsr	larieleventmap1_133_0_sr2	ooze	ooze	armouredsquaretwosides:0	armouredsquaretwosides:90	armouredsquareoneside:270	ooze	ooze
+_dsr	larieleventmap1_133_0_sr3	ooze	ooze	ooze	ooze	ooze	ooze	ooze
+_dlr	larieleventmap1_133_0	0	X	X	X	X	0	larieleventmap1_133_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_133_0	1	X	X	X	X	0	larieleventmap1_133_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_133_0	2	X	X	X	X	0	larieleventmap1_133_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_133_0	3	X	X	X	X	0	larieleventmap1_133_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	133	arieleventmap1	clearAll	45	225	4	675	8	1125	11	2250	1	1	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_133_0

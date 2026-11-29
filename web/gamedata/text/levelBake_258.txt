@@ -1,0 +1,14 @@
+_dbc	l258_0_ct0	0	0	100	100	100	100	0
+_dbp	l258_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l258_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l258_0	0	l258_0_ct0	l258_0_ps0	l258_0_bs0	l258_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l258_1_ct0	0	0	0	0	0	100	100
+_dbp	l258_1_ps0	20	100	100	100	100	100	15
+_dbsv1	l258_1_bs0	square	100	angle	25	squareveryhard	100	armouredsquaretwosides	100	armouredangle	100	jelly	100
+_dbsv1	l258_1_sec0	square	100	angle	100	randomizer	100	armouredsquareoneside	100	armouredsquaretwosides	100
+_dlr	l258_1	0	l258_1_ct0	l258_1_ps0	l258_1_bs0	l258_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	258	main	pineapples	4500	7500	14	21500	35	34950	43	69900	12	3	1	14	20	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|5|10|20|?angle?rotating?iceLeftRight?|	l258_0,l258_0,l258_1,l258_0,l258_0,l258_0,l258_1,l258_0,l258_0,l258_1,l258_0,l258_0,l258_0,l258_1
+_hdlv	258
+_brec	258	canofballs

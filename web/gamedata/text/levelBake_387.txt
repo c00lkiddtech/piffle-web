@@ -1,0 +1,12 @@
+_dbc	l387_0_ct0	0	100	100	100	100	0	0
+_dbc	l387_0_ct1	0	0	0	100	0	0	0
+_dbp	l387_0_ps0	100	100	100	100	45	0	0
+_dbp	l387_0_ps1	100	100	100	100	0	0	0
+_dbsv1	l387_0_bs0	square	100	angle	100	rotating	100	squareveryhard	100	boulderrolling	100	pinata	100	polymorph:none	100	jelly	100
+_dbsv1	l387_0_bs1	square	100	angle	100	rotating	100	squareveryhard	100	bombsquare	100	pinata	100	jelly	100
+_dlr	l387_0	0	l387_0_ct0	l387_0_ps0	l387_0_bs0	l387_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l387_0	1	l387_0_ct1	l387_0_ps1	l387_0_bs1	l387_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l387_0	2	l387_0_ct1	l387_0_ps1	l387_0_bs1	l387_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	387	main	clearAll	2189	10945	21	32835	35	54725	43	109450	11	3	1	18	30	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|5|8|5|10|?pinata?iceLeftRight?randomizer?|	l387_0,l387_0,l387_0,l387_0,l387_0,l387_0,l387_0
+_brec	387	bouncevision

@@ -1,0 +1,34 @@
+_dbc	l675_0_ct0	0	0	0	100	100	100	100
+_dbp	l675_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_0_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	l675_0	0	l675_0_ct0	l675_0_ps0	l675_0_bs0	l675_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l675_1_ct0	0	0	100	100	100	100	0
+_dbp	l675_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_1_bs0	square	100	angle	25	anchor	100
+_dlr	l675_1	0	l675_1_ct0	l675_1_ps0	l675_1_bs0	l675_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l675_2_ct0	0	0	0	100	100	50	0
+_dbp	l675_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_2_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l675_2	0	l675_2_ct0	l675_2_ps0	l675_2_bs0	l675_2_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l675_3_ct0	0	0	0	0	100	5	100
+_dbp	l675_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_3_bs0	square	100	jelly	100	armouredsquaretwosides	100	armouredangle	100
+_dlr	l675_3	0	l675_3_ct0	l675_3_ps0	l675_3_bs0	l675_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l675_4_ct0	0	0	25	100	100	100	40
+_dbp	l675_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_4_bs0	jelly	100	sinkhole	40
+_dbsv1	l675_4_sec0	ballcrate	100	angle	100	squareveryhard	100	bombsquare	100	iceleftright	100	boulderrolling	100	plusonepowerup	100
+_dlr	l675_4	0	l675_4_ct0	l675_4_ps0	l675_4_bs0	l675_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l675_5_ct0	0	0	65	100	100	100	0
+_dbp	l675_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l675_5_bs0	square	100	angle	80	iceleftright	100	scatter	100	sinkhole	70	hermit	50
+_dbsv1	l675_5_sec0	ballcrate	100	goldballcrate	40	plusonepowerup	80
+_dlr	l675_5	0	l675_5_ct0	l675_5_ps0	l675_5_bs0	l675_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	675	main	pinatas	45000	110000	30	235000	8	125400	11	250800	11	3	1	23	60	4|4|0|10|30|none|0.2|0.2|0.5|0.5|4|6|?pinata?anchor?pinata?|5|6|15|20|?anchor?pinata?pinata?|	l675_0,l675_1,l675_2,l675_0,l675_1,l675_3,l675_0,l675_2,l675_4,l675_1,l675_0,l675_3,l675_0,l675_2,l675_1,l675_3,l675_5,l675_0,l675_1,l675_3,l675_0,l675_4,l675_1,l675_2,l675_1,l675_0,l675_1,l675_3,l675_0,l675_4
+_brec	675	canofballs

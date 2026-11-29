@@ -1,0 +1,11 @@
+_dbc	lquestgenericpigatablock_1_0_ct0	0	0	100	100	100	100	0
+_dbp	lquestgenericpigatablock_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericpigatablock_1_0_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100	bombhorizontal	100	bombvertical	100
+_dlr	lquestgenericpigatablock_1_0	0	lquestgenericpigatablock_1_0_ct0	lquestgenericpigatablock_1_0_ps0	lquestgenericpigatablock_1_0_bs0	lquestgenericpigatablock_1_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericpigatablock_1_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestgenericpigatablock_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericpigatablock_1_1_bs0	square	100	randomizer	100	pinata	100
+_dlr	lquestgenericpigatablock_1_1	0	lquestgenericpigatablock_1_1_ct0	lquestgenericpigatablock_1_1_ps0	lquestgenericpigatablock_1_1_bs0	lquestgenericpigatablock_1_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericpigatablock	pinatas	574	2870	14	8610	8	14350	11	28700	6	3	1	5	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_1,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_1,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_0,lquestgenericpigatablock_1_1,lquestgenericpigatablock_1_0

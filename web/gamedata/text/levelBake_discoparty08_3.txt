@@ -1,0 +1,38 @@
+_dbc	ldiscoparty08_3_0_ct0	0	0	0	0	65	100	100
+_dbp	ldiscoparty08_3_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_0_bs0	square	100	randomizer	100	pinata	100	squarehard	100	squareveryhard	100
+_dlr	ldiscoparty08_3_0	0	ldiscoparty08_3_0_ct0	ldiscoparty08_3_0_ps0	ldiscoparty08_3_0_bs0	ldiscoparty08_3_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_1_ct0	0	0	0	100	100	100	0
+_dbp	ldiscoparty08_3_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	ldiscoparty08_3_1	0	ldiscoparty08_3_1_ct0	ldiscoparty08_3_1_ps0	ldiscoparty08_3_1_bs0	ldiscoparty08_3_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ldiscoparty08_3_1	1	ldiscoparty08_3_1_ct0	ldiscoparty08_3_1_ps0	ldiscoparty08_3_1_bs0	ldiscoparty08_3_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ldiscoparty08_3_1	2	ldiscoparty08_3_1_ct0	ldiscoparty08_3_1_ps0	ldiscoparty08_3_1_bs0	ldiscoparty08_3_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_2_ct0	0	0	0	0	100	100	100
+_dbp	ldiscoparty08_3_2_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_2_bs0	scatter	100
+_dlr	ldiscoparty08_3_2	0	ldiscoparty08_3_2_ct0	ldiscoparty08_3_2_ps0	ldiscoparty08_3_2_bs0	ldiscoparty08_3_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_3_ct0	0	0	0	70	100	100	0
+_dbp	ldiscoparty08_3_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_3_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	ldiscoparty08_3_3	0	ldiscoparty08_3_3_ct0	ldiscoparty08_3_3_ps0	ldiscoparty08_3_3_bs0	ldiscoparty08_3_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_4_ct0	0	0	0	0	100	100	100
+_dbp	ldiscoparty08_3_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_4_bs0	angle	100	pinata	100
+_dlr	ldiscoparty08_3_4	0	ldiscoparty08_3_4_ct0	ldiscoparty08_3_4_ps0	ldiscoparty08_3_4_bs0	ldiscoparty08_3_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_5_ct0	0	0	100	100	100	0	0
+_dbp	ldiscoparty08_3_5_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_5_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	ldiscoparty08_3_5	0	ldiscoparty08_3_5_ct0	ldiscoparty08_3_5_ps0	ldiscoparty08_3_5_bs0	ldiscoparty08_3_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_3_6_ct0	0	0	100	100	25	0	0
+_dbp	ldiscoparty08_3_6_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_3_6_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100	goldballcrate	15
+_dlr	ldiscoparty08_3_6	0	ldiscoparty08_3_6_ct0	ldiscoparty08_3_6_ps0	ldiscoparty08_3_6_bs0	ldiscoparty08_3_6_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	3	discoparty08	pinatas	12000	25000	33	30000	8	2825	11	5650	8	3	1	12	48	4|4|10|0|10|pinata|0.4|0.6|0.7|0.8000001|4|4|?rotating?pinata?iceLeftRight?|5|6|11|19|?pinata?scatter?iceLeftRight?|	ldiscoparty08_3_0,ldiscoparty08_3_1,ldiscoparty08_3_0,ldiscoparty08_3_2,ldiscoparty08_3_3,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_4,ldiscoparty08_3_0,ldiscoparty08_3_2,ldiscoparty08_3_1,ldiscoparty08_3_4,ldiscoparty08_3_4,ldiscoparty08_3_0,ldiscoparty08_3_2,ldiscoparty08_3_5,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_6,ldiscoparty08_3_0,ldiscoparty08_3_2,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0,ldiscoparty08_3_0

@@ -1,0 +1,29 @@
+_dbc	l435_0_ct0	0	0	100	100	0	0	0
+_dbc	l435_0_ct1	0	0	0	100	100	100	0
+_dbc	l435_0_ct2	0	0	0	50	100	80	0
+_dbp	l435_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l435_0_bs0	square	100	ooze	100	polymorph:none	100	plusonepowerup	100
+_dbsv1	l435_0_bs1	square	100	ooze	100	polymorph:none	100	angle	100	squarehard	100	squareveryhard	100
+_dbsv1	l435_0_bs2	square	100	angle	25	ooze	100
+_dlr	l435_0	0	l435_0_ct0	l435_0_ps0	l435_0_bs0	l435_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l435_0	1	l435_0_ct1	l435_0_ps0	l435_0_bs1	l435_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l435_0	2	l435_0_ct2	l435_0_ps0	l435_0_bs2	l435_0_sec08	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l435_1_ct0	0	0	5	100	100	100	10
+_dbp	l435_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l435_1_bs0	square	20	angle	25	squarehard	100	squareveryhard	100	polymorph	45
+_dbsv1	l435_1_sec0	shelled	100
+_dlr	l435_1	0	l435_1_ct0	l435_1_ps0	l435_1_bs0	l435_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l435_2_ct0	0	0	30	100	100	50	0
+_dbp	l435_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l435_2_bs0	shelled	100
+_dbsv1	l435_2_bs1	shelled	100	polymorph	100
+_dbsv1	l435_2_sec0	bombsquare	100	ballcrate	100
+_dbsv1	l435_2_sec1	square	100	angle	100	bombsquare	100
+_dlr	l435_2	0	l435_2_ct0	l435_2_ps0	l435_2_bs0	l435_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l435_2	1	l435_2_ct0	l435_2_ps0	l435_2_bs1	l435_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l435_2	2	l435_2_ct0	l435_2_ps0	l435_2_bs0	l435_2_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	435	main	clearAll	1388	6940	15	20820	8	34700	11	69400	13	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l435_0,l435_1,l435_1,l435_2,l435_1,l435_0,l435_2
+_brec	435	superpiffle

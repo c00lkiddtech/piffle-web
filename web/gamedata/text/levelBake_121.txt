@@ -1,0 +1,43 @@
+_dsr	l121_0_sr0	none	boulderrolling	none	boulderrolling	none	boulderrolling	none
+_dsr	l121_0_sr1	t:ball_standard	none	bombhorizontal	randomizer	boulderrolling	none	boulderrolling
+_dsr	l121_0_sr2	boulderrolling	bombhorizontal	randomizer	randomizer	boulderrolling	none	t:ball_standard
+_dsr	l121_0_sr3	none	boulderrolling	randomizer	bombhorizontal	bombvertical	none	boulderrolling
+_dsr	l121_0_sr4	none	boulderrolling	randomizer	randomizer	randomizer	bombsquare	boulderrolling
+_dsr	l121_0_sr5	boulderrolling	boulderrolling	bombvertical	boulderrolling	randomizer	bombhorizontal	boulderrolling
+_dsr	l121_0_sr6	none	boulderrolling	none	boulderrolling	randomizer	boulderrolling	t:ball_standard
+_dsr	l121_0_sr7	boulderrolling	none	boulderrolling	randomizer	randomizer	boulderrolling	t:ball_standard
+_dsr	l121_0_sr8	boulderrolling	t:ball_standard	boulderrolling	randomizer	bombhorizontal	boulderrolling	t:ball_standard
+_dlr	l121_0	0	X	X	X	X	0	l121_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	1	X	X	X	X	0	l121_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	2	X	X	X	X	0	l121_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	3	X	X	X	X	0	l121_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	4	X	X	X	X	0	l121_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	5	X	X	X	X	0	l121_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	6	X	X	X	X	0	l121_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	7	X	X	X	X	0	l121_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_0	8	X	X	X	X	0	l121_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l121_1_sr0	none	none	none	none	boulderrolling	none	boulderrolling
+_dsr	l121_1_sr1	none	none	boulderrolling	boulderrolling	boulderrolling	none	boulderrolling
+_dsr	l121_1_sr2	none	none	boulderrolling	none	none	none	boulderrolling
+_dsr	l121_1_sr3	none	square	boulderrolling	none	boulderrolling	boulderrolling	boulderrolling
+_dsr	l121_1_sr4	square	boulderrolling	none	none	boulderrolling	boulderrolling	none
+_dsr	l121_1_sr5	boulderrolling	none	none	boulderrolling	boulderrolling	none	none
+_dsr	l121_1_sr6	boulderrolling	boulderrolling	none	boulderrolling	boulderrolling	boulderrolling	none
+_dsr	l121_1_sr7	none	boulderrolling	none	boulderrolling	bombsquare	square	none
+_dsr	l121_1_sr8	boulderrolling	boulderrolling	boulderrolling	none	none	boulderrolling	none
+_dlr	l121_1	0	X	X	X	X	0	l121_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	1	X	X	X	X	0	l121_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	2	X	X	X	X	0	l121_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	3	X	X	X	X	0	l121_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	4	X	X	X	X	0	l121_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	5	X	X	X	X	0	l121_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	6	X	X	X	X	0	l121_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	7	X	X	X	X	0	l121_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	8	X	X	X	X	0	l121_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	9	X	X	X	X	0	l121_1_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	10	X	X	X	X	0	l121_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l121_1	11	X	X	X	X	0	l121_1_sr8	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	121	main	clearAll	3500	13500	18	18500	35	32650	43	65300	10	3	1	10	20	3|3|100|0|0|bombHorizontal|0.2|0.6|0.5|0.8000001|2|4|?|1|3|5|10|?|	l121_0,l121_0,l121_1
+_brec	121	canofballs

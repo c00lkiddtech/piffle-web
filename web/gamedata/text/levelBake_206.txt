@@ -1,0 +1,21 @@
+_dbc	l206_0_ct0	0	0	0	100	100	50	0
+_dbp	l206_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l206_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l206_0	0	l206_0_ct0	l206_0_ps0	l206_0_bs0	l206_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l206_1_ct0	0	0	100	100	100	100	0
+_dbc	l206_1_ct1	0	0	0	0	100	100	100
+_dbp	l206_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l206_1_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	l206_1_bs1	angle	25	iceleftright	100
+_dlr	l206_1	0	l206_1_ct0	l206_1_ps0	l206_1_bs0	l206_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l206_1	1	l206_1_ct1	l206_1_ps0	l206_1_bs1	l206_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l206_2_ct0	0	0	100	100	45	0	0
+_dbp	l206_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l206_2_bs0	square	60	iceleftright	100
+_dlr	l206_2	0	l206_2_ct0	l206_2_ps0	l206_2_bs0	l206_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	206	main	clearAll	3500	9000	16	14000	13	27850	16	55700	15	3	1	14	10	4|4|0|0|20|none|0.2|0.2|0.5|0.5|2|4|?|5|7|5|10|?squareVeryHard?rotating?randomizer?|	l206_0,l206_1,l206_0,l206_0,l206_1,l206_0,l206_0,l206_1,l206_0,l206_2,l206_0,l206_1
+_hdlv	206
+_brec	206	canofballs

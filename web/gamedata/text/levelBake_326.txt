@@ -1,0 +1,23 @@
+_dsr	l326_0_sr0	plusonepowerup	boulderrolling	none	t:ball_standard	none	boulderrolling	plusonepowerup
+_dsr	l326_0_sr1	jelly:armouredsquareoneside	armouredsquareoneside:90	jelly:icerolling	plusonepowerup	scatter	iceleftright	scatter
+_dsr	l326_0_sr2	armouredsquareoneside:0	pinata	armouredsquareoneside:90	t:ball_standard	iceleftright	knock:pinata	iceleftright
+_dsr	l326_0_sr3	jelly:boulderrolling	armouredsquareoneside:90	jelly:squareveryhard	plusonepowerup	scatter	plusonepowerup	scatter
+_dsr	l326_0_sr4	t:ball_standard	boulderrolling	none	none	none	boulderrolling	t:ball_standard
+_dlr	l326_0	0	X	X	X	X	0	l326_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_0	1	X	X	X	X	0	l326_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_0	2	X	X	X	X	0	l326_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_0	3	X	X	X	X	0	l326_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_0	4	X	X	X	X	0	l326_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l326_1_sr0	plusonepowerup	boulderrolling	none	t:ball_standard	none	boulderrolling	plusonepowerup
+_dsr	l326_1_sr1	scatter	armouredsquaretwosides:90	scatter	plusonepowerup	squareveryhard	armouredsquaretwosides:0	squareveryhard
+_dsr	l326_1_sr2	armouredsquareoneside:0	knock:pinata	armouredsquareoneside:90	t:ball_standard	armouredsquaretwosides:90	pinata	armouredsquaretwosides:0
+_dsr	l326_1_sr3	scatter	plusonepowerup	scatter	plusonepowerup	squareveryhard	armouredsquaretwosides:0	squareveryhard
+_dsr	l326_1_sr4	t:ball_standard	boulderrolling	none	none	plusonepowerup	boulderrolling	t:ball_standard
+_dlr	l326_1	0	X	X	X	X	0	l326_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_1	1	X	X	X	X	0	l326_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_1	2	X	X	X	X	0	l326_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_1	3	X	X	X	X	0	l326_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l326_1	4	X	X	X	X	0	l326_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	326	main	pinatas	824	4120	10	12360	8	20600	11	41200	9	3	1	7	2	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l326_0,l326_1

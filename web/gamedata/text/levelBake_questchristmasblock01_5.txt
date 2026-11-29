@@ -1,0 +1,42 @@
+_dbc	lquestchristmasblock01_5_0_ct0	0	0	100	100	100	100	0
+_dbp	lquestchristmasblock01_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_0_bs0	iceleftright	100	plusonepowerup	100
+_dlr	lquestchristmasblock01_5_0	0	lquestchristmasblock01_5_0_ct0	lquestchristmasblock01_5_0_ps0	lquestchristmasblock01_5_0_bs0	lquestchristmasblock01_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_1_ct0	0	0	0	0	100	100	100
+_dbp	lquestchristmasblock01_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_1_bs0	angle	100	pinata	100
+_dlr	lquestchristmasblock01_5_1	0	lquestchristmasblock01_5_1_ct0	lquestchristmasblock01_5_1_ps0	lquestchristmasblock01_5_1_bs0	lquestchristmasblock01_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_2_ct0	0	0	0	100	100	75	55
+_dbp	lquestchristmasblock01_5_2_ps0	5	100	100	100	100	100	0
+_dbsv1	lquestchristmasblock01_5_2_bs0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	polymorph:none	100	polymorph	100
+_dbsv1	lquestchristmasblock01_5_2_sec0	armouredsquareoneside	100	armouredsquaretwosides	75	armouredangle	55
+_dlr	lquestchristmasblock01_5_2	0	lquestchristmasblock01_5_2_ct0	lquestchristmasblock01_5_2_ps0	lquestchristmasblock01_5_2_bs0	lquestchristmasblock01_5_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_3_ct0	0	0	70	50	100	100	0
+_dbp	lquestchristmasblock01_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_3_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	lquestchristmasblock01_5_3_sec0	pinata	100
+_dlr	lquestchristmasblock01_5_3	0	lquestchristmasblock01_5_3_ct0	lquestchristmasblock01_5_3_ps0	lquestchristmasblock01_5_3_bs0	lquestchristmasblock01_5_3_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_4_ct0	0	0	60	85	75	25	0
+_dbp	lquestchristmasblock01_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_4_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	lquestchristmasblock01_5_4	0	lquestchristmasblock01_5_4_ct0	lquestchristmasblock01_5_4_ps0	lquestchristmasblock01_5_4_bs0	lquestchristmasblock01_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_5_ct0	0	0	0	0	0	100	100
+_dbc	lquestchristmasblock01_5_5_ct1	0	0	0	0	100	100	100
+_dbp	lquestchristmasblock01_5_5_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_5_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	lquestchristmasblock01_5_5_bs1	angle	25	iceleftright	100
+_dlr	lquestchristmasblock01_5_5	0	lquestchristmasblock01_5_5_ct0	lquestchristmasblock01_5_5_ps0	lquestchristmasblock01_5_5_bs0	lquestchristmasblock01_5_5_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestchristmasblock01_5_5	1	lquestchristmasblock01_5_5_ct1	lquestchristmasblock01_5_5_ps0	lquestchristmasblock01_5_5_bs1	lquestchristmasblock01_5_5_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestchristmasblock01_5_6_ct0	0	0	0	100	100	100	80
+_dbp	lquestchristmasblock01_5_6_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestchristmasblock01_5_6_bs0	angle	25	squarehard	100
+_dlr	lquestchristmasblock01_5_6	0	lquestchristmasblock01_5_6_ct0	lquestchristmasblock01_5_6_ps0	lquestchristmasblock01_5_6_bs0	lquestchristmasblock01_5_6_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questchristmasblock01	pinatas	4326	21630	27	64890	8	108150	11	216300	9	3	1	18	54	4|4|10|0|30|none|0.2|0.2|0.5|0.5|2|4|?|3|4|8|15|?scatter?pinata?rotating?|	lquestchristmasblock01_5_0,lquestchristmasblock01_5_1,lquestchristmasblock01_5_2,lquestchristmasblock01_5_3,lquestchristmasblock01_5_4,lquestchristmasblock01_5_5,lquestchristmasblock01_5_6,lquestchristmasblock01_5_3,lquestchristmasblock01_5_5,lquestchristmasblock01_5_3,lquestchristmasblock01_5_5,lquestchristmasblock01_5_2,lquestchristmasblock01_5_5,lquestchristmasblock01_5_4,lquestchristmasblock01_5_3,lquestchristmasblock01_5_2,lquestchristmasblock01_5_2,lquestchristmasblock01_5_3,lquestchristmasblock01_5_5,lquestchristmasblock01_5_1,lquestchristmasblock01_5_5
+_brec	questchristmasblock01_5	superpiffle

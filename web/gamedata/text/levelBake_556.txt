@@ -1,0 +1,24 @@
+_dbc	l556_0_ct0	0	0	0	0	100	100	100
+_dbp	l556_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l556_0_bs0	angle	100	scatter	100
+_dlr	l556_0	0	l556_0_ct0	l556_0_ps0	l556_0_bs0	l556_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l556_1_ct0	0	0	0	0	100	100	0
+_dbp	l556_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l556_1_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l556_1_sec0	plusonepowerup	100	iceleftright	100
+_dlr	l556_1	0	l556_1_ct0	l556_1_ps0	l556_1_bs0	l556_1_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l556_2_ct0	0	0	100	100	100	100	0
+_dbp	l556_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l556_2_bs0	knock	50	plusonepowerup	100
+_dbsv1	l556_2_sec0	plusonepowerup	100
+_dlr	l556_2	0	l556_2_ct0	l556_2_ps0	l556_2_bs0	l556_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l556_3_ct0	0	0	0	100	100	100	0
+_dbp	l556_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l556_3_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l556_3	0	l556_3_ct0	l556_3_ps0	l556_3_bs0	l556_3_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	556	main	clearAll	1865	9325	18	27975	8	46625	11	93250	10	4	1	17	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l556_0,l556_1,l556_0,l556_1,l556_0,l556_1,l556_0,l556_2,l556_3,l556_0,l556_1,l556_0,l556_2,l556_1,l556_2,l556_0,l556_1,l556_0,l556_1
+_brec	556	bouncevision

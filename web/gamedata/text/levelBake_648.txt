@@ -1,0 +1,24 @@
+_dbc	l648_0_ct0	0	0	0	50	100	80	60
+_dbp	l648_0_ps0	0	100	100	100	100	100	0
+_dbsv1	l648_0_bs0	scatter	100	plusonepowerup	100
+_dlr	l648_0	0	l648_0_ct0	l648_0_ps0	l648_0_bs0	l648_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l648_1_ct0	0	0	100	100	100	0	0
+_dbp	l648_1_ps0	100	100	5	100	100	100	100
+_dbsv1	l648_1_bs0	square	100	polymorph:none	100	randomizer	100	polymorph	100
+_dbsv1	l648_1_sec0	pineapple	100
+_dlr	l648_1	0	l648_1_ct0	l648_1_ps0	l648_1_bs0	l648_1_sec0	0.40	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l648_2_ct0	0	0	100	100	100	100	0
+_dbp	l648_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l648_2_bs0	square	100	angle	100	anchor	55	squareveryhard	30	plusonepowerup	10
+_dlr	l648_2	0	l648_2_ct0	l648_2_ps0	l648_2_bs0	l648_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l648_3_ct0	0	0	0	45	100	100	55
+_dbp	l648_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l648_3_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l648_3_sec0	pineapple	100
+_dlr	l648_3	0	l648_3_ct0	l648_3_ps0	l648_3_bs0	l648_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	648	main	pineapples	1312	6560	16	19680	8	32800	11	65600	13	3	1	14	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l648_0,l648_1,l648_2,l648_0,l648_3,l648_3,l648_2,l648_0,l648_3,l648_2,l648_0,l648_1,l648_0,l648_1,l648_3,l648_2
+_brec	648	canofballs

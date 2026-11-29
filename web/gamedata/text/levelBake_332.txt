@@ -1,0 +1,36 @@
+_dbc	l332_0_ct0	0	0	100	100	100	100	0
+_dbp	l332_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l332_0_bs0	square	60	angle	100	knock	80	squareveryhard	100
+_dbsv1	l332_0_sec0	square	100	angle	100	squareveryhard	100
+_dlr	l332_0	0	l332_0_ct0	l332_0_ps0	l332_0_bs0	l332_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l332_1_ct0	0	0	0	0	100	100	100
+_dbp	l332_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l332_1_bs0	square	60	ballcrate	70	plusonepowerup	60	polymorph	100
+_dbsv1	l332_1_sec0	ballcrate	75	squareveryhard	85	plusonepowerup	35
+_dlr	l332_1	0	l332_1_ct0	l332_1_ps0	l332_1_bs0	l332_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l332_2_ct0	0	0	0	0	0	0	100
+_dbp	l332_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l332_2_bs0	square	80	squarehard	40
+_dlr	l332_2	0	l332_2_ct0	l332_2_ps0	l332_2_bs0	l332_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l332_3_ct0	0	0	0	0	0	100	100
+_dbp	l332_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l332_3_bs0	square	100	angle	25	ballcrate	100	plusonepowerup	100	polymorph	100
+_dbsv1	l332_3_sec0	ballcrate	100	plusonepowerup	100
+_dlr	l332_3	0	l332_3_ct0	l332_3_ps0	l332_3_bs0	l332_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l332_4_ct0	0	0	100	100	100	0	0
+_dbp	l332_4_ps0	0	0	0	100	100	100	100
+_dbsv1	l332_4_bs0	square	80	squarehard	40	polymorph	100
+_dbsv1	l332_4_sec0	square	100	squarehard	100
+_dlr	l332_4	0	l332_4_ct0	l332_4_ps0	l332_4_bs0	l332_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l332_5_ct0	0	0	100	100	100	100	0
+_dbp	l332_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l332_5_bs0	square	80	angle	50	knock	50	plusonepowerup	100
+_dbsv1	l332_5_sec0	plusonepowerup	100
+_dlr	l332_5	0	l332_5_ct0	l332_5_ps0	l332_5_bs0	l332_5_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	332	main	clearAll	4500	14500	21	30500	8	60950	11	121900	8	3	1	19	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l332_0,l332_1,l332_1,l332_2,l332_3,l332_4,l332_1,l332_1,l332_3,l332_0,l332_2,l332_1,l332_5,l332_5,l332_2,l332_3,l332_0,l332_4,l332_2,l332_3,l332_0

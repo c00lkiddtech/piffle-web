@@ -1,0 +1,12 @@
+_dbc	l889_0_ct0	0	0	0	40	100	80	75
+_dbp	l889_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l889_0_bs0	square	25	angle	25	boulderrolling	100	plusonepowerup	10	squareveryhard	60
+_dlr	l889_0	0	l889_0_ct0	l889_0_ps0	l889_0_bs0	l889_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l889_1_ct0	0	0	0	45	100	50	0
+_dbp	l889_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l889_1_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l889_1_sec0	pineapple	100
+_dlr	l889_1	0	l889_1_ct0	l889_1_ps0	l889_1_bs0	l889_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	889	main	pineapples	3151	15755	16	47265	8	78775	11	157550	11	4	1	29	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l889_0,l889_1,l889_1,l889_0,l889_1,l889_0,l889_1,l889_1,l889_1,l889_1,l889_0,l889_0,l889_1,l889_0,l889_0,l889_1

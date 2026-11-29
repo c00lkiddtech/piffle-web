@@ -1,0 +1,31 @@
+_dbc	lbenjellytest_51_0_ct0	0	0	0	0	0	0	100
+_dbp	lbenjellytest_51_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_51_0_bs0	square	80	squarehard	40
+_dlr	lbenjellytest_51_0	0	lbenjellytest_51_0_ct0	lbenjellytest_51_0_ps0	lbenjellytest_51_0_bs0	lbenjellytest_51_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_51_1_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_51_1_ps0	0	0	0	100	100	100	100
+_dbsv1	lbenjellytest_51_1_bs0	square	100
+_dlr	lbenjellytest_51_1	0	lbenjellytest_51_1_ct0	lbenjellytest_51_1_ps0	lbenjellytest_51_1_bs0	lbenjellytest_51_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_51_2_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_51_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lbenjellytest_51_2_bs0	square	100
+_dlr	lbenjellytest_51_2	0	lbenjellytest_51_2_ct0	lbenjellytest_51_2_ps0	lbenjellytest_51_2_bs0	lbenjellytest_51_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_51_3_ct0	0	0	0	100	0	0	0
+_dbp	lbenjellytest_51_3_ps0	100	100	100	100	100	0	100
+_dbsv1	lbenjellytest_51_3_bs0	square	100
+_dlr	lbenjellytest_51_3	0	lbenjellytest_51_3_ct0	lbenjellytest_51_3_ps0	lbenjellytest_51_3_bs0	lbenjellytest_51_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_51_4_ct0	0	0	0	0	100	0	0
+_dbp	lbenjellytest_51_4_ps0	60	100	100	80	100	100	100
+_dbsv1	lbenjellytest_51_4_bs0	square	100
+_dlr	lbenjellytest_51_4	0	lbenjellytest_51_4_ct0	lbenjellytest_51_4_ps0	lbenjellytest_51_4_bs0	lbenjellytest_51_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lbenjellytest_51_5_ct0	0	0	0	0	100	0	0
+_dbp	lbenjellytest_51_5_ps0	100	100	80	100	100	100	80
+_dbsv1	lbenjellytest_51_5_bs0	square	100
+_dlr	lbenjellytest_51_5	0	lbenjellytest_51_5_ct0	lbenjellytest_51_5_ps0	lbenjellytest_51_5_bs0	lbenjellytest_51_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	51	benjellytest	clearAll	50	100	5	150	8	2825	11	5650	4	3	1	0	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lbenjellytest_51_0,lbenjellytest_51_1,lbenjellytest_51_2,lbenjellytest_51_3,lbenjellytest_51_4,lbenjellytest_51_5

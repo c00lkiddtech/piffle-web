@@ -1,0 +1,13 @@
+_dbc	l154_0_ct0	0	0	0	0	0	100	100
+_dbp	l154_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l154_0_bs0	iceleftright	100	icerolling	100	randomizer	100
+_dlr	l154_0	0	l154_0_ct0	l154_0_ps0	l154_0_bs0	l154_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l154_1_ct0	0	0	0	0	100	100	0
+_dbp	l154_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l154_1_bs0	square	100	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l154_1_sec0	square	100	plusonepowerup	100	randomizer	100
+_dlr	l154_1	0	l154_1_ct0	l154_1_ps0	l154_1_bs0	l154_1_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	154	main	clearAll	2000	5000	16	8000	35	19800	43	39600	9	3	1	9	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l154_0,l154_0,l154_1,l154_0,l154_1,l154_0,l154_0,l154_1,l154_1,l154_0,l154_1,l154_0,l154_0,l154_0,l154_1,l154_0
+_brec	154	canofballs

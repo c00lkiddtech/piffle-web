@@ -1,0 +1,31 @@
+_dbc	l15_0_ct0	0	0	100	100	0	0	0
+_dbp	l15_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l15_0_bs0	square	100	angle	25	plusonepowerup	100
+_dsr	l15_0_sr0	none	none	none	iceleftright	none	none	none
+_dsr	l15_0_sr1	square	iceleftright	square	none	none	none	none
+_dsr	l15_0_sr2	none	none	none	none	square	iceleftright	square
+_dlr	l15_0	0	X	X	X	X	0	l15_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l15_0	1	l15_0_ct0	l15_0_ps0	l15_0_bs0	l15_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l15_0	2	X	X	X	X	0	l15_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l15_0	3	X	X	X	X	0	l15_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l15_1_ct0	0	0	0	100	0	0	0
+_dbp	l15_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l15_1_bs0	square	100
+_dlr	l15_1	0	l15_1_ct0	l15_1_ps0	l15_1_bs0	l15_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l15_2_sr0	none	none	iceleftright	squarehard	iceleftright	none	none
+_dlr	l15_2	0	X	X	X	X	0	l15_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l15_3_ct0	0	0	100	100	45	0	0
+_dbp	l15_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l15_3_bs0	square	60	iceleftright	100
+_dlr	l15_3	0	l15_3_ct0	l15_3_ps0	l15_3_bs0	l15_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l15_4_ct0	0	0	0	100	0	0	0
+_dbp	l15_4_ps0	100	100	100	100	100	0	100
+_dbsv1	l15_4_bs0	square	100
+_dlr	l15_4	0	l15_4_ct0	l15_4_ps0	l15_4_bs0	l15_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	15	main	clearAll	250	400	10	600	8	6250	11	12500	5	3	1	3	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l15_0,l15_1,l15_2,l15_3,l15_4,l15_3,l15_4,l15_3
+_brec	15	superpiffle

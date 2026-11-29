@@ -1,0 +1,31 @@
+_dbc	lquestgenericknockblock_1_0_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericknockblock_1_0_ps0	0	0	0	0	100	100	100
+_dbsv1	lquestgenericknockblock_1_0_bs0	square	100	bombsquare	100
+_dlr	lquestgenericknockblock_1_0	0	lquestgenericknockblock_1_0_ct0	lquestgenericknockblock_1_0_ps0	lquestgenericknockblock_1_0_bs0	lquestgenericknockblock_1_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_1_1_ct0	0	0	100	100	100	100	0
+_dbp	lquestgenericknockblock_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericknockblock_1_1_bs0	knock	50	plusonepowerup	100
+_dbsv1	lquestgenericknockblock_1_1_sec0	plusonepowerup	100
+_dlr	lquestgenericknockblock_1_1	0	lquestgenericknockblock_1_1_ct0	lquestgenericknockblock_1_1_ps0	lquestgenericknockblock_1_1_bs0	lquestgenericknockblock_1_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_1_2_ct0	0	0	0	50	100	80	60
+_dbp	lquestgenericknockblock_1_2_ps0	0	100	100	100	100	100	0
+_dbsv1	lquestgenericknockblock_1_2_bs0	scatter	100	plusonepowerup	100
+_dlr	lquestgenericknockblock_1_2	0	lquestgenericknockblock_1_2_ct0	lquestgenericknockblock_1_2_ps0	lquestgenericknockblock_1_2_bs0	lquestgenericknockblock_1_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_1_3_ct0	0	0	100	100	100	100	0
+_dbc	lquestgenericknockblock_1_3_ct1	0	0	0	0	100	0	0
+_dbp	lquestgenericknockblock_1_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericknockblock_1_3_bs0	square	100	angle	25	squarehard	100	bombhorizontal	100	bombsquare	100	bombvertical	100
+_dbsv1	lquestgenericknockblock_1_3_bs1	square	100	angle	25	bombhorizontal	100	bombsquare	100	bombvertical	100	randomizer	100
+_dlr	lquestgenericknockblock_1_3	0	lquestgenericknockblock_1_3_ct0	lquestgenericknockblock_1_3_ps0	lquestgenericknockblock_1_3_bs0	lquestgenericknockblock_1_3_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericknockblock_1_3	1	lquestgenericknockblock_1_3_ct1	lquestgenericknockblock_1_3_ps0	lquestgenericknockblock_1_3_bs1	lquestgenericknockblock_1_3_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericknockblock_1_4_ct0	0	0	0	100	100	100	0
+_dbp	lquestgenericknockblock_1_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericknockblock_1_4_bs0	square	20	bombsquare	100	none:knock	100	knock	100
+_dbsv1	lquestgenericknockblock_1_4_sec0	bombsquare	100
+_dlr	lquestgenericknockblock_1_4	0	lquestgenericknockblock_1_4_ct0	lquestgenericknockblock_1_4_ps0	lquestgenericknockblock_1_4_bs0	lquestgenericknockblock_1_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericknockblock	clearAll	918	4590	16	13770	35	22950	43	45900	8	3	1	10	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericknockblock_1_0,lquestgenericknockblock_1_1,lquestgenericknockblock_1_0,lquestgenericknockblock_1_2,lquestgenericknockblock_1_3,lquestgenericknockblock_1_4,lquestgenericknockblock_1_2,lquestgenericknockblock_1_4,lquestgenericknockblock_1_2,lquestgenericknockblock_1_0,lquestgenericknockblock_1_4,lquestgenericknockblock_1_2,lquestgenericknockblock_1_2,lquestgenericknockblock_1_3

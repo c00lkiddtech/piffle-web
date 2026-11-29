@@ -1,0 +1,20 @@
+_dsr	lquesticeblock02_4_0_sr0	icerolling	icerolling	iceleftright	randomizer	iceleftright	icerolling	icerolling
+_dsr	lquesticeblock02_4_0_sr1	icerolling	t:pineapple	squareveryhard	plusonepowerup	icerolling	t:ball_gold	icerolling
+_dsr	lquesticeblock02_4_0_sr2	icerolling	icerolling	icerolling	randomizer	icerolling	icerolling	icerolling
+_dsr	lquesticeblock02_4_0_sr3	iceleftright	t:ball_gold	ooze	plusonepowerup	squareveryhard	ooze	iceleftright
+_dsr	lquesticeblock02_4_0_sr4	icerolling	ooze	squareveryhard	plusonepowerup	squareveryhard	t:pineapple	icerolling
+_dsr	lquesticeblock02_4_0_sr5	icerolling	icerolling	squareveryhard	randomizer	iceleftright	icerolling	icerolling
+_dsr	lquesticeblock02_4_0_sr6	icerolling	t:pineapple	icerolling	plusonepowerup	squareveryhard	t:ball_standard	icerolling
+_dsr	lquesticeblock02_4_0_sr7	iceleftright	icerolling	icerolling	randomizer	iceleftright	icerolling	icerolling
+_dlr	lquesticeblock02_4_0	0	X	X	X	X	0	lquesticeblock02_4_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	1	X	X	X	X	0	lquesticeblock02_4_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	2	X	X	X	X	0	lquesticeblock02_4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	3	X	X	X	X	0	lquesticeblock02_4_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	4	X	X	X	X	0	lquesticeblock02_4_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	5	X	X	X	X	0	lquesticeblock02_4_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	6	X	X	X	X	0	lquesticeblock02_4_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	7	X	X	X	X	0	lquesticeblock02_4_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquesticeblock02_4_0	8	X	X	X	X	0	lquesticeblock02_4_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questiceblock02	pineapples	2106	10530	17	31590	8	52650	11	105300	12	3	1	9	6	0|0|10|0|10|iceRolling|0.2|0.2|0.5|0.5|2|4|?|6|10|5|25|?iceRolling?ooze?squareVeryHard?|	lquesticeblock02_4_0,lquesticeblock02_4_0
+_brec	questiceblock02_4	canofballs

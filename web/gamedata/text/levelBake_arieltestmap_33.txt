@@ -1,0 +1,17 @@
+_dbc	larieltestmap_33_0_ct0	0	0	100	100	100	100	0
+_dbp	larieltestmap_33_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_33_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	larieltestmap_33_0	0	larieltestmap_33_0_ct0	larieltestmap_33_0_ps0	larieltestmap_33_0_bs0	larieltestmap_33_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_33_1_ct0	0	0	0	100	100	50	0
+_dbp	larieltestmap_33_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_33_1_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	boulderrolling	100	icerolling	100
+_dlr	larieltestmap_33_1	0	larieltestmap_33_1_ct0	larieltestmap_33_1_ps0	larieltestmap_33_1_bs0	larieltestmap_33_1_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_33_2_ct0	0	0	0	0	100	50	100
+_dbp	larieltestmap_33_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_33_2_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	larieltestmap_33_2_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	larieltestmap_33_2	0	larieltestmap_33_2_ct0	larieltestmap_33_2_ps0	larieltestmap_33_2_bs0	larieltestmap_33_2_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	33	arieltestmap	pinatas	288	1440	17	4320	35	7200	43	14400	8	3	1	11	30	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_33_0,larieltestmap_33_1,larieltestmap_33_0,larieltestmap_33_2,larieltestmap_33_0,larieltestmap_33_0,larieltestmap_33_1,larieltestmap_33_0,larieltestmap_33_1,larieltestmap_33_1,larieltestmap_33_1,larieltestmap_33_2,larieltestmap_33_0,larieltestmap_33_0,larieltestmap_33_0,larieltestmap_33_2,larieltestmap_33_0,larieltestmap_33_0

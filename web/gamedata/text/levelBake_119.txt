@@ -1,0 +1,10 @@
+_dbc	l119_0_ct0	0	0	0	100	100	50	0
+_dbp	l119_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l119_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l119_0	0	l119_0_ct0	l119_0_ps0	l119_0_bs0	l119_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l119_1_sr0	angle:270	iceleftright	none	none	none	none	angle:0
+_dlr	l119_1	0	X	X	X	X	0	l119_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	119	main	clearAll	2200	7200	16	13500	8	5975	11	11950	9	3	1	10	10	5|5|10|0|10|none|0.4|0.6|0.5|0.9|2|4|?|5|6|20|40|?armouredSquareOneSide?squareVeryHard?armouredSquareOneSide?|	l119_0,l119_0,l119_0,l119_1,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0,l119_0
+_hdlv	119

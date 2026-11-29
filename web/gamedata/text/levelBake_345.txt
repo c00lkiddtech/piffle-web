@@ -1,0 +1,24 @@
+_dsr	l345_0_sr0	boulderrolling	randomizer	none	boulderrolling	none	t:ball_standard	knock:bombsquare
+_dsr	l345_0_sr1	bombhorizontal	bombsquare	bombvertical	none	boulderrolling	none	none
+_dsr	l345_0_sr2	knock:pinata	icerolling	t:ball_standard	none	none	icerolling	none
+_dsr	l345_0_sr3	icerolling	none	none	icerolling	pinata	pinata	pinata
+_dsr	l345_0_sr4	randomizer	iceleftright	none	t:ball_standard	none	iceleftright	knock:rotating
+_dsr	l345_0_sr5	rotating	rotating	rotating	iceleftright	none	randomizer	iceleftright
+_dsr	l345_0_sr6	knock:ooze	icerolling	none	randomizer	none	none	icerolling
+_dsr	l345_0_sr7	t:ball_standard	none	none	none	ooze	ooze	ooze
+_dlr	l345_0	0	X	X	X	X	0	l345_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	1	X	X	X	X	0	l345_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	2	X	X	X	X	0	l345_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	3	X	X	X	X	0	l345_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	4	X	X	X	X	0	l345_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	5	X	X	X	X	0	l345_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	6	X	X	X	X	0	l345_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l345_0	7	X	X	X	X	0	l345_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l345_1_ct0	0	0	65	85	100	0	0
+_dbp	l345_1_ps0	0	0	0	100	100	5	100
+_dbsv1	l345_1_bs0	square	55	iceleftright	100	angle	80	squareveryhard	100	angleedge	50
+_dlr	l345_1	0	l345_1_ct0	l345_1_ps0	l345_1_bs0	l345_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	345	main	clearAll	2500	8500	18	18500	8	37225	11	74450	10	3	1	10	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l345_0,l345_1,l345_1,l345_0
+_brec	345	superpiffle

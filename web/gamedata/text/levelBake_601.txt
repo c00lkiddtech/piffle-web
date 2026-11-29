@@ -1,0 +1,14 @@
+_dsr	l601_0_sr0	none	none	none	none	square	none	none
+_dsr	l601_0_sr1	none	none	none	anchor	anchor	none	none
+_dsr	l601_0_sr2	none	angle:0	none	t:pineapple	none	none	none
+_dsr	l601_0_sr3	angle:270	anchor	t:ball_standard	none	none	square	none
+_dsr	l601_0_sr4	t:pineapple	plusonepowerup	none	none	t:ball_standard	anchor	angle:0
+_dsr	l601_0_sr5	none	none	none	none	none	plusonepowerup	t:pineapple
+_dlr	l601_0	0	X	X	X	X	0	l601_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l601_0	1	X	X	X	X	0	l601_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l601_0	2	X	X	X	X	0	l601_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l601_0	3	X	X	X	X	0	l601_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l601_0	4	X	X	X	X	0	l601_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l601_0	5	X	X	X	X	0	l601_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	601	main	pineapples	150	200	6	300	8	5175	11	10350	10	3	1	12	3	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l601_0

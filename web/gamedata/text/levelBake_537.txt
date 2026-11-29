@@ -1,0 +1,23 @@
+_dbc	l537_0_ct0	0	0	0	0	100	100	100
+_dbp	l537_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l537_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l537_0	0	l537_0_ct0	l537_0_ps0	l537_0_bs0	l537_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l537_1_ct0	0	0	60	100	100	70	0
+_dbp	l537_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l537_1_bs0	square	100	angle	50	squareveryhard	70	ooze	55	shelled	75	sinkhole	70
+_dlr	l537_1	0	l537_1_ct0	l537_1_ps0	l537_1_bs0	l537_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l537_2_ct0	0	0	0	70	100	100	0
+_dbp	l537_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l537_2_bs0	pinata	100	polymorph:none	100	polymorph	100
+_dbsv1	l537_2_sec0	pinata	100
+_dlr	l537_2	0	l537_2_ct0	l537_2_ps0	l537_2_bs0	l537_2_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l537_3_ct0	0	0	40	100	100	50	0
+_dbp	l537_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l537_3_bs0	square	100	angle	85	sinkhole	70
+_dlr	l537_3	0	l537_3_ct0	l537_3_ps0	l537_3_bs0	l537_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	537	main	pinatas	2183	10915	17	32745	8	54575	11	109150	11	3	1	19	36	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l537_0,l537_1,l537_2,l537_1,l537_0,l537_1,l537_2,l537_1,l537_2,l537_1,l537_1,l537_0,l537_2,l537_1,l537_1,l537_3,l537_2
+_brec	537	superpiffle

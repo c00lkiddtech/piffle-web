@@ -1,0 +1,22 @@
+_dbc	l825_0_ct0	0	0	0	100	100	100	0
+_dbp	l825_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l825_0_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l825_0	0	l825_0_ct0	l825_0_ps0	l825_0_bs0	l825_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l825_1_ct0	0	0	10	100	15	0	0
+_dbp	l825_1_ps0	0	100	100	0	100	100	0
+_dbsv1	l825_1_bs0	square	70	angle	25	squareveryhard	70	scatter	100	armouredsquareoneside	60	armouredsquaretwosides	90	armouredangle	10	shelled	100
+_dlr	l825_1	0	l825_1_ct0	l825_1_ps0	l825_1_bs0	l825_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l825_2_ct0	0	0	15	100	100	40	15
+_dbp	l825_2_ps0	100	100	100	0	100	100	0
+_dbsv1	l825_2_bs0	square	100	angle	25	scatter	50	painting	35	shelled	50
+_dlr	l825_2	0	l825_2_ct0	l825_2_ps0	l825_2_bs0	l825_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l825_3_ct0	0	0	45	100	100	35	10
+_dbp	l825_3_ps0	20	100	100	0	100	100	50
+_dbsv1	l825_3_bs0	square	85	angle	75	squarehard	100	squareveryhard	45	polymorph	40	shelled	20
+_dbsv1	l825_3_sec0	shelled	100	square	5
+_dlr	l825_3	0	l825_3_ct0	l825_3_ps0	l825_3_bs0	l825_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	825	main	painting	3266	16330	20	48990	8	81650	11	163300	17	3	1	31	16	4|4|20|0|10|painting|0.1|0.2|1.1|1.2|2|4|?|3|4|10|15|?anchor?randomizer?shelled?|	l825_0,l825_1,l825_0,l825_0,l825_1,l825_2,l825_3,l825_0,l825_2,l825_0,l825_2,l825_1,l825_0,l825_0,l825_3,l825_2,l825_0,l825_1,l825_3,l825_2

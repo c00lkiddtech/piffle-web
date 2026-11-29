@@ -1,0 +1,8 @@
+_dsr	l45_0_sr0	randomizer	boulderrolling	none	none	boulderrolling	squarehard	t:ball_standard
+_dsr	l45_0_sr1	randomizer	none	boulderrolling	boulderrolling	none	squarehard	t:ball_standard
+_dlr	l45_0	0	X	X	X	X	0	l45_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l45_0	1	X	X	X	X	0	l45_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l45_0	2	X	X	X	X	0	l45_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l45_0	3	X	X	X	X	0	l45_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	45	main	clearAll	500	1000	9	1600	25	6650	31	13300	7	3	1	5	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l45_0,l45_0,l45_0

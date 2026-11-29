@@ -1,0 +1,15 @@
+_dbc	larieleventmap1_105_0_ct0	0	0	100	100	100	0	0
+_dbp	larieleventmap1_105_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_105_0_bs0	square	100	randomizer	100	plusonepowerup	100	scatter	100
+_dlr	larieleventmap1_105_0	0	larieleventmap1_105_0_ct0	larieleventmap1_105_0_ps0	larieleventmap1_105_0_bs0	larieleventmap1_105_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_105_1_sr0	scatter	scatter	scatter	scatter	scatter	scatter	none
+_dlr	larieleventmap1_105_1	0	X	X	X	X	0	larieleventmap1_105_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_105_2_ct0	0	0	100	75	35	0	0
+_dbp	larieleventmap1_105_2_ps0	30	100	65	65	0	100	0
+_dbsv1	larieleventmap1_105_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	larieleventmap1_105_2	0	larieleventmap1_105_2_ct0	larieleventmap1_105_2_ps0	larieleventmap1_105_2_bs0	larieleventmap1_105_2_sec07	0.40	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	105	arieleventmap1	pineapples	6000	16700	15	27000	35	30625	43	61250	11	3	1	12	16	0|0|10|0|0|scatter|0.4|0.8000001|0.7|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_105_0,larieleventmap1_105_1,larieleventmap1_105_0,larieleventmap1_105_0,larieleventmap1_105_1,larieleventmap1_105_0,larieleventmap1_105_0,larieleventmap1_105_1,larieleventmap1_105_2,larieleventmap1_105_0,larieleventmap1_105_0,larieleventmap1_105_1,larieleventmap1_105_0,larieleventmap1_105_0,larieleventmap1_105_1
+_brec	arieleventmap1_105	canofballs

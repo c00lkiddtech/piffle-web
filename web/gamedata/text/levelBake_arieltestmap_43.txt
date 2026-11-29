@@ -1,0 +1,21 @@
+_dbc	larieltestmap_43_0_ct0	0	0	0	70	100	100	0
+_dbp	larieltestmap_43_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_43_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	larieltestmap_43_0	0	larieltestmap_43_0_ct0	larieltestmap_43_0_ps0	larieltestmap_43_0_bs0	larieltestmap_43_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_43_1_ct0	0	0	100	100	25	0	0
+_dbp	larieltestmap_43_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_43_1_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	ooze	100
+_dlr	larieltestmap_43_1	0	larieltestmap_43_1_ct0	larieltestmap_43_1_ps0	larieltestmap_43_1_bs0	larieltestmap_43_1_sec07	0.20	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_43_2_ct0	0	0	100	100	100	100	0
+_dbp	larieltestmap_43_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_43_2_bs0	square	100	angle	25	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100
+_dlr	larieltestmap_43_2	0	larieltestmap_43_2_ct0	larieltestmap_43_2_ps0	larieltestmap_43_2_bs0	larieltestmap_43_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_43_3_ct0	0	0	0	100	100	100	80
+_dbp	larieltestmap_43_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_43_3_bs0	angle	25	squarehard	100
+_dlr	larieltestmap_43_3	0	larieltestmap_43_3_ct0	larieltestmap_43_3_ps0	larieltestmap_43_3_bs0	larieltestmap_43_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	43	arieltestmap	clearAll	1413	7065	17	21195	8	35325	11	70650	7	3	1	11	10	4|4|10|0|0|none|0.6|0.7|0.7|0.7|2|4|?|1|3|5|10|?|	larieltestmap_43_0,larieltestmap_43_1,larieltestmap_43_0,larieltestmap_43_1,larieltestmap_43_0,larieltestmap_43_2,larieltestmap_43_0,larieltestmap_43_1,larieltestmap_43_1,larieltestmap_43_2,larieltestmap_43_1,larieltestmap_43_0,larieltestmap_43_3,larieltestmap_43_2,larieltestmap_43_3,larieltestmap_43_1,larieltestmap_43_2

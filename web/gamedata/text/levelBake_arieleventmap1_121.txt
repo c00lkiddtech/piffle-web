@@ -1,0 +1,23 @@
+_dbc	larieleventmap1_121_0_ct0	0	0	0	100	100	0	0
+_dbp	larieleventmap1_121_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_121_0_bs0	square	100	angle	25	rotating	100	iceleftright	100	icerolling	100
+_dbsv1	larieleventmap1_121_0_bs1	square	100	angle	25	rotating	100	iceleftright	100
+_dbsv1	larieleventmap1_121_0_bs2	square	100	angle	25	rotating	100	icerolling	100
+_dsr	larieleventmap1_121_0_sr0	t:ball_standard	none	icerolling	none	none	icerolling	none
+_dsr	larieleventmap1_121_0_sr1	diamond	icerolling	diamond	icerolling	diamond	icerolling	diamond
+_dlr	larieleventmap1_121_0	0	X	X	X	X	0	larieleventmap1_121_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_0	1	X	X	X	X	0	larieleventmap1_121_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_0	2	larieleventmap1_121_0_ct0	larieleventmap1_121_0_ps0	larieleventmap1_121_0_bs0	larieleventmap1_121_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_0	3	larieleventmap1_121_0_ct0	larieleventmap1_121_0_ps0	larieleventmap1_121_0_bs1	larieleventmap1_121_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_0	4	larieleventmap1_121_0_ct0	larieleventmap1_121_0_ps0	larieleventmap1_121_0_bs2	larieleventmap1_121_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_121_1_ct0	0	0	0	0	100	100	0
+_dbp	larieleventmap1_121_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_121_1_bs0	square	100	angle	25	rotating	100	icerolling	100
+_dlr	larieleventmap1_121_1	0	larieleventmap1_121_1_ct0	larieleventmap1_121_1_ps0	larieleventmap1_121_1_bs0	larieleventmap1_121_1_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_1	1	larieleventmap1_121_1_ct0	larieleventmap1_121_1_ps0	larieleventmap1_121_1_bs0	larieleventmap1_121_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_1	2	larieleventmap1_121_1_ct0	larieleventmap1_121_1_ps0	larieleventmap1_121_1_bs0	larieleventmap1_121_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_1	3	larieleventmap1_121_1_ct0	larieleventmap1_121_1_ps0	larieleventmap1_121_1_bs0	larieleventmap1_121_1_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_121_1	4	larieleventmap1_121_1_ct0	larieleventmap1_121_1_ps0	larieleventmap1_121_1_bs0	larieleventmap1_121_1_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	121	arieleventmap1	clearAll	1000	3000	10	4500	13	14975	16	29950	6	3	1	3	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_121_0,larieleventmap1_121_1

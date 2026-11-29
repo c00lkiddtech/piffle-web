@@ -1,0 +1,13 @@
+_dsr	l400_0_sr0	plusonepowerup	shelled	armouredsquaretwosides:0	shelled	t:pineapple	shelled	armouredsquaretwosides:90
+_dsr	l400_0_sr1	plusonepowerup	jelly:goldballcrate	shelled	armouredsquareoneside:90	shelled	jelly:pineapple	shelled
+_dsr	l400_0_sr2	plusonepowerup	shelled	armouredsquaretwosides:0	shelled	t:pineapple	shelled	t:pineapple
+_dsr	l400_0_sr3	plusonepowerup	armouredsquaretwosides:90	shelled	jelly:pineapple	shelled	armouredsquaretwosides:0	shelled
+_dsr	l400_0_sr4	plusonepowerup	shelled	armouredsquareoneside:180	shelled	t:pineapple	shelled	jelly:goldballcrate
+_dlr	l400_0	0	X	X	X	X	0	l400_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l400_0	1	X	X	X	X	0	l400_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l400_0	2	X	X	X	X	0	l400_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l400_0	3	X	X	X	X	0	l400_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l400_0	4	X	X	X	X	0	l400_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	400	main	pineapples	2145	10725	15	32175	8	53625	11	107250	10	3	1	14	18	4|4|10|0|0|none|0.3|0.4|0.5|0.7|2|4|?|1|3|5|10|?|	l400_0,l400_0,l400_0
+_brec	400	canofballs,bouncevision

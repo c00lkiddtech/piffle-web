@@ -1,0 +1,17 @@
+_dbc	l163_0_ct0	0	0	0	50	100	80	60
+_dbp	l163_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l163_0_bs0	square	100	angle	25
+_dsr	l163_0_sr0	polymorph:armouredsquareoneside:0	polymorph:pinata	polymorph:scatter	polymorph:boulder	none	plusonepowerup	polymorph:bombsquare
+_dlr	l163_0	0	X	X	X	X	0	l163_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l163_0	1	l163_0_ct0	l163_0_ps0	l163_0_bs0	l163_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l163_0	2	l163_0_ct0	l163_0_ps0	l163_0_bs0	l163_0_sec08	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l163_1_ct0	0	0	100	100	30	0	0
+_dbc	l163_1_ct1	0	0	100	50	0	0	0
+_dbp	l163_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l163_1_bs0	square	100	angle	25
+_dlr	l163_1	0	l163_1_ct0	l163_1_ps0	l163_1_bs0	l163_1_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l163_1	1	l163_1_ct1	l163_1_ps0	l163_1_bs0	l163_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	163	main	clearAll	5500	8500	16	15600	35	38825	43	77650	12	3	1	10	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l163_0,l163_1,l163_0,l163_1,l163_0,l163_0,l163_0
+_brec	163	bouncevision

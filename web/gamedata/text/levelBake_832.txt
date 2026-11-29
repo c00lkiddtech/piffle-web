@@ -1,0 +1,35 @@
+_dbc	l832_0_ct0	0	0	20	100	100	5	0
+_dbp	l832_0_ps0	0	100	100	100	100	100	0
+_dbsv1	l832_0_bs0	square	100	angle	50	squarehard	50	squareveryhard	60	bombsquare	60
+_dlr	l832_0	0	l832_0_ct0	l832_0_ps0	l832_0_bs0	l832_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l832_1_ct0	0	0	100	100	100	100	0
+_dbp	l832_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l832_1_bs0	iceleftright	100	plusonepowerup	100	icerolling	100
+_dlr	l832_1	0	l832_1_ct0	l832_1_ps0	l832_1_bs0	l832_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l832_2_ct0	0	0	50	100	100	10	0
+_dbp	l832_2_ps0	0	100	100	100	100	100	0
+_dbsv1	l832_2_bs0	square	100	angle	60	hermit	85	squarehard	45	squareveryhard	60
+_dbsv1	l832_2_sec0	anchor	100
+_dlr	l832_2	0	l832_2_ct0	l832_2_ps0	l832_2_bs0	l832_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l832_3_ct0	0	0	0	0	0	100	0
+_dbp	l832_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l832_3_bs0	square	80	squarehard	40
+_dbsv1	l832_3_sec0	angle	100
+_dlr	l832_3	0	l832_3_ct0	l832_3_ps0	l832_3_bs0	l832_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l832_4_ct0	0	0	35	100	100	45	0
+_dbp	l832_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l832_4_bs0	square	100	angle	70	hermit	100
+_dbsv1	l832_4_sec0	pinata	100
+_dlr	l832_4	0	l832_4_ct0	l832_4_ps0	l832_4_bs0	l832_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l832_5_ct0	0	0	0	100	100	100	80
+_dbp	l832_5_ps0	100	100	100	100	100	100	100
+_dbsv1	l832_5_bs0	angle	25	squarehard	100
+_dlr	l832_5	0	l832_5_ct0	l832_5_ps0	l832_5_bs0	l832_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	832	main	pinatas	3326	16630	21	49890	8	83150	11	166300	12	3	1	27	35	4|4|10|0|10|none|0.2|0.2|0.5|0.6|2|4|?|9|10|5|8|?pinata?pinata?pinata?|	l832_0,l832_1,l832_2,l832_1,l832_3,l832_0,l832_4,l832_1,l832_4,l832_2,l832_4,l832_1,l832_5,l832_2,l832_1,l832_4,l832_5,l832_2,l832_1,l832_0,l832_3
+_brec	832	canofballs

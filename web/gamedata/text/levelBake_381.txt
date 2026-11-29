@@ -1,0 +1,17 @@
+_dbc	l381_0_ct0	0	0	5	100	100	45	0
+_dbp	l381_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l381_0_bs0	boulderrolling	100	randomizer	70
+_dlr	l381_0	0	l381_0_ct0	l381_0_ps0	l381_0_bs0	l381_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l381_1_ct0	0	0	60	85	75	25	0
+_dbp	l381_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l381_1_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l381_1	0	l381_1_ct0	l381_1_ps0	l381_1_bs0	l381_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l381_2_ct0	0	0	30	100	95	65	0
+_dbp	l381_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l381_2_bs0	shelled	100
+_dlr	l381_2	0	l381_2_ct0	l381_2_ps0	l381_2_bs0	l381_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	381	main	clearAll	1126	5630	16	16890	8	28150	11	56300	10	3	1	16	10	3|3|10|0|10|none|0.4|0.5|0.5|0.7|2|4|?|3|5|7|18|?squareHard?rotating?iceLeftRight?|	l381_0,l381_1,l381_2,l381_1,l381_0,l381_1,l381_2,l381_0,l381_1,l381_2,l381_1,l381_2,l381_0,l381_2,l381_1,l381_0
+_brec	381	canofballs

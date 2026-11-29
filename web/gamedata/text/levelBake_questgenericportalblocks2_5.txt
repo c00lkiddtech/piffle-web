@@ -1,0 +1,34 @@
+_dbc	lquestgenericportalblocks2_5_0_ct0	0	0	0	45	100	100	55
+_dbp	lquestgenericportalblocks2_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblocks2_5_0_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	lquestgenericportalblocks2_5_0_sec0	pineapple	100
+_dlr	lquestgenericportalblocks2_5_0	0	lquestgenericportalblocks2_5_0_ct0	lquestgenericportalblocks2_5_0_ps0	lquestgenericportalblocks2_5_0_bs0	lquestgenericportalblocks2_5_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblocks2_5_1_ct0	0	0	25	100	100	100	40
+_dbp	lquestgenericportalblocks2_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblocks2_5_1_bs0	jelly	100	sinkhole	40
+_dbsv1	lquestgenericportalblocks2_5_1_sec0	ballcrate	100	angle	100	squareveryhard	100	bombsquare	100	iceleftright	100	boulderrolling	100	plusonepowerup	100
+_dlr	lquestgenericportalblocks2_5_1	0	lquestgenericportalblocks2_5_1_ct0	lquestgenericportalblocks2_5_1_ps0	lquestgenericportalblocks2_5_1_bs0	lquestgenericportalblocks2_5_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblocks2_5_2_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericportalblocks2_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblocks2_5_2_bs0	square	100	angle	25	ooze	100
+_dlr	lquestgenericportalblocks2_5_2	0	lquestgenericportalblocks2_5_2_ct0	lquestgenericportalblocks2_5_2_ps0	lquestgenericportalblocks2_5_2_bs0	lquestgenericportalblocks2_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblocks2_5_3_ct0	0	0	60	100	100	70	0
+_dbp	lquestgenericportalblocks2_5_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblocks2_5_3_bs0	square	100	angle	50	squareveryhard	70	ooze	55	shelled	75	sinkhole	70
+_dlr	lquestgenericportalblocks2_5_3	0	lquestgenericportalblocks2_5_3_ct0	lquestgenericportalblocks2_5_3_ps0	lquestgenericportalblocks2_5_3_bs0	lquestgenericportalblocks2_5_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblocks2_5_4_ct0	0	0	35	100	100	25	0
+_dbp	lquestgenericportalblocks2_5_4_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblocks2_5_4_bs0	square	100	angle	85	painting	30	anchor	45
+_dlr	lquestgenericportalblocks2_5_4	0	lquestgenericportalblocks2_5_4_ct0	lquestgenericportalblocks2_5_4_ps0	lquestgenericportalblocks2_5_4_bs0	lquestgenericportalblocks2_5_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblocks2_5_5_ct0	0	0	30	85	100	25	0
+_dbp	lquestgenericportalblocks2_5_5_ps0	0	25	100	100	100	30	0
+_dbsv1	lquestgenericportalblocks2_5_5_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	lquestgenericportalblocks2_5_5	0	lquestgenericportalblocks2_5_5_ct0	lquestgenericportalblocks2_5_5_ps0	lquestgenericportalblocks2_5_5_bs0	lquestgenericportalblocks2_5_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericportalblocks2	pineapples	1817	9085	17	27255	8	45425	11	90850	12	3	1	16	16	4|4|10|0|0|none|0.2|0.2|0.8000001|0.8000001|2|4|?|1|3|5|10|?|	lquestgenericportalblocks2_5_0,lquestgenericportalblocks2_5_1,lquestgenericportalblocks2_5_2,lquestgenericportalblocks2_5_3,lquestgenericportalblocks2_5_4,lquestgenericportalblocks2_5_1,lquestgenericportalblocks2_5_4,lquestgenericportalblocks2_5_3,lquestgenericportalblocks2_5_1,lquestgenericportalblocks2_5_4,lquestgenericportalblocks2_5_3,lquestgenericportalblocks2_5_1,lquestgenericportalblocks2_5_0,lquestgenericportalblocks2_5_1,lquestgenericportalblocks2_5_0,lquestgenericportalblocks2_5_3,lquestgenericportalblocks2_5_5
+_brec	questgenericportalblocks2_5	superpiffle

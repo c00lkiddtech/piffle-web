@@ -1,0 +1,7 @@
+_dbc	larieleventmap1_166_0_ct0	0	0	100	100	100	0	0
+_dbp	larieleventmap1_166_0_ps0	0	0	100	100	100	0	0
+_dbsv1	larieleventmap1_166_0_bs0	shelled	100
+_dlr	larieleventmap1_166_0	0	larieleventmap1_166_0_ct0	larieleventmap1_166_0_ps0	larieleventmap1_166_0_bs0	larieleventmap1_166_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	166	arieleventmap1	pineapples	943	4715	14	14145	8	23575	11	47150	9	3	1	16	20	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|6|12|25|?rotating?iceRolling?iceLeftRight?|	larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0,larieleventmap1_166_0
+_brec	arieleventmap1_166	superpiffle

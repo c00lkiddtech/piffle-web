@@ -1,0 +1,23 @@
+_dsr	l54_0_sr0	none	none	square	ooze	square	none	none
+_dsr	l54_0_sr1	none	none	none	square	none	none	none
+_dsr	l54_0_sr2	none	none	none	square	square	none	none
+_dsr	l54_0_sr3	none	t:ball_gold	t:ball_gold	t:ball_gold	t:ball_gold	t:ball_gold	none
+_dsr	l54_0_sr4	none	none	t:ball_gold	t:ball_gold	t:ball_gold	none	none
+_dlr	l54_0	0	X	X	X	X	0	l54_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_0	1	X	X	X	X	0	l54_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_0	2	X	X	X	X	0	l54_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_0	3	X	X	X	X	0	l54_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_0	4	X	X	X	X	0	l54_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l54_1_sr0	t:ball_gold	square	t:ball_gold	none	none	none	none
+_dsr	l54_1_sr1	none	ooze	square	none	none	none	none
+_dlr	l54_1	0	X	X	X	X	0	l54_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_1	1	X	X	X	X	0	l54_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_1	2	X	X	X	X	0	l54_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l54_2_sr0	none	none	square	ooze	square	none	none
+_dsr	l54_2_sr1	none	none	none	square	none	none	none
+_dlr	l54_2	0	X	X	X	X	0	l54_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l54_2	1	X	X	X	X	0	l54_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	54	main	clearAll	200	400	10	800	35	5875	43	11750	4	3	1	5	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l54_0,l54_1,l54_2

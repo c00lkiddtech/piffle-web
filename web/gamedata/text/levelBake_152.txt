@@ -1,0 +1,12 @@
+_dbc	l152_0_ct0	0	0	0	100	30	75	0
+_dbc	l152_0_ct1	0	0	0	50	100	0	0
+_dbp	l152_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l152_0_bs0	square	100	angle	25	scatter	100	rotating	100	pinata	100
+_dbsv1	l152_0_bs1	square	100	angle	25
+_dsr	l152_0_sr0	polymorph:scatter	bombsquare	none	polymorph:pinata	none	plusonepowerup	polymorph:bombsquare
+_dlr	l152_0	0	X	X	X	X	0	l152_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l152_0	1	l152_0_ct0	l152_0_ps0	l152_0_bs0	l152_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l152_0	2	l152_0_ct1	l152_0_ps0	l152_0_bs1	l152_0_sec08	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	152	main	clearAll	2600	5000	12	9700	35	16250	43	32500	10	3	1	7	12	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l152_0,l152_0,l152_0,l152_0
+_brec	152	superpiffle

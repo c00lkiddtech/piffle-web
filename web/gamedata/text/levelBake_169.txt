@@ -1,0 +1,10 @@
+_dbc	l169_0_ct0	0	0	0	100	100	0	0
+_dbc	l169_0_ct1	0	0	0	100	100	100	0
+_dbp	l169_0_ps0	100	100	100	100	0	0	0
+_dbp	l169_0_ps1	100	100	100	100	100	100	100
+_dbsv1	l169_0_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	20	armouredsquaretwosides	100	polymorph:none	100
+_dbsv1	l169_0_bs1	bombsquare	100	bombhorizontal	100	bombvertical	100	plusonepowerup	100	pinata	100	polymorph:none	100
+_dlr	l169_0	0	l169_0_ct0	l169_0_ps0	l169_0_bs0	l169_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l169_0	1	l169_0_ct1	l169_0_ps1	l169_0_bs1	l169_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	169	main	clearAll	6500	14500	22	20500	35	42500	43	85000	9	3	1	10	35	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l169_0,l169_0,l169_0,l169_0,l169_0,l169_0,l169_0,l169_0,l169_0,l169_0,l169_0

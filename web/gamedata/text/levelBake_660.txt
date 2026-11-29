@@ -1,0 +1,22 @@
+_dbc	l660_0_ct0	0	0	0	0	100	100	100
+_dbp	l660_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l660_0_bs0	square	30	anchor	100
+_dlr	l660_0	0	l660_0_ct0	l660_0_ps0	l660_0_bs0	l660_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l660_1_ct0	0	0	0	100	100	100	0
+_dbp	l660_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l660_1_bs0	square	80	angle	65	none:knock	100	knock	75
+_dbsv1	l660_1_sec0	anchor	100
+_dlr	l660_1	0	l660_1_ct0	l660_1_ps0	l660_1_bs0	l660_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l660_2_ct0	0	0	0	100	100	0	0
+_dbp	l660_2_ps0	100	100	100	100	70	45	0
+_dbsv1	l660_2_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	l660_2_sec0
+_dlr	l660_2	0	l660_2_ct0	l660_2_ps0	l660_2_bs0	l660_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l660_2	1	l660_2_ct0	l660_2_ps0	l660_2_bs0	l660_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l660_2	2	l660_2_ct0	l660_2_ps0	l660_2_bs0	l660_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l660_2	3	l660_2_ct0	l660_2_ps0	l660_2_bs0	l660_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l660_2	4	l660_2_ct0	l660_2_ps0	l660_2_bs0	l660_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	660	main	clearAll	2641	13205	22	39615	8	66025	11	132050	11	3	1	23	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l660_0,l660_1,l660_2,l660_0,l660_1,l660_2,l660_0,l660_1,l660_0,l660_2

@@ -1,0 +1,20 @@
+_dbc	l52_0_ct0	0	0	100	100	25	0	100
+_dbc	l52_0_ct1	0	0	100	100	5	100	100
+_dbp	l52_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l52_0_bs0	square	100	angle	25	bombsquare	100	bombhorizontal	100	bombvertical	100	plusonepowerup	100	goldballcrate	25
+_dbsv1	l52_0_bs1	square	100	angle	25	bombsquare	100	bombhorizontal	100	bombvertical	100	randomizer	100	plusonepowerup	100
+_dsr	l52_0_sr0	none	plusonepowerup	none	none	none	plusonepowerup	none
+_dlr	l52_0	0	X	X	X	X	0	l52_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l52_0	1	l52_0_ct0	l52_0_ps0	l52_0_bs0	l52_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l52_0	2	l52_0_ct1	l52_0_ps0	l52_0_bs1	l52_0_sec08	0.50	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l52_1_sr0	none	none	none	ooze	none	none	none
+_dlr	l52_1	0	X	X	X	X	0	l52_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l52_2_ct0	0	0	100	100	100	100	100
+_dbp	l52_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l52_2_bs0	pinata	100	square	100	angle	100	scatter	100	bombsquare	100	bombhorizontal	100	bombvertical	100	iceleftright	100	ooze	100
+_dlr	l52_2	0	l52_2_ct0	l52_2_ps0	l52_2_bs0	l52_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	52	main	oozes	500	2000	12	4500	21	5400	26	10800	7	3	1	5	6	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l52_0,l52_1,l52_2,l52_2,l52_2,l52_0,l52_2,l52_1,l52_2
+_brec	52	superpiffle

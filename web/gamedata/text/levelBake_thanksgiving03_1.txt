@@ -1,0 +1,20 @@
+_dbc	lthanksgiving03_1_0_ct0	0	0	0	100	100	100	0
+_dbp	lthanksgiving03_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lthanksgiving03_1_0_bs0	square	20	bombsquare	100	none:knock	100	knock	100
+_dbsv1	lthanksgiving03_1_0_sec0	bombsquare	100
+_dlr	lthanksgiving03_1_0	0	lthanksgiving03_1_0_ct0	lthanksgiving03_1_0_ps0	lthanksgiving03_1_0_bs0	lthanksgiving03_1_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lthanksgiving03_1_1_ct0	0	0	0	0	100	100	0
+_dbp	lthanksgiving03_1_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lthanksgiving03_1_1_bs0	angle	10	plusonepowerup	100
+_dlr	lthanksgiving03_1_1	0	lthanksgiving03_1_1_ct0	lthanksgiving03_1_1_ps0	lthanksgiving03_1_1_bs0	lthanksgiving03_1_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lthanksgiving03_1_2_ct0	0	0	0	100	100	100	0
+_dbc	lthanksgiving03_1_2_ct1	0	0	0	0	100	0	0
+_dbp	lthanksgiving03_1_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lthanksgiving03_1_2_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	lthanksgiving03_1_2_bs1	square	100	angle	25	bombsquare	100
+_dlr	lthanksgiving03_1_2	0	lthanksgiving03_1_2_ct0	lthanksgiving03_1_2_ps0	lthanksgiving03_1_2_bs0	lthanksgiving03_1_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lthanksgiving03_1_2	1	lthanksgiving03_1_2_ct1	lthanksgiving03_1_2_ps0	lthanksgiving03_1_2_bs1	lthanksgiving03_1_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	thanksgiving03	pineapples	2179	10895	18	32685	8	54475	11	108950	10	3	1	22	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lthanksgiving03_1_0,lthanksgiving03_1_1,lthanksgiving03_1_2,lthanksgiving03_1_0,lthanksgiving03_1_2,lthanksgiving03_1_1,lthanksgiving03_1_0,lthanksgiving03_1_2,lthanksgiving03_1_2,lthanksgiving03_1_0,lthanksgiving03_1_2,lthanksgiving03_1_1,lthanksgiving03_1_2

@@ -1,0 +1,41 @@
+_dbc	larieleventmap1_157_0_ct0	0	0	100	0	0	0	0
+_dbc	larieleventmap1_157_0_ct1	0	0	100	100	0	0	0
+_dbp	larieleventmap1_157_0_ps0	100	100	100	0	0	0	0
+_dbp	larieleventmap1_157_0_ps1	100	100	100	100	0	0	0
+_dbsv1	larieleventmap1_157_0_bs0	square	100	angle	100
+_dbsv1	larieleventmap1_157_0_bs1	square	100	squareveryhard	100
+_dlr	larieleventmap1_157_0	0	larieleventmap1_157_0_ct0	larieleventmap1_157_0_ps0	larieleventmap1_157_0_bs0	larieleventmap1_157_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_157_0	1	larieleventmap1_157_0_ct1	larieleventmap1_157_0_ps1	larieleventmap1_157_0_bs1	larieleventmap1_157_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_157_1_ct0	0	0	100	100	100	100	0
+_dbp	larieleventmap1_157_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_157_1_bs0	polymorph	100
+_dbsv1	larieleventmap1_157_1_sec0	goldballcrate	100	squareveryhard	100	bombsquare	100	plusonepowerup	100
+_dlr	larieleventmap1_157_1	0	larieleventmap1_157_1_ct0	larieleventmap1_157_1_ps0	larieleventmap1_157_1_bs0	larieleventmap1_157_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_157_2_ct0	0	0	0	100	100	100	80
+_dbp	larieleventmap1_157_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_157_2_bs0	angle	25	squarehard	100
+_dlr	larieleventmap1_157_2	0	larieleventmap1_157_2_ct0	larieleventmap1_157_2_ps0	larieleventmap1_157_2_bs0	larieleventmap1_157_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_157_3_ct0	0	0	0	0	0	100	40
+_dbc	larieleventmap1_157_3_ct1	0	0	0	100	0	0	0
+_dbp	larieleventmap1_157_3_ps0	120	120	100	80	100	120	120
+_dbsv1	larieleventmap1_157_3_bs0	squareveryhard	100	squarehard	100
+_dlr	larieleventmap1_157_3	0	larieleventmap1_157_3_ct0	larieleventmap1_157_3_ps0	larieleventmap1_157_3_bs0	larieleventmap1_157_3_sec06	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+_dlr	larieleventmap1_157_3	1	larieleventmap1_157_3_ct1	larieleventmap1_157_3_ps0	larieleventmap1_157_3_bs0	larieleventmap1_157_3_sec07	0.00	none	1.00	5	1.00	1.00	2.20	3.10
+
+_dbc	larieleventmap1_157_4_ct0	0	0	0	0	100	100	0
+_dbp	larieleventmap1_157_4_ps0	100	100	100	100	100	100	100
+_dbsv1	larieleventmap1_157_4_bs0	square	100	squarehard	20	bombsquare	60
+_dlr	larieleventmap1_157_4	0	larieleventmap1_157_4_ct0	larieleventmap1_157_4_ps0	larieleventmap1_157_4_bs0	larieleventmap1_157_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieleventmap1_157_5_ct0	0	0	30	80	25	20	0
+_dbp	larieleventmap1_157_5_ps0	35	100	90	70	90	100	35
+_dbsv1	larieleventmap1_157_5_bs0	square	100
+_dbsv1	larieleventmap1_157_5_bs1	square	100	angle	100
+_dlr	larieleventmap1_157_5	0	larieleventmap1_157_5_ct0	larieleventmap1_157_5_ps0	larieleventmap1_157_5_bs0	larieleventmap1_157_5_sec06	0.00	none	0.00	5	1.00	0.00	1.50	2.00
+_dlr	larieleventmap1_157_5	1	larieleventmap1_157_5_ct0	larieleventmap1_157_5_ps0	larieleventmap1_157_5_bs1	larieleventmap1_157_5_sec07	0.00	none	0.38	5	1.00	1.00	1.50	2.00
+
+_dlv3	157	arieleventmap1	clearAll	3529	17645	24	52935	8	88225	11	176450	10	4	1	17	10	4|4|10|0|10|none|0.2|0.2|0.5|0.5|2|4|?|8|14|14|40|?square?squareVeryHard?bombSquare?|	larieleventmap1_157_0,larieleventmap1_157_1,larieleventmap1_157_2,larieleventmap1_157_1,larieleventmap1_157_2,larieleventmap1_157_2,larieleventmap1_157_2,larieleventmap1_157_1,larieleventmap1_157_2,larieleventmap1_157_3,larieleventmap1_157_1,larieleventmap1_157_2,larieleventmap1_157_4,larieleventmap1_157_5,larieleventmap1_157_4,larieleventmap1_157_1,larieleventmap1_157_4,larieleventmap1_157_1,larieleventmap1_157_4,larieleventmap1_157_4,larieleventmap1_157_2
+_brec	arieleventmap1_157	bouncevision

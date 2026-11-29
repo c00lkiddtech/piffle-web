@@ -1,0 +1,22 @@
+_dbc	l759_0_ct0	0	0	0	100	100	0	0
+_dbc	l759_0_ct1	0	0	0	100	100	100	0
+_dbp	l759_0_ps0	100	100	100	100	0	0	0
+_dbp	l759_0_ps1	100	100	100	100	100	100	100
+_dbsv1	l759_0_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	20	armouredsquaretwosides	100	polymorph:none	100
+_dbsv1	l759_0_bs1	bombsquare	100	bombhorizontal	100	bombvertical	100	plusonepowerup	100	pinata	100	polymorph:none	100
+_dlr	l759_0	0	l759_0_ct0	l759_0_ps0	l759_0_bs0	l759_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l759_0	1	l759_0_ct1	l759_0_ps1	l759_0_bs1	l759_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l759_1_ct0	0	0	0	85	75	75	65
+_dbp	l759_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l759_1_bs0	iceleftright	100	armouredsquareoneside	100
+_dlr	l759_1	0	l759_1_ct0	l759_1_ps0	l759_1_bs0	l759_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l759_2_ct0	0	0	100	100	100	100	0
+_dbp	l759_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l759_2_bs0	square	100	angle	50	knock	100	armouredsquareoneside	70	armouredsquaretwosides	75	armouredangle	75
+_dbsv1	l759_2_sec0	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100
+_dlr	l759_2	0	l759_2_ct0	l759_2_ps0	l759_2_bs0	l759_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	759	main	clearAll	2509	12545	22	37635	8	62725	11	125450	13	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l759_0,l759_1,l759_2,l759_1,l759_0,l759_0,l759_1,l759_1,l759_1,l759_2,l759_0,l759_1,l759_1,l759_0,l759_2,l759_1,l759_1
+_brec	759	canofballs

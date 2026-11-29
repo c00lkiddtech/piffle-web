@@ -1,0 +1,9 @@
+_dbc	lquestgenericpineapple_1_0_ct0	0	0	0	100	100	100	0
+_dbc	lquestgenericpineapple_1_0_ct1	0	0	0	0	100	0	0
+_dbp	lquestgenericpineapple_1_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericpineapple_1_0_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	lquestgenericpineapple_1_0_bs1	square	100	angle	25	bombsquare	100
+_dlr	lquestgenericpineapple_1_0	0	lquestgenericpineapple_1_0_ct0	lquestgenericpineapple_1_0_ps0	lquestgenericpineapple_1_0_bs0	lquestgenericpineapple_1_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	lquestgenericpineapple_1_0	1	lquestgenericpineapple_1_0_ct1	lquestgenericpineapple_1_0_ps0	lquestgenericpineapple_1_0_bs1	lquestgenericpineapple_1_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	1	questgenericpineapple	pineapples	1278	6390	16	19170	15	31950	18	63900	10	3	1	11	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0,lquestgenericpineapple_1_0

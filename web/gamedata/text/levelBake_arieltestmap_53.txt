@@ -1,0 +1,13 @@
+_dbc	larieltestmap_53_0_ct0	0	0	0	0	100	0	0
+_dbp	larieltestmap_53_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_53_0_bs0	square	25	squarehard	40	angle	25	bombsquare	10	armouredsquaretwosides	100	plusonepowerup	10
+_dlr	larieltestmap_53_0	0	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	1	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	2	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	3	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	4	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	5	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	6	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_53_0	7	larieltestmap_53_0_ct0	larieltestmap_53_0_ps0	larieltestmap_53_0_bs0	larieltestmap_53_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	53	arieltestmap	clearAll	2500	4500	16	7000	8	2825	11	5650	9	3	1	11	16	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|5|5|10|?armouredSquareTwoSides?ooze?squareVeryHard?|	larieltestmap_53_0,larieltestmap_53_0

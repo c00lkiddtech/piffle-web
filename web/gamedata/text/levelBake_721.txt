@@ -1,0 +1,24 @@
+_dbc	l721_0_ct0	0	0	100	100	100	0	0
+_dbp	l721_0_ps0	100	100	5	100	100	100	100
+_dbsv1	l721_0_bs0	square	100	polymorph:none	100	randomizer	100	polymorph	100
+_dbsv1	l721_0_sec0	pineapple	100
+_dlr	l721_0	0	l721_0_ct0	l721_0_ps0	l721_0_bs0	l721_0_sec0	0.40	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dbc	l721_1_ct0	0	0	0	45	100	100	55
+_dbp	l721_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l721_1_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l721_1_sec0	pineapple	100
+_dlr	l721_1	0	l721_1_ct0	l721_1_ps0	l721_1_bs0	l721_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l721_2_ct0	0	0	0	50	100	80	60
+_dbp	l721_2_ps0	0	100	100	100	100	100	0
+_dbsv1	l721_2_bs0	scatter	100	plusonepowerup	100
+_dlr	l721_2	0	l721_2_ct0	l721_2_ps0	l721_2_bs0	l721_2_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l721_3_ct0	0	0	70	70	100	100	100
+_dbp	l721_3_ps0	5	100	100	100	100	100	20
+_dbsv1	l721_3_bs0	scatter	100	armouredsquareoneside	65	armouredsquaretwosides	100	armouredangle	45
+_dlr	l721_3	0	l721_3_ct0	l721_3_ps0	l721_3_bs0	l721_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	721	main	pineapples	2673	13365	22	40095	8	66825	11	133650	11	3	1	20	32	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|4|6|8|18|?pineapple?scatter?anchor?|	l721_0,l721_1,l721_2,l721_3,l721_0,l721_1,l721_2,l721_3,l721_0,l721_1,l721_0,l721_2,l721_0,l721_1,l721_3,l721_0,l721_2,l721_1,l721_3,l721_1,l721_2,l721_0
+_brec	721	canofballs

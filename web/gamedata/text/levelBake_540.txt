@@ -1,0 +1,22 @@
+_dbc	l540_0_ct0	0	0	0	70	100	100	0
+_dbp	l540_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l540_0_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	l540_0	0	l540_0_ct0	l540_0_ps0	l540_0_bs0	l540_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l540_1_ct0	0	0	0	50	100	80	60
+_dbp	l540_1_ps0	0	100	100	100	100	100	0
+_dbsv1	l540_1_bs0	scatter	100	plusonepowerup	100
+_dlr	l540_1	0	l540_1_ct0	l540_1_ps0	l540_1_bs0	l540_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l540_2_ct0	0	0	100	100	0	0	0
+_dbp	l540_2_ps0	0	100	100	100	100	100	0
+_dbsv1	l540_2_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	l540_2	0	l540_2_ct0	l540_2_ps0	l540_2_bs0	l540_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l540_3_ct0	0	0	50	100	50	0	0
+_dbp	l540_3_ps0	100	100	0	0	0	100	100
+_dbsv1	l540_3_bs0	square	100	armouredsquareoneside	100	ooze	100	armouredsquaretwosides	100
+_dlr	l540_3	0	l540_3_ct0	l540_3_ps0	l540_3_bs0	l540_3_sec07	0.25	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	540	main	pinatas	2043	10215	19	30645	35	51075	43	102150	11	3	1	20	30	4|4|10|50|0|none|0.2|0.6|0.5|0.7|5|8|?pinata?pinata?ooze?|1|3|5|10|?|	l540_0,l540_0,l540_1,l540_2,l540_2,l540_0,l540_3,l540_0,l540_3,l540_2,l540_0,l540_0,l540_0,l540_1,l540_3,l540_1,l540_0,l540_2,l540_3
+_brec	540	superpiffle

@@ -1,0 +1,21 @@
+_dbc	lhalloween03_2_0_ct0	0	0	0	50	100	80	60
+_dbp	lhalloween03_2_0_ps0	0	100	100	100	100	100	0
+_dbsv1	lhalloween03_2_0_bs0	scatter	100	plusonepowerup	100
+_dlr	lhalloween03_2_0	0	lhalloween03_2_0_ct0	lhalloween03_2_0_ps0	lhalloween03_2_0_bs0	lhalloween03_2_0_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_2_1_ct0	0	0	100	100	100	0	0
+_dbp	lhalloween03_2_1_ps0	0	0	100	100	100	0	0
+_dbsv1	lhalloween03_2_1_bs0	iceleftright	100	plusonepowerup	100
+_dlr	lhalloween03_2_1	0	lhalloween03_2_1_ct0	lhalloween03_2_1_ps0	lhalloween03_2_1_bs0	lhalloween03_2_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lhalloween03_2_2_ct0	0	0	0	100	100	100	100
+_dbp	lhalloween03_2_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_2_2_bs0	iceleftright	100
+_dlr	lhalloween03_2_2	0	lhalloween03_2_2_ct0	lhalloween03_2_2_ps0	lhalloween03_2_2_bs0	lhalloween03_2_2_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dbc	lhalloween03_2_3_ct0	0	0	0	0	100	100	100
+_dbp	lhalloween03_2_3_ps0	100	100	100	100	100	100	100
+_dbsv1	lhalloween03_2_3_bs0	angle	100	scatter	100
+_dlr	lhalloween03_2_3	0	lhalloween03_2_3_ct0	lhalloween03_2_3_ps0	lhalloween03_2_3_bs0	lhalloween03_2_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	halloween03	pinatas	1822	9110	18	27330	8	45550	11	91100	11	3	1	16	22	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lhalloween03_2_0,lhalloween03_2_1,lhalloween03_2_2,lhalloween03_2_3,lhalloween03_2_1,lhalloween03_2_2,lhalloween03_2_3,lhalloween03_2_1,lhalloween03_2_2,lhalloween03_2_3,lhalloween03_2_2,lhalloween03_2_1,lhalloween03_2_2,lhalloween03_2_3,lhalloween03_2_2,lhalloween03_2_2,lhalloween03_2_0,lhalloween03_2_2

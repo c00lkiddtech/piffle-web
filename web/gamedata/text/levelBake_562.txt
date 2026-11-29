@@ -1,0 +1,32 @@
+_dbc	l562_0_ct0	0	0	30	85	100	25	0
+_dbp	l562_0_ps0	0	25	100	100	100	30	0
+_dbsv1	l562_0_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l562_0	0	l562_0_ct0	l562_0_ps0	l562_0_bs0	l562_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l562_1_ct0	0	0	0	100	100	0	0
+_dbp	l562_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l562_1_bs0	square	100	angle	25	polymorph	100	hermit	100
+_dbsv1	l562_1_sec0	polymorph	100
+_dlr	l562_1	0	l562_1_ct0	l562_1_ps0	l562_1_bs0	l562_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l562_2_ct0	0	0	0	100	100	100	80
+_dbc	l562_2_ct1	0	0	0	0	100	0	0
+_dbp	l562_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l562_2_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	l562_2_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	l562_2	0	l562_2_ct0	l562_2_ps0	l562_2_bs0	l562_2_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l562_2	1	l562_2_ct1	l562_2_ps0	l562_2_bs1	l562_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l562_3_ct0	0	0	100	100	100	100	0
+_dbp	l562_3_ps0	100	100	100	0	100	100	100
+_dbsv1	l562_3_bs0	polymorph	100	knock	100
+_dbsv1	l562_3_sec0	rotating	100	squareveryhard	100	bombsquare	100	bombvertical	100	iceleftright	100	boulderrolling	100	icerolling	100	pinata	100	armouredsquareoneside	100	armouredsquaretwosides	100	armouredangle	100	shelled	100
+_dlr	l562_3	0	l562_3_ct0	l562_3_ps0	l562_3_bs0	l562_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l562_4_ct0	0	0	0	0	100	100	0
+_dbp	l562_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l562_4_bs0	randomizer	100	plusonepowerup	100	polymorph:none	100	polymorph	100
+_dbsv1	l562_4_sec0	plusonepowerup	100	iceleftright	100
+_dlr	l562_4	0	l562_4_ct0	l562_4_ps0	l562_4_bs0	l562_4_sec0	0.60	none	1.00	5	1.00	0.50	1.50	2.00
+
+_dlv3	562	main	clearAll	1718	8590	17	25770	8	42950	11	85900	11	3	1	17	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l562_0,l562_0,l562_1,l562_2,l562_3,l562_1,l562_2,l562_1,l562_3,l562_0,l562_1,l562_4,l562_3,l562_0,l562_2

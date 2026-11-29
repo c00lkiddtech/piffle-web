@@ -1,0 +1,29 @@
+_dbc	l689_0_ct0	0	10	20	100	100	10	0
+_dbp	l689_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l689_0_bs0	square	100	angle	85	pineapple	40	plusonepowerup	65	polymorph	85	jelly	100	direction	50
+_dbsv1	l689_0_sec0	pineapple	100	direction	100
+_dlr	l689_0	0	l689_0_ct0	l689_0_ps0	l689_0_bs0	l689_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l689_1_ct0	0	0	0	100	100	100	100
+_dbp	l689_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l689_1_bs0	square	100	jelly	100	randomizer	100
+_dlr	l689_1	0	l689_1_ct0	l689_1_ps0	l689_1_bs0	l689_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l689_2_ct0	0	0	0	35	100	100	60
+_dbp	l689_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l689_2_bs0	angle	65	rotating	100	direction	40
+_dlr	l689_2	0	l689_2_ct0	l689_2_ps0	l689_2_bs0	l689_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l689_3_ct0	0	0	0	0	100	100	100
+_dbp	l689_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l689_3_bs0	square	100	jelly	100	plusonepowerup	30
+_dlr	l689_3	0	l689_3_ct0	l689_3_ps0	l689_3_bs0	l689_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l689_4_ct0	0	0	0	45	100	100	55
+_dbp	l689_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l689_4_bs0	square	100	jelly	100	randomizer	20
+_dbsv1	l689_4_sec0	pineapple	100
+_dlr	l689_4	0	l689_4_ct0	l689_4_ps0	l689_4_bs0	l689_4_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	689	main	pineapples	2780	13900	25	41700	8	69500	11	139000	15	3	1	16	38	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l689_0,l689_1,l689_2,l689_3,l689_0,l689_4,l689_4,l689_4,l689_0,l689_0,l689_0,l689_4,l689_0,l689_3,l689_0,l689_3,l689_2,l689_0,l689_0,l689_0,l689_3,l689_4,l689_3,l689_3,l689_2
+_brec	689	canofballs

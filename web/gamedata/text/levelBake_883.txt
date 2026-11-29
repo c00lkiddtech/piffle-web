@@ -1,0 +1,23 @@
+_dbc	l883_0_ct0	0	0	25	100	100	60	0
+_dbp	l883_0_ps0	20	80	75	0	100	85	70
+_dbsv1	l883_0_bs0	square	100	angle	90	gem	40	plusonepowerup	10
+_dlr	l883_0	0	l883_0_ct0	l883_0_ps0	l883_0_bs0	l883_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l883_1_ct0	0	0	0	100	30	75	65
+_dbc	l883_1_ct1	0	0	0	50	100	80	60
+_dbp	l883_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l883_1_bs0	square	100	angle	25
+_dlr	l883_1	0	l883_1_ct0	l883_1_ps0	l883_1_bs0	l883_1_sec06	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l883_1	1	l883_1_ct1	l883_1_ps0	l883_1_bs0	l883_1_sec07	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l883_2_ct0	0	0	0	40	100	80	75
+_dbp	l883_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l883_2_bs0	square	25	angle	25	boulderrolling	100	plusonepowerup	10	squareveryhard	60
+_dlr	l883_2	0	l883_2_ct0	l883_2_ps0	l883_2_bs0	l883_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l883_3_ct0	0	0	100	35	0	0	0
+_dbp	l883_3_ps0	80	80	80	100	100	0	0
+_dbsv1	l883_3_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	l883_3	0	l883_3_ct0	l883_3_ps0	l883_3_bs0	l883_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	883	main	gems	3437	17185	19	51555	8	85925	11	171850	13	3	1	35	32	4|4|0|0|10|none|0.3|0.2|0.5|0.5|2|4|?|4|5|8|24|?gem?square?angle?|	l883_0,l883_0,l883_1,l883_0,l883_2,l883_1,l883_3,l883_0,l883_2,l883_1,l883_0,l883_2,l883_0,l883_1,l883_2

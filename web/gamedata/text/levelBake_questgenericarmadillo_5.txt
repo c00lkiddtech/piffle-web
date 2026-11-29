@@ -1,0 +1,17 @@
+_dbc	lquestgenericarmadillo_5_0_ct0	0	0	30	95	100	50	20
+_dbp	lquestgenericarmadillo_5_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericarmadillo_5_0_bs0	square	100	angle	25	rotating	100	iceleftright	100	shelled	100
+_dlr	lquestgenericarmadillo_5_0	0	lquestgenericarmadillo_5_0_ct0	lquestgenericarmadillo_5_0_ps0	lquestgenericarmadillo_5_0_bs0	lquestgenericarmadillo_5_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericarmadillo_5_1_ct0	0	0	100	100	0	0	0
+_dbp	lquestgenericarmadillo_5_1_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericarmadillo_5_1_bs0	square	100	angle	25	ooze	100
+_dlr	lquestgenericarmadillo_5_1	0	lquestgenericarmadillo_5_1_ct0	lquestgenericarmadillo_5_1_ps0	lquestgenericarmadillo_5_1_bs0	lquestgenericarmadillo_5_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericarmadillo_5_2_ct0	0	0	25	95	75	55	0
+_dbp	lquestgenericarmadillo_5_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericarmadillo_5_2_bs0	square	100	angle	25	jelly	100	shelled	100
+_dlr	lquestgenericarmadillo_5_2	0	lquestgenericarmadillo_5_2_ct0	lquestgenericarmadillo_5_2_ps0	lquestgenericarmadillo_5_2_bs0	lquestgenericarmadillo_5_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	5	questgenericarmadillo	clearAll	1657	8285	20	24855	8	41425	11	82850	13	3	1	15	10	4|4|10|0|10|none|0.5|0.7|0.5|0.7|2|4|?|2|5|5|16|?shelled?iceLeftRight?randomizer?|	lquestgenericarmadillo_5_0,lquestgenericarmadillo_5_1,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_0,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_0,lquestgenericarmadillo_5_0,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_1,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_1,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_1,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_1,lquestgenericarmadillo_5_2,lquestgenericarmadillo_5_2
+_brec	questgenericarmadillo_5	superpiffle

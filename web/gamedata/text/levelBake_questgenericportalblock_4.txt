@@ -1,0 +1,18 @@
+_dbc	lquestgenericportalblock_4_0_ct0	0	0	0	0	100	100	100
+_dbp	lquestgenericportalblock_4_0_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_4_0_bs0	polymorph:none	100	bombsquare	100	square	100	angle	100	squarehard	100	randomizer	75	plusonepowerup	45	polymorph	100
+_dbsv1	lquestgenericportalblock_4_0_sec0	bombsquare	100	randomizer	100	scatter	100	anchor	100
+_dlr	lquestgenericportalblock_4_0	0	lquestgenericportalblock_4_0_ct0	lquestgenericportalblock_4_0_ps0	lquestgenericportalblock_4_0_bs0	lquestgenericportalblock_4_0_sec0	0.15	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_4_1_ct0	0	0	0	0	100	0	0
+_dbp	lquestgenericportalblock_4_1_ps0	60	100	100	80	100	100	100
+_dbsv1	lquestgenericportalblock_4_1_bs0	square	100
+_dlr	lquestgenericportalblock_4_1	0	lquestgenericportalblock_4_1_ct0	lquestgenericportalblock_4_1_ps0	lquestgenericportalblock_4_1_bs0	lquestgenericportalblock_4_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	lquestgenericportalblock_4_2_ct0	0	0	25	100	100	100	40
+_dbp	lquestgenericportalblock_4_2_ps0	100	100	100	100	100	100	100
+_dbsv1	lquestgenericportalblock_4_2_bs0	jelly	100	sinkhole	40
+_dbsv1	lquestgenericportalblock_4_2_sec0	ballcrate	100	angle	100	squareveryhard	100	bombsquare	100	iceleftright	100	boulderrolling	100	plusonepowerup	100
+_dlr	lquestgenericportalblock_4_2	0	lquestgenericportalblock_4_2_ct0	lquestgenericportalblock_4_2_ps0	lquestgenericportalblock_4_2_bs0	lquestgenericportalblock_4_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	4	questgenericportalblock	pineapples	3130	15650	20	46950	8	78250	11	156500	14	3	1	25	28	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	lquestgenericportalblock_4_0,lquestgenericportalblock_4_1,lquestgenericportalblock_4_2,lquestgenericportalblock_4_0,lquestgenericportalblock_4_1,lquestgenericportalblock_4_0,lquestgenericportalblock_4_2,lquestgenericportalblock_4_1,lquestgenericportalblock_4_0,lquestgenericportalblock_4_1,lquestgenericportalblock_4_2,lquestgenericportalblock_4_0,lquestgenericportalblock_4_1,lquestgenericportalblock_4_1,lquestgenericportalblock_4_0,lquestgenericportalblock_4_2,lquestgenericportalblock_4_0,lquestgenericportalblock_4_1,lquestgenericportalblock_4_0,lquestgenericportalblock_4_2

@@ -1,0 +1,16 @@
+_dsr	llunarnewyear02_2_0_sr0	t:ball_standard	none	t:ball_standard	bombsquare	t:ball_standard	none	t:ball_standard
+_dsr	llunarnewyear02_2_0_sr1	none	angle:270	bombsquare	square	bombhorizontal	angle:0	none
+_dsr	llunarnewyear02_2_0_sr2	none	plusonepowerup	t:ball_gold	bombvertical	t:ball_gold	plusonepowerup	none
+_dsr	llunarnewyear02_2_0_sr3	none	squareveryhard	squareveryhard	bombsquare	squareveryhard	squareveryhard	none
+_dsr	llunarnewyear02_2_0_sr4	none	plusonepowerup	bombsquare	bombhorizontal	squareveryhard	plusonepowerup	none
+_dsr	llunarnewyear02_2_0_sr5	none	angle:180	angle:90	t:pineapple	angle:180	angle:90	none
+_dsr	llunarnewyear02_2_0_sr6	none	none	none	none	none	none	none
+_dlr	llunarnewyear02_2_0	0	X	X	X	X	0	llunarnewyear02_2_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	1	X	X	X	X	0	llunarnewyear02_2_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	2	X	X	X	X	0	llunarnewyear02_2_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	3	X	X	X	X	0	llunarnewyear02_2_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	4	X	X	X	X	0	llunarnewyear02_2_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	5	X	X	X	X	0	llunarnewyear02_2_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	llunarnewyear02_2_0	6	X	X	X	X	0	llunarnewyear02_2_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	lunarnewyear02	pineapples	403	2015	7	6045	8	10075	11	20150	13	7	1	9	2	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	llunarnewyear02_2_0

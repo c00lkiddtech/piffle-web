@@ -1,0 +1,28 @@
+_dbc	l711_0_ct0	0	0	30	100	100	50	0
+_dbp	l711_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l711_0_bs0	pinata	100	none:knock	100	knock	100
+_dbsv1	l711_0_sec0	pinata	100
+_dlr	l711_0	0	l711_0_ct0	l711_0_ps0	l711_0_bs0	l711_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l711_1_ct0	0	0	100	100	100	100	0
+_dbp	l711_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l711_1_bs0	square	100	angle	25	bombsquare	100	randomizer	100	plusonepowerup	100	pinata	100	bombhorizontal	100	bombvertical	100
+_dlr	l711_1	0	l711_1_ct0	l711_1_ps0	l711_1_bs0	l711_1_sec07	0.25	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l711_2_ct0	0	0	0	0	100	100	100
+_dbp	l711_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l711_2_bs0	angle	100	pinata	100
+_dlr	l711_2	0	l711_2_ct0	l711_2_ps0	l711_2_bs0	l711_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l711_3_ct0	0	0	0	100	100	100	0
+_dbp	l711_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l711_3_bs0	square	20	bombsquare	100	none:knock	100	knock	100
+_dbsv1	l711_3_sec0	bombsquare	100
+_dlr	l711_3	0	l711_3_ct0	l711_3_ps0	l711_3_bs0	l711_3_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l711_4_ct0	0	0	0	0	100	100	100
+_dbp	l711_4_ps0	100	100	100	100	100	100	100
+_dbsv1	l711_4_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l711_4	0	l711_4_ct0	l711_4_ps0	l711_4_bs0	l711_4_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	711	main	clearAll	2513	12565	20	37695	8	62825	11	125650	8	3	1	16	10	4|4|10|0|10|none|0.5|0.7|0.6|0.7|2|4|?|5|6|9|16|?iceLeftRight?pinata?anchor?|	l711_0,l711_1,l711_2,l711_1,l711_3,l711_1,l711_4,l711_4,l711_4,l711_3,l711_1,l711_1,l711_1,l711_3,l711_2,l711_1,l711_2,l711_0,l711_4,l711_1

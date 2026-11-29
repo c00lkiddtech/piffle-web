@@ -1,0 +1,20 @@
+_dbc	l829_0_ct0	0	0	0	100	100	100	0
+_dbp	l829_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l829_0_bs0	square	100	angle	40	bombsquare	50	pinata	100
+_dbsv1	l829_0_bs1	square	100	angle	40	bombsquare	50	pinata	100	plusonepowerup	30
+_dlr	l829_0	0	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec03	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	1	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec04	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	2	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec05	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	3	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	4	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	5	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec08	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	6	l829_0_ct0	l829_0_ps0	l829_0_bs1	l829_0_sec09	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l829_0	7	l829_0_ct0	l829_0_ps0	l829_0_bs0	l829_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l829_1_ct0	0	0	30	100	100	50	0
+_dbp	l829_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l829_1_bs0	pinata	100	none:knock	100	knock	100
+_dbsv1	l829_1_sec0	pinata	100
+_dlr	l829_1	0	l829_1_ct0	l829_1_ps0	l829_1_bs0	l829_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	829	main	clearAll	3206	16030	25	48090	8	80150	11	160300	12	3	1	10	10	3|3|0|0|10|armouredSquareOneSide|0.2|0.2|0.5|0.5|2|4|?|1|3|75|200|?anchor?pinata?armouredSquareOneSide?|	l829_0,l829_1,l829_0,l829_1,l829_0

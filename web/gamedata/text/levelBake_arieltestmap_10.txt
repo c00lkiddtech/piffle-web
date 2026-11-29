@@ -1,0 +1,24 @@
+_dsr	larieltestmap_10_0_sr0	t:ball_standard	direction:0	armouredsquareoneside:90	armouredsquaretwosides	ooze	direction:0	t:ball_standard
+_dsr	larieltestmap_10_0_sr1	direction:180	direction:0	randomizer	armouredsquaretwosides	armouredangle:0	direction:90	direction:90
+_dsr	larieltestmap_10_0_sr2	direction:0	armouredangle:0	ooze	ooze	t:ball_gold	direction:0	direction:0
+_dsr	larieltestmap_10_0_sr3	direction:270	direction:0	armouredsquareoneside:90	bombvertical	armouredangle:0	direction:270	direction:0
+_dsr	larieltestmap_10_0_sr4	direction:0	direction:90	bombhorizontal	armouredsquaretwosides	armouredsquaretwosides	direction:180	direction:0
+_dsr	larieltestmap_10_0_sr5	direction:90	t:ball_standard	armouredangle:270	armouredsquaretwosides	armouredsquareoneside:270	direction:270	direction:0
+_dsr	larieltestmap_10_0_sr6	direction:270	direction:180	armouredsquaretwosides	armouredangle:0	armouredsquaretwosides	t:ball_standard	direction:90
+_dsr	larieltestmap_10_0_sr7	direction:0	direction:90	armouredangle:270	armouredsquaretwosides	ooze	direction:270	direction:0
+_dsr	larieltestmap_10_0_sr8	t:ball_standard	direction:90	armouredangle:270	armouredsquaretwosides	armouredsquareoneside:270	direction:90	direction:0
+_dsr	larieltestmap_10_0_sr9	direction:180	direction:270	ooze	ooze	ooze	direction:0	direction:0
+_dsr	larieltestmap_10_0_sr10	direction:0	direction:180	armouredsquaretwosides	armouredsquaretwosides	armouredsquareoneside:0	direction:90	direction:0
+_dlr	larieltestmap_10_0	0	X	X	X	X	0	larieltestmap_10_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	1	X	X	X	X	0	larieltestmap_10_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	2	X	X	X	X	0	larieltestmap_10_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	3	X	X	X	X	0	larieltestmap_10_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	4	X	X	X	X	0	larieltestmap_10_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	5	X	X	X	X	0	larieltestmap_10_0_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	6	X	X	X	X	0	larieltestmap_10_0_sr6	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	7	X	X	X	X	0	larieltestmap_10_0_sr7	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	8	X	X	X	X	0	larieltestmap_10_0_sr8	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	9	X	X	X	X	0	larieltestmap_10_0_sr9	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_10_0	10	X	X	X	X	0	larieltestmap_10_0_sr10	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	10	arieltestmap	clearAll	565	2825	11	8475	8	14125	11	28250	7	3	1	10	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_10_0

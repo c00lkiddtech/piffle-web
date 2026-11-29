@@ -1,0 +1,8 @@
+_dbc	l869_0_ct0	0	0	30	55	100	75	0
+_dbp	l869_0_ps0	100	100	100	0	100	100	100
+_dbsv1	l869_0_bs0	square	100	angle	25	bombsquare	100	bombhorizontal	100	bombvertical	100	gem	100	pinata	100	polymorph	100	knock	100
+_dbsv1	l869_0_sec0	bombsquare	100	gem	100	knock	100
+_dlr	l869_0	0	l869_0_ct0	l869_0_ps0	l869_0_bs0	l869_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	869	main	gems	2998	14990	25	44970	8	74950	11	149900	10	3	1	20	16	1|1|0|0|10|none|0.6|0.7|0.6|0.7|3|5|?gem?gem?gem?|3|4|5|10|?gem?gem?|	l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0,l869_0
+_brec	869	superpiffle

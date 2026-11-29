@@ -1,0 +1,8 @@
+_dsr	ltutorial_onboarding_a_piffles_0_sr0	t:ball_standard	none	none	t:ball_standard	t:ball_standard	t:ball_standard	t:ball_standard
+_dsr	ltutorial_onboarding_a_piffles_0_sr1	none	t:ball_standard	none	none	none	none	none
+_dsr	ltutorial_onboarding_a_piffles_0_sr2	none	none	t:ball_standard	none	none	none	none
+_dlr	ltutorial_onboarding_a_piffles_0	0	X	X	X	X	0	ltutorial_onboarding_a_piffles_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ltutorial_onboarding_a_piffles_0	1	X	X	X	X	0	ltutorial_onboarding_a_piffles_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	ltutorial_onboarding_a_piffles_0	2	X	X	X	X	0	ltutorial_onboarding_a_piffles_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	tutorial_onboarding_a_piffles	main	clearAll	5	25	3	50	8	2825	11	5650	1	3	1	-1	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ltutorial_onboarding_a_piffles_0

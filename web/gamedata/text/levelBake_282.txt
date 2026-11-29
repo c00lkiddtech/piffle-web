@@ -1,0 +1,19 @@
+_dbc	l282_0_ct0	0	0	0	100	100	100	0
+_dbp	l282_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l282_0_bs0	square	100	randomizer	100	plusonepowerup	100
+_dlr	l282_0	0	l282_0_ct0	l282_0_ps0	l282_0_bs0	l282_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l282_1_ct0	0	0	100	100	45	0	0
+_dbp	l282_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l282_1_bs0	square	60	iceleftright	100
+_dlr	l282_1	0	l282_1_ct0	l282_1_ps0	l282_1_bs0	l282_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l282_2_sr0	angle:270	iceleftright	none	none	none	none	angle:0
+_dlr	l282_2	0	X	X	X	X	0	l282_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l282_3_ct0	0	0	100	100	100	100	0
+_dbp	l282_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l282_3_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	l282_3	0	l282_3_ct0	l282_3_ps0	l282_3_bs0	l282_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	282	main	clearAll	1350	5500	14	8000	13	15150	16	30300	13	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l282_0,l282_1,l282_2,l282_1,l282_0,l282_3,l282_1,l282_0,l282_0,l282_1,l282_2,l282_0,l282_3,l282_1

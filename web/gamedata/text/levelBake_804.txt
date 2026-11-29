@@ -1,0 +1,26 @@
+_dbc	l804_0_ct0	0	0	25	100	100	25	0
+_dbp	l804_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l804_0_bs0	square	100	angle	100	direction	40	squareveryhard	100	pinata	100
+_dlr	l804_0	0	l804_0_ct0	l804_0_ps0	l804_0_bs0	l804_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l804_1_ct0	0	0	100	100	0	0	0
+_dbp	l804_1_ps0	0	0	0	0	100	100	100
+_dbsv1	l804_1_bs0	square	100	bombsquare	100
+_dlr	l804_1	0	l804_1_ct0	l804_1_ps0	l804_1_bs0	l804_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l804_2_ct0	0	0	0	0	100	100	100
+_dbp	l804_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l804_2_bs0	square	100	angle	25	squarehard	100	squareveryhard	100	bombhorizontal	100	scatter	100
+_dlr	l804_2	0	l804_2_ct0	l804_2_ps0	l804_2_bs0	l804_2_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l804_3_ct0	0	0	0	100	100	100	0
+_dbp	l804_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l804_3_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l804_3	0	l804_3_ct0	l804_3_ps0	l804_3_bs0	l804_3_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l804_4_ct0	0	0	75	100	100	55	20
+_dbp	l804_4_ps0	100	100	100	0	100	100	100
+_dbsv1	l804_4_bs0	square	100	angle	75	squareveryhard	70	pinata	85	painting	30
+_dlr	l804_4	0	l804_4_ct0	l804_4_ps0	l804_4_bs0	l804_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	804	main	painting	6109	30545	25	91635	8	152725	11	305450	20	3	1	40	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l804_0,l804_1,l804_2,l804_0,l804_3,l804_4,l804_1,l804_3,l804_0,l804_4,l804_3,l804_4,l804_1,l804_0,l804_4,l804_3,l804_0,l804_4,l804_3,l804_2,l804_4,l804_1,l804_4,l804_2,l804_3

@@ -1,0 +1,20 @@
+_dbc	l530_0_ct0	0	0	0	100	100	100	80
+_dbc	l530_0_ct1	0	0	0	0	100	0	0
+_dbp	l530_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l530_0_bs0	square	100	angle	25	squarehard	100	bombsquare	100
+_dbsv1	l530_0_bs1	square	100	angle	25	bombsquare	100	randomizer	100
+_dlr	l530_0	0	l530_0_ct0	l530_0_ps0	l530_0_bs0	l530_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l530_0	1	l530_0_ct1	l530_0_ps0	l530_0_bs1	l530_0_sec07	0.35	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l530_1_ct0	0	0	100	100	100	100	0
+_dbp	l530_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l530_1_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	l530_1	0	l530_1_ct0	l530_1_ps0	l530_1_bs0	l530_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l530_2_ct0	0	0	0	100	100	100	100
+_dbp	l530_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l530_2_bs0	iceleftright	100
+_dlr	l530_2	0	l530_2_ct0	l530_2_ps0	l530_2_bs0	l530_2_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dlv3	530	main	clearAll	1728	8640	17	25920	16	43200	20	86400	13	3	1	19	10	4|4|0|0|10|none|0.2|0.2|0.5|0.5|2|4|?|2|5|5|25|?scatter?squareVeryHard?boulderRolling?|	l530_0,l530_1,l530_2,l530_0,l530_1,l530_2,l530_0,l530_2,l530_0,l530_2,l530_1,l530_0
+_brec	530	canofballs

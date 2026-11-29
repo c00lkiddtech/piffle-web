@@ -1,0 +1,31 @@
+_dbc	larieltestmap_69_0_ct0	0	0	0	100	100	100	0
+_dbp	larieltestmap_69_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_69_0_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	larieltestmap_69_0	0	larieltestmap_69_0_ct0	larieltestmap_69_0_ps0	larieltestmap_69_0_bs0	larieltestmap_69_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_69_1_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_69_1_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_69_1_bs0	square	100
+_dlr	larieltestmap_69_1	0	larieltestmap_69_1_ct0	larieltestmap_69_1_ps0	larieltestmap_69_1_bs0	larieltestmap_69_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_69_2_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_69_2_ps0	100	100	100	100	100	0	100
+_dbsv1	larieltestmap_69_2_bs0	square	100
+_dlr	larieltestmap_69_2	0	larieltestmap_69_2_ct0	larieltestmap_69_2_ps0	larieltestmap_69_2_bs0	larieltestmap_69_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_69_3_ct0	0	0	0	100	100	100	0
+_dbp	larieltestmap_69_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_69_3_bs0	square	100	boulderrolling	100	icerolling	100
+_dlr	larieltestmap_69_3	0	larieltestmap_69_3_ct0	larieltestmap_69_3_ps0	larieltestmap_69_3_bs0	larieltestmap_69_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_69_4_ct0	0	0	0	0	100	0	0
+_dbp	larieltestmap_69_4_ps0	100	100	80	100	100	100	80
+_dbsv1	larieltestmap_69_4_bs0	square	100
+_dlr	larieltestmap_69_4	0	larieltestmap_69_4_ct0	larieltestmap_69_4_ps0	larieltestmap_69_4_bs0	larieltestmap_69_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_69_5_ct0	0	0	0	0	100	0	0
+_dbp	larieltestmap_69_5_ps0	60	100	100	80	100	100	100
+_dbsv1	larieltestmap_69_5_bs0	square	100
+_dlr	larieltestmap_69_5	0	larieltestmap_69_5_ct0	larieltestmap_69_5_ps0	larieltestmap_69_5_bs0	larieltestmap_69_5_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	69	arieltestmap	clearAll	996	4980	13	14940	8	24900	11	49800	10	3	1	14	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_69_0,larieltestmap_69_1,larieltestmap_69_0,larieltestmap_69_2,larieltestmap_69_3,larieltestmap_69_4,larieltestmap_69_0,larieltestmap_69_5,larieltestmap_69_3,larieltestmap_69_3,larieltestmap_69_0,larieltestmap_69_0,larieltestmap_69_3

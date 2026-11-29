@@ -1,0 +1,14 @@
+_dbc	l895_0_ct0	0	0	35	100	100	60	0
+_dbp	l895_0_ps0	20	80	75	0	100	85	45
+_dbsv1	l895_0_bs0	square	100	angle	65	plusonepowerup	10	squarehard	60	squareveryhard	60	polymorph	50
+_dbsv1	l895_0_sec0	gem	100	randomizer	15	plusonepowerup	15
+_dlr	l895_0	0	l895_0_ct0	l895_0_ps0	l895_0_bs0	l895_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l895_1_ct0	0	0	30	100	100	70	0
+_dbp	l895_1_ps0	100	100	100	0	100	100	100
+_dbsv1	l895_1_bs0	angle	25	squareveryhard	100	polymorph	100
+_dbsv1	l895_1_sec0	bombhorizontal	100	iceleftright	100	boulderrolling	100	icerolling	105	pinata	100	anchor	100
+_dlr	l895_1	0	l895_1_ct0	l895_1_ps0	l895_1_bs0	l895_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	895	main	gems	5098	25490	25	76470	8	127450	11	254900	15	4	1	29	35	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l895_0,l895_1,l895_0,l895_0,l895_0,l895_0,l895_1,l895_0,l895_1,l895_0,l895_1,l895_0,l895_1,l895_1,l895_1,l895_1,l895_0,l895_1,l895_1,l895_1,l895_1,l895_0,l895_1,l895_1,l895_0
+_brec	895	bouncevision

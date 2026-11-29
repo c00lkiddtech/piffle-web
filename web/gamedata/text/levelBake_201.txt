@@ -1,0 +1,23 @@
+_dsr	l201_0_sr0	randomizer	polymorph:squareveryhard	bombhorizontal	randomizer	bombhorizontal	polymorph:rotating	randomizer
+_dsr	l201_0_sr1	none	randomizer	polymorph:iceleftright	bombhorizontal	polymorph:armouredsquareoneside	randomizer	none
+_dsr	l201_0_sr2	randomizer	bombhorizontal	polymorph:scatter	randomizer	polymorph:boulderrolling	bombhorizontal	randomizer
+_dsr	l201_0_sr3	randomizer	polymorph:icerolling	bombhorizontal	polymorph:squareveryhard	bombhorizontal	polymorph:plusonepowerup	randomizer
+_dsr	l201_0_sr4	none	randomizer	polymorph:angle	bombhorizontal	polymorph:goldballcrate	randomizer	none
+_dlr	l201_0	0	X	X	X	X	0	l201_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l201_0	1	X	X	X	X	0	l201_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l201_0	2	X	X	X	X	0	l201_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l201_0	3	X	X	X	X	0	l201_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l201_0	4	X	X	X	X	0	l201_0_sr4	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l201_1_ct0	0	0	0	100	0	0	0
+_dbp	l201_1_ps0	0	0	0	100	100	100	100
+_dbsv1	l201_1_bs0	square	100
+_dlr	l201_1	0	l201_1_ct0	l201_1_ps0	l201_1_bs0	l201_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l201_2_ct0	0	0	0	100	0	0	0
+_dbp	l201_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l201_2_bs0	square	100
+_dlr	l201_2	0	l201_2_ct0	l201_2_ps0	l201_2_bs0	l201_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	201	main	clearAll	400	1600	12	5500	8	23650	11	47300	12	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l201_0,l201_1,l201_2,l201_0
+_brec	201	bouncevision

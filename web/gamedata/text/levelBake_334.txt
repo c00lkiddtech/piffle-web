@@ -1,0 +1,22 @@
+_dbc	l334_0_ct0	0	0	0	20	100	100	40
+_dbp	l334_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l334_0_bs0	square	100	squareveryhard	100	knock	100
+_dbsv1	l334_0_sec0	square	100	angle	100
+_dlr	l334_0	0	l334_0_ct0	l334_0_ps0	l334_0_bs0	l334_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l334_1_ct0	0	0	0	100	100	100	0
+_dbp	l334_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l334_1_bs0	square	100	plusonepowerup	100	angle	100	squareveryhard	100
+_dlr	l334_1	0	l334_1_ct0	l334_1_ps0	l334_1_bs0	l334_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l334_2_ct0	0	0	0	100	0	0	0
+_dbp	l334_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l334_2_bs0	square	100
+_dlr	l334_2	0	l334_2_ct0	l334_2_ps0	l334_2_bs0	l334_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l334_3_ct0	0	100	35	0	0	0	0
+_dbp	l334_3_ps0	75	60	70	30	0	0	0
+_dbsv1	l334_3_bs0	square	100	angle	25
+_dlr	l334_3	0	l334_3_ct0	l334_3_ps0	l334_3_bs0	l334_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	334	main	clearAll	8500	22500	22	38500	8	58850	11	117700	9	4	1	14	16	4|4|0|10|10|none|0.2|0.2|0.5|0.5|3|6|?scatter?rotating?pinata?|3|6|10|21|?iceLeftRight?ooze?rotating?|	l334_0,l334_1,l334_2,l334_1,l334_0,l334_3,l334_1,l334_0,l334_1,l334_0,l334_1,l334_0,l334_3,l334_3,l334_0,l334_1,l334_1,l334_0,l334_1,l334_0,l334_1,l334_3

@@ -1,0 +1,23 @@
+_dbc	l790_0_ct0	0	0	0	25	100	100	25
+_dbp	l790_0_ps0	55	100	100	15	100	100	100
+_dbsv1	l790_0_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	l790_0	0	l790_0_ct0	l790_0_ps0	l790_0_bs0	l790_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l790_1_ct0	0	0	100	100	100	100	0
+_dbp	l790_1_ps0	0	0	30	100	100	100	100
+_dbsv1	l790_1_bs0	angle	100	knock	90	bombsquare	100	pinata	100
+_dbsv1	l790_1_sec0	square	100	squareveryhard	85	pinata	80
+_dlr	l790_1	0	l790_1_ct0	l790_1_ps0	l790_1_bs0	l790_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l790_2_ct0	0	0	100	100	100	0	0
+_dbp	l790_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l790_2_bs0	square	100	angle	25	rotating	100	boulderrolling	100	painting	100
+_dlr	l790_2	0	l790_2_ct0	l790_2_ps0	l790_2_bs0	l790_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l790_3_ct0	0	0	45	70	80	60	0
+_dbp	l790_3_ps0	25	100	100	30	100	100	100
+_dbsv1	l790_3_bs0	square	100	angle	100	rotating	100	bombsquare	100	icerolling	80	pinata	100	armouredsquaretwosides	55	jelly	80
+_dlr	l790_3	0	l790_3_ct0	l790_3_ps0	l790_3_bs0	l790_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	790	main	painting	3883	19415	25	58245	8	97075	11	194150	12	3	1	25	16	4|4|10|0|0|painting|0.2|0.2|0.9000001|1|2|4|?|1|3|5|10|?|	l790_0,l790_1,l790_2,l790_3,l790_2,l790_3,l790_0,l790_3,l790_2,l790_3,l790_0,l790_1,l790_3,l790_2,l790_3,l790_0,l790_0,l790_3,l790_2,l790_3,l790_2,l790_1,l790_3,l790_2,l790_3
+_brec	790	superpiffle

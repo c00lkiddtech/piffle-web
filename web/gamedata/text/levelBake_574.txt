@@ -1,0 +1,16 @@
+_dbc	l574_0_ct0	0	0	100	100	100	100	0
+_dbp	l574_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l574_0_bs0	square	100	angle	25	rotating	100	bombsquare	100	icerolling	100	pinata	100	armouredsquaretwosides	100	jelly	100
+_dlr	l574_0	0	l574_0_ct0	l574_0_ps0	l574_0_bs0	l574_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l574_1_ct0	0	0	0	0	0	100	100
+_dbp	l574_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l574_1_bs0	bombhorizontal	100	bombvertical	100
+_dlr	l574_1	0	l574_1_ct0	l574_1_ps0	l574_1_bs0	l574_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l574_2_ct0	0	0	30	85	100	25	0
+_dbp	l574_2_ps0	0	25	100	100	100	30	0
+_dbsv1	l574_2_bs0	square	100	angle	75	sinkhole	75	squarehard	50	squareveryhard	25
+_dlr	l574_2	0	l574_2_ct0	l574_2_ps0	l574_2_bs0	l574_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	574	main	pinatas	2478	12390	16	37170	8	61950	11	123900	13	3	1	29	40	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l574_0,l574_0,l574_1,l574_2,l574_0,l574_0,l574_1,l574_0,l574_0,l574_2,l574_1,l574_2,l574_0,l574_0,l574_0,l574_2

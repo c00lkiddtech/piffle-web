@@ -1,0 +1,6 @@
+_dsr	larieltestmap_41_0_sr0	none	none	none	ooze	none	none	none
+_dlr	larieltestmap_41_0	0	X	X	X	X	0	larieltestmap_41_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_41_0	1	X	X	X	X	0	larieltestmap_41_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_41_0	2	X	X	X	X	0	larieltestmap_41_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	41	arieltestmap	clearAll	50	100	3	150	8	2825	11	5650	15	4	1	21	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_41_0

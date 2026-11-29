@@ -1,0 +1,6 @@
+_dbc	larieltestmap_65_0_ct0	0	0	100	0	0	0	0
+_dbp	larieltestmap_65_0_ps0	80	80	80	100	100	0	0
+_dbsv1	larieltestmap_65_0_bs0	square	100	angle	25	squarehard	100	squareveryhard	100
+_dlr	larieltestmap_65_0	0	larieltestmap_65_0_ct0	larieltestmap_65_0_ps0	larieltestmap_65_0_bs0	larieltestmap_65_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	65	arieltestmap	clearAll	6	5	14	15	35	25	43	50	8	3	1	7	16	3|5|0|0|80|none|0.2|0.2|0.5|0.5|2|4|?|3|6|5|18|?square?angle?|	larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0,larieltestmap_65_0

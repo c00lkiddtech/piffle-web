@@ -1,0 +1,19 @@
+_dbc	l390_0_ct0	0	0	30	100	100	50	0
+_dbp	l390_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l390_0_bs0	shelled	100	polymorph	80
+_dbsv1	l390_0_bs1	shelled	100
+_dbsv1	l390_0_bs2	shelled	100	polymorph	10
+_dbsv1	l390_0_sec0	bombsquare	100	ballcrate	100
+_dbsv1	l390_0_sec1	angle	100	bombsquare	40
+_dlr	l390_0	0	l390_0_ct0	l390_0_ps0	l390_0_bs0	l390_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l390_0	1	l390_0_ct0	l390_0_ps0	l390_0_bs1	l390_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l390_0	2	l390_0_ct0	l390_0_ps0	l390_0_bs2	l390_0_sec1	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l390_1_ct0	0	0	30	100	100	50	0
+_dbp	l390_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l390_1_bs0	shelled	100
+_dbsv1	l390_1_sec0
+_dlr	l390_1	0	l390_1_ct0	l390_1_ps0	l390_1_bs0	l390_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	390	main	pinatas	1664	8320	13	24960	8	41600	11	83200	9	3	1	23	20	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l390_0,l390_0,l390_1,l390_1,l390_0,l390_0
+_brec	390	bouncevision

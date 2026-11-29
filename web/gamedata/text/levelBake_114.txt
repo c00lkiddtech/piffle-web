@@ -1,0 +1,31 @@
+_dbc	l114_0_ct0	0	0	0	100	100	0	0
+_dbp	l114_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l114_0_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	l114_0_sec0
+_dlr	l114_0	0	l114_0_ct0	l114_0_ps0	l114_0_bs0	l114_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_0	1	l114_0_ct0	l114_0_ps0	l114_0_bs0	l114_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_0	2	l114_0_ct0	l114_0_ps0	l114_0_bs0	l114_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_0	3	l114_0_ct0	l114_0_ps0	l114_0_bs0	l114_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_0	4	l114_0_ct0	l114_0_ps0	l114_0_bs0	l114_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l114_1_ct0	0	0	0	0	100	100	0
+_dbp	l114_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l114_1_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	l114_1_sec0
+_dlr	l114_1	0	l114_1_ct0	l114_1_ps0	l114_1_bs0	l114_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_1	1	l114_1_ct0	l114_1_ps0	l114_1_bs0	l114_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_1	2	l114_1_ct0	l114_1_ps0	l114_1_bs0	l114_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_1	3	l114_1_ct0	l114_1_ps0	l114_1_bs0	l114_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_1	4	l114_1_ct0	l114_1_ps0	l114_1_bs0	l114_1_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l114_2_ct0	0	0	0	0	0	100	100
+_dbp	l114_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l114_2_bs0	%sb%	iceleftright	15	plusonepowerup	15	armouredsquareoneside	100	angle	15	squarehard	15
+_dbsv1	l114_2_sec0
+_dlr	l114_2	0	l114_2_ct0	l114_2_ps0	l114_2_bs0	l114_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_2	1	l114_2_ct0	l114_2_ps0	l114_2_bs0	l114_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_2	2	l114_2_ct0	l114_2_ps0	l114_2_bs0	l114_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_2	3	l114_2_ct0	l114_2_ps0	l114_2_bs0	l114_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l114_2	4	l114_2_ct0	l114_2_ps0	l114_2_bs0	l114_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	114	main	clearAll	3000	6500	15	9500	8	2825	11	5650	5	3	1	4	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l114_0,l114_1,l114_2

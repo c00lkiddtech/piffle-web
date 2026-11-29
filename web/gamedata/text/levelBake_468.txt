@@ -1,0 +1,11 @@
+_dsr	l468_0_sr0	ooze	hermit:goldballcrate	none	iceleftright	none	hermit:bombsquare	ooze
+_dsr	l468_0_sr1	knock:hermit	none	none	none	none	iceleftright	hermit:polymorph
+_dsr	l468_0_sr2	bombvertical	hermit:ooze	none	none	none	hermit:ooze	plusonepowerup
+_dsr	l468_0_sr3	polymorph:goldballcrate	iceleftright	none	none	iceleftright	none	polymorph:plusonepowerup
+_dlr	l468_0	0	X	X	X	X	0	l468_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l468_0	1	X	X	X	X	0	l468_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l468_0	2	X	X	X	X	0	l468_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l468_0	3	X	X	X	X	0	l468_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	468	main	clearAll	1612	8060	16	24180	8	40300	11	80600	10	3	1	11	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l468_0,l468_0,l468_0,l468_0
+_brec	468	superpiffle

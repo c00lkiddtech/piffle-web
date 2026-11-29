@@ -1,0 +1,25 @@
+_dbc	l186_0_ct0	0	0	0	100	100	50	0
+_dbp	l186_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l186_0_bs0	square	100	angle	100	iceleftright	100	randomizer	100	plusonepowerup	100
+_dlr	l186_0	0	l186_0_ct0	l186_0_ps0	l186_0_bs0	l186_0_sec07	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l186_1_ct0	0	0	100	100	45	0	0
+_dbp	l186_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l186_1_bs0	square	60	iceleftright	100
+_dlr	l186_1	0	l186_1_ct0	l186_1_ps0	l186_1_bs0	l186_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l186_2_ct0	0	0	100	100	100	100	0
+_dbp	l186_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l186_2_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	l186_2	0	l186_2_ct0	l186_2_ps0	l186_2_bs0	l186_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l186_3_ct0	0	0	100	100	100	100	0
+_dbc	l186_3_ct1	0	0	0	0	100	100	100
+_dbp	l186_3_ps0	100	100	100	100	100	100	100
+_dbsv1	l186_3_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	l186_3_bs1	angle	25	iceleftright	100
+_dlr	l186_3	0	l186_3_ct0	l186_3_ps0	l186_3_bs0	l186_3_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l186_3	1	l186_3_ct1	l186_3_ps0	l186_3_bs1	l186_3_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	186	main	clearAll	3000	8000	17	13000	13	14975	16	29950	12	3	1	16	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l186_0,l186_1,l186_2,l186_0,l186_2,l186_2,l186_1,l186_0,l186_2,l186_1,l186_2,l186_3,l186_2,l186_0,l186_3
+_brec	186	canofballs

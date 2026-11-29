@@ -1,0 +1,18 @@
+_dbc	l789_0_ct0	0	0	0	100	100	100	0
+_dbp	l789_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l789_0_bs0	angle	65	plusonepowerup	35	square	100	squarehard	65	painting	100
+_dlr	l789_0	0	l789_0_ct0	l789_0_ps0	l789_0_bs0	l789_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l789_1_ct0	0	0	0	0	100	100	0
+_dbp	l789_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l789_1_bs0	angle	10	plusonepowerup	100
+_dlr	l789_1	0	l789_1_ct0	l789_1_ps0	l789_1_bs0	l789_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l789_2_ct0	0	0	50	75	100	70	0
+_dbp	l789_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l789_2_bs0	square	100	hermit	75	angle	100	squareveryhard	65
+_dbsv1	l789_2_sec0	bombsquare	15	bombhorizontal	30	bombvertical	70	knock	5	painting	100
+_dlr	l789_2	0	l789_2_ct0	l789_2_ps0	l789_2_bs0	l789_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	789	main	painting	4004	20020	11	60060	8	100100	11	200200	47	3	1	100	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l789_0,l789_1,l789_2,l789_0,l789_1,l789_0,l789_2,l789_2,l789_0,l789_1,l789_2
+_brec	789	canofballs,superpiffle

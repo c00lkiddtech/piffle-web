@@ -1,0 +1,31 @@
+_dbc	larieltestmap_161_0_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_161_0_ps0	0	0	0	100	100	100	100
+_dbsv1	larieltestmap_161_0_bs0	square	100
+_dlr	larieltestmap_161_0	0	larieltestmap_161_0_ct0	larieltestmap_161_0_ps0	larieltestmap_161_0_bs0	larieltestmap_161_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_161_1_ct0	0	0	100	100	100	100	0
+_dbc	larieltestmap_161_1_ct1	0	0	0	0	100	100	100
+_dbp	larieltestmap_161_1_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_161_1_bs0	angle	25	iceleftright	100	square	100	ballcrate	15
+_dbsv1	larieltestmap_161_1_bs1	angle	25	iceleftright	100
+_dlr	larieltestmap_161_1	0	larieltestmap_161_1_ct0	larieltestmap_161_1_ps0	larieltestmap_161_1_bs0	larieltestmap_161_1_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieltestmap_161_1	1	larieltestmap_161_1_ct1	larieltestmap_161_1_ps0	larieltestmap_161_1_bs1	larieltestmap_161_1_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_161_2_ct0	0	0	0	20	100	100	40
+_dbp	larieltestmap_161_2_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_161_2_bs0	square	100	squareveryhard	100	knock	100
+_dbsv1	larieltestmap_161_2_sec0	square	100	angle	100
+_dlr	larieltestmap_161_2	0	larieltestmap_161_2_ct0	larieltestmap_161_2_ps0	larieltestmap_161_2_bs0	larieltestmap_161_2_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_161_3_ct0	0	0	0	100	0	0	0
+_dbp	larieltestmap_161_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_161_3_bs0	square	100
+_dlr	larieltestmap_161_3	0	larieltestmap_161_3_ct0	larieltestmap_161_3_ps0	larieltestmap_161_3_bs0	larieltestmap_161_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_161_4_ct0	0	100	35	0	0	0	0
+_dbp	larieltestmap_161_4_ps0	75	60	70	30	0	0	0
+_dbsv1	larieltestmap_161_4_bs0	square	100	angle	25
+_dlr	larieltestmap_161_4	0	larieltestmap_161_4_ct0	larieltestmap_161_4_ps0	larieltestmap_161_4_bs0	larieltestmap_161_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	161	arieltestmap	clearAll	2689	13445	23	40335	8	67225	11	134450	9	4	1	16	16	0|0|0|0|0|none|0.2|0.2|0.5|0.5|5|7|?scatter?rotating?pinata?|6|8|10|21|?iceLeftRight?ooze?rotating?|	larieltestmap_161_0,larieltestmap_161_1,larieltestmap_161_2,larieltestmap_161_1,larieltestmap_161_2,larieltestmap_161_3,larieltestmap_161_1,larieltestmap_161_0,larieltestmap_161_2,larieltestmap_161_1,larieltestmap_161_2,larieltestmap_161_1,larieltestmap_161_4,larieltestmap_161_1,larieltestmap_161_2,larieltestmap_161_1
+_brec	arieltestmap_161	bouncevision

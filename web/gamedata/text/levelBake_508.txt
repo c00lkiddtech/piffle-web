@@ -1,0 +1,18 @@
+_dbc	l508_0_ct0	0	0	0	100	100	0	0
+_dbp	l508_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l508_0_bs0	square	100	angle	25	polymorph	100	hermit	100
+_dbsv1	l508_0_sec0	polymorph	100
+_dlr	l508_0	0	l508_0_ct0	l508_0_ps0	l508_0_bs0	l508_0_sec0	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l508_1_ct0	0	0	0	0	0	100	100
+_dbp	l508_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l508_1_bs0	bombhorizontal	100	bombvertical	100
+_dlr	l508_1	0	l508_1_ct0	l508_1_ps0	l508_1_bs0	l508_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l508_2_ct0	0	0	0	0	100	50	100
+_dbp	l508_2_ps0	100	100	100	100	100	100	100
+_dbsv1	l508_2_bs0	iceleftright	100	randomizer	100	plusonepowerup	100	icerolling	100	polymorph:none	100	polymorph	100
+_dbsv1	l508_2_sec0	randomizer	50	iceleftright	100	plusonepowerup	65
+_dlr	l508_2	0	l508_2_ct0	l508_2_ps0	l508_2_bs0	l508_2_sec0	0.10	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	508	main	clearAll	2444	12220	20	36660	8	61100	11	122200	10	3	1	18	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l508_0,l508_1,l508_0,l508_2,l508_0,l508_1,l508_0,l508_2,l508_1,l508_1,l508_0,l508_0,l508_2,l508_0,l508_1,l508_2,l508_1,l508_2,l508_0,l508_2

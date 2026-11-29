@@ -1,0 +1,27 @@
+_dsr	l134_0_sr0	none	none	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredsquaretwosides
+_dsr	l134_0_sr1	none	none	none	none	armouredsquareoneside:0	ooze	armouredsquareoneside:270
+_dsr	l134_0_sr2	none	none	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredsquareoneside:90
+_dlr	l134_0	0	X	X	X	X	0	l134_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_0	1	X	X	X	X	0	l134_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_0	2	X	X	X	X	0	l134_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l134_1_sr0	none	t:ball_gold	none	t:ball_gold	none	t:ball_gold	none
+_dlr	l134_1	0	X	X	X	X	0	l134_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l134_2_sr0	none	none	armouredsquareoneside:270	armouredsquareoneside:0	armouredangle:0	none	none
+_dsr	l134_2_sr1	none	none	armouredsquareoneside:90	ooze	armouredsquareoneside:180	none	none
+_dsr	l134_2_sr2	none	none	armouredsquareoneside:0	armouredsquareoneside:0	armouredsquareoneside:0	none	none
+_dlr	l134_2	0	X	X	X	X	0	l134_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_2	1	X	X	X	X	0	l134_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_2	2	X	X	X	X	0	l134_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l134_3_sr0	armouredsquareoneside:0	armouredsquareoneside:180	armouredsquareoneside:0	none	none	none	none
+_dsr	l134_3_sr1	armouredsquaretwosides	ooze	armouredsquareoneside:0	none	none	none	none
+_dsr	l134_3_sr2	armouredsquareoneside:90	armouredsquaretwosides	armouredsquareoneside:270	none	none	none	none
+_dlr	l134_3	0	X	X	X	X	0	l134_3_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_3	1	X	X	X	X	0	l134_3_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l134_3	2	X	X	X	X	0	l134_3_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	134	main	clearAll	1200	3750	18	5200	8	22800	11	45600	8	3	1	8	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l134_0,l134_1,l134_2,l134_3,l134_1,l134_2,l134_1,l134_0
+_hdlv	134
+_brec	134	bouncevision

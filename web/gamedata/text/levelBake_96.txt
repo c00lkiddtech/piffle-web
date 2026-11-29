@@ -1,0 +1,12 @@
+_dbc	l96_0_ct0	0	0	0	100	100	100	100
+_dbp	l96_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l96_0_bs0	iceleftright	100
+_dlr	l96_0	0	l96_0_ct0	l96_0_ps0	l96_0_bs0	l96_0_sec07	0.25	none	1.00	5	1.00	1.00	1.50	5.10
+
+_dbc	l96_1_ct0	0	0	100	100	30	75	65
+_dbp	l96_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l96_1_bs0	square	100	randomizer	100	plusonepowerup	100	squarehard	100	squareveryhard	100
+_dlr	l96_1	0	l96_1_ct0	l96_1_ps0	l96_1_bs0	l96_1_sec07	0.80	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	96	main	clearAll	5500	16000	18	21000	28	19200	35	38400	11	3	1	10	25	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l96_0,l96_0,l96_1,l96_0,l96_0,l96_1,l96_0,l96_0,l96_0,l96_0,l96_1,l96_0,l96_1,l96_0,l96_0,l96_0,l96_0,l96_1
+_brec	96	canofballs

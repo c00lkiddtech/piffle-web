@@ -1,0 +1,42 @@
+_dsr	larieleventmap1_97_0_sr0	t:ball_gold	randomizer	t:pineapple	t:ball_gold	plusonepowerup	randomizer	t:pineapple
+_dsr	larieleventmap1_97_0_sr1	t:pineapple	plusonepowerup	randomizer	t:pineapple	randomizer	t:ball_gold	t:pineapple
+_dsr	larieleventmap1_97_0_sr2	t:ball_gold	t:pineapple	t:pineapple	randomizer	plusonepowerup	t:pineapple	t:pineapple
+_dsr	larieleventmap1_97_0_sr3	t:pineapple	plusonepowerup	plusonepowerup	t:pineapple	plusonepowerup	t:ball_gold	t:pineapple
+_dlr	larieleventmap1_97_0	0	X	X	X	X	0	larieleventmap1_97_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_0	1	X	X	X	X	0	larieleventmap1_97_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_0	2	X	X	X	X	0	larieleventmap1_97_0_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_0	3	X	X	X	X	0	larieleventmap1_97_0_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_0	4	X	X	X	X	0	larieleventmap1_97_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_0	5	X	X	X	X	0	larieleventmap1_97_0_sr3	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_97_1_sr0	icerolling	none	none	rotating	none	none	iceleftright
+_dsr	larieleventmap1_97_1_sr1	none	icerolling	plusonepowerup	none	plusonepowerup	iceleftright	none
+_dsr	larieleventmap1_97_1_sr2	icerolling	rotating	icerolling	t:pineapple	iceleftright	rotating	icerolling
+_dsr	larieleventmap1_97_1_sr3	rotating	none	t:pineapple	rotating	t:pineapple	none	rotating
+_dsr	larieleventmap1_97_1_sr4	none	plusonepowerup	iceleftright	t:pineapple	icerolling	plusonepowerup	none
+_dsr	larieleventmap1_97_1_sr5	none	iceleftright	rotating	none	rotating	icerolling	none
+_dsr	larieleventmap1_97_1_sr6	iceleftright	none	none	rotating	none	none	icerolling
+_dlr	larieleventmap1_97_1	0	X	X	X	X	0	larieleventmap1_97_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	1	X	X	X	X	0	larieleventmap1_97_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	2	X	X	X	X	0	larieleventmap1_97_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	3	X	X	X	X	0	larieleventmap1_97_1_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	4	X	X	X	X	0	larieleventmap1_97_1_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	5	X	X	X	X	0	larieleventmap1_97_1_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_1	6	X	X	X	X	0	larieleventmap1_97_1_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieleventmap1_97_2_sr0	icerolling	t:pineapple	randomizer	icerolling	squareveryhard	t:ball_gold	icerolling
+_dsr	larieleventmap1_97_2_sr1	rotating	icerolling	t:pineapple	rotating	plusonepowerup	icerolling	rotating
+_dsr	larieleventmap1_97_2_sr2	plusonepowerup	squareveryhard	icerolling	t:pineapple	icerolling	plusonepowerup	t:pineapple
+_dsr	larieleventmap1_97_2_sr3	t:ball_gold	t:pineapple	t:pineapple	icerolling	randomizer	t:pineapple	t:pineapple
+_dsr	larieleventmap1_97_2_sr4	t:pineapple	plusonepowerup	icerolling	t:pineapple	icerolling	squareveryhard	t:pineapple
+_dsr	larieleventmap1_97_2_sr5	t:pineapple	icerolling	t:pineapple	rotating	randomizer	icerolling	t:pineapple
+_dsr	larieleventmap1_97_2_sr6	icerolling	plusonepowerup	squareveryhard	t:pineapple	plusonepowerup	t:ball_gold	icerolling
+_dlr	larieleventmap1_97_2	0	X	X	X	X	0	larieleventmap1_97_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	1	X	X	X	X	0	larieleventmap1_97_2_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	2	X	X	X	X	0	larieleventmap1_97_2_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	3	X	X	X	X	0	larieleventmap1_97_2_sr3	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	4	X	X	X	X	0	larieleventmap1_97_2_sr4	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	5	X	X	X	X	0	larieleventmap1_97_2_sr5	1.00	5	1.00	1.00	1.50	2.00
+_dlr	larieleventmap1_97_2	6	X	X	X	X	0	larieleventmap1_97_2_sr6	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	97	arieleventmap1	pineapples	5000	12000	20	26000	8	63575	11	127150	7	4	1	16	32	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieleventmap1_97_0,larieleventmap1_97_1,larieleventmap1_97_2

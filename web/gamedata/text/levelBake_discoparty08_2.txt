@@ -1,0 +1,26 @@
+_dbc	ldiscoparty08_2_0_ct0	0	0	0	0	100	100	100
+_dbp	ldiscoparty08_2_0_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_2_0_bs0	scatter	100
+_dlr	ldiscoparty08_2_0	0	ldiscoparty08_2_0_ct0	ldiscoparty08_2_0_ps0	ldiscoparty08_2_0_bs0	ldiscoparty08_2_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_2_1_ct0	0	0	0	100	100	100	100
+_dbp	ldiscoparty08_2_1_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_2_1_bs0	square	80	angle	25	bombsquare	70	iceleftright	80	pinata	100
+_dlr	ldiscoparty08_2_1	0	ldiscoparty08_2_1_ct0	ldiscoparty08_2_1_ps0	ldiscoparty08_2_1_bs0	ldiscoparty08_2_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_2_2_ct0	0	0	100	100	0	0	0
+_dbp	ldiscoparty08_2_2_ps0	0	100	100	100	100	100	0
+_dbsv1	ldiscoparty08_2_2_bs0	square	100	angle	25	armouredsquareoneside	100	armouredangle	100
+_dlr	ldiscoparty08_2_2	0	ldiscoparty08_2_2_ct0	ldiscoparty08_2_2_ps0	ldiscoparty08_2_2_bs0	ldiscoparty08_2_2_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_2_3_ct0	0	0	0	70	100	100	0
+_dbp	ldiscoparty08_2_3_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_2_3_bs0	square	100	angle	25	bombsquare	100	scatter	100	pinata	100	goldballcrate	25
+_dlr	ldiscoparty08_2_3	0	ldiscoparty08_2_3_ct0	ldiscoparty08_2_3_ps0	ldiscoparty08_2_3_bs0	ldiscoparty08_2_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	ldiscoparty08_2_4_ct0	0	0	0	0	100	100	0
+_dbp	ldiscoparty08_2_4_ps0	100	100	100	100	100	100	100
+_dbsv1	ldiscoparty08_2_4_bs0	angle	10	plusonepowerup	100
+_dlr	ldiscoparty08_2_4	0	ldiscoparty08_2_4_ct0	ldiscoparty08_2_4_ps0	ldiscoparty08_2_4_bs0	ldiscoparty08_2_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	2	discoparty08	pinatas	913	4565	17	13695	35	22825	43	45650	6	3	1	4	30	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	ldiscoparty08_2_0,ldiscoparty08_2_0,ldiscoparty08_2_1,ldiscoparty08_2_2,ldiscoparty08_2_0,ldiscoparty08_2_1,ldiscoparty08_2_3,ldiscoparty08_2_4,ldiscoparty08_2_2,ldiscoparty08_2_0,ldiscoparty08_2_3,ldiscoparty08_2_3,ldiscoparty08_2_3,ldiscoparty08_2_0,ldiscoparty08_2_0,ldiscoparty08_2_3,ldiscoparty08_2_3

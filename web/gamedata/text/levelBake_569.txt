@@ -1,0 +1,12 @@
+_dbc	l569_0_ct0	0	0	0	80	85	70	0
+_dbp	l569_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l569_0_bs0	angle	80	plusonepowerup	65	shelled	95	squareveryhard	100
+_dlr	l569_0	0	l569_0_ct0	l569_0_ps0	l569_0_bs0	l569_0_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	l569_1_ct0	0	0	60	100	100	70	0
+_dbp	l569_1_ps0	100	100	100	100	100	100	100
+_dbsv1	l569_1_bs0	square	100	angle	50	squareveryhard	70	ooze	55	shelled	75	sinkhole	70
+_dlr	l569_1	0	l569_1_ct0	l569_1_ps0	l569_1_bs0	l569_1_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	569	main	clearAll	1316	6580	12	19740	8	32900	11	65800	9	3	1	21	10	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l569_0,l569_1,l569_0,l569_0,l569_1,l569_0,l569_0,l569_1,l569_0,l569_0,l569_1,l569_0
+_brec	569	superpiffle

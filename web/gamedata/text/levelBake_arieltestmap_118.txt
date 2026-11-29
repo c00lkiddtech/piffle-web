@@ -1,0 +1,22 @@
+_dbc	larieltestmap_118_0_ct0	0	0	0	100	100	100	0
+_dbp	larieltestmap_118_0_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_118_0_bs0	square	100	randomizer	100	plusonepowerup	100
+_dlr	larieltestmap_118_0	0	larieltestmap_118_0_ct0	larieltestmap_118_0_ps0	larieltestmap_118_0_bs0	larieltestmap_118_0_sec07	0.30	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_118_1_sr0	none	iceleftright	none	none	none	none	none
+_dlr	larieltestmap_118_1	0	X	X	X	X	0	larieltestmap_118_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	larieltestmap_118_2_sr0	none	none	iceleftright	squarehard	iceleftright	none	none
+_dlr	larieltestmap_118_2	0	X	X	X	X	0	larieltestmap_118_2_sr0	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_118_3_ct0	0	0	100	100	100	100	0
+_dbp	larieltestmap_118_3_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_118_3_bs0	square	100	iceleftright	100	randomizer	100
+_dlr	larieltestmap_118_3	0	larieltestmap_118_3_ct0	larieltestmap_118_3_ps0	larieltestmap_118_3_bs0	larieltestmap_118_3_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dbc	larieltestmap_118_4_ct0	0	0	100	100	45	0	0
+_dbp	larieltestmap_118_4_ps0	100	100	100	100	100	100	100
+_dbsv1	larieltestmap_118_4_bs0	square	60	iceleftright	100
+_dlr	larieltestmap_118_4	0	larieltestmap_118_4_ct0	larieltestmap_118_4_ps0	larieltestmap_118_4_bs0	larieltestmap_118_4_sec07	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	118	arieltestmap	pineapples	391	1955	13	5865	13	9775	16	19550	9	3	1	10	16	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	larieltestmap_118_0,larieltestmap_118_1,larieltestmap_118_2,larieltestmap_118_0,larieltestmap_118_0,larieltestmap_118_3,larieltestmap_118_0,larieltestmap_118_4,larieltestmap_118_0,larieltestmap_118_4,larieltestmap_118_1,larieltestmap_118_0,larieltestmap_118_4

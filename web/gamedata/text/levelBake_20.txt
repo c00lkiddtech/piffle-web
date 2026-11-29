@@ -1,0 +1,28 @@
+_dbc	l20_0_ct0	0	0	0	100	100	100	100
+_dbc	l20_0_ct1	0	0	0	100	100	100	0
+_dbp	l20_0_ps0	100	100	100	100	100	100	100
+_dbsv1	l20_0_bs0	square	100	angle	25	bombsquare	100	iceleftright	100	plusonepowerup	100	ballcrate	100
+_dsr	l20_0_sr0	none	none	none	pinata	none	none	none
+_dlr	l20_0	0	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	1	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	2	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	3	l20_0_ct0	l20_0_ps0	l20_0_bs0	l20_0_sec06	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	4	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	5	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	6	X	X	X	X	0	l20_0_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_0	7	l20_0_ct1	l20_0_ps0	l20_0_bs0	l20_0_sec10	0.00	none	1.00	5	1.00	1.00	1.50	2.00
+
+_dsr	l20_1_sr0	none	plusonepowerup	none	none	none	none	none
+_dsr	l20_1_sr1	pinata	t:ball_standard	none	t:ball_standard	none	none	none
+_dsr	l20_1_sr2	none	plusonepowerup	bombsquare	square	angle:0	none	none
+_dlr	l20_1	0	X	X	X	X	0	l20_1_sr0	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	1	X	X	X	X	0	l20_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	2	X	X	X	X	0	l20_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	3	X	X	X	X	0	l20_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	4	X	X	X	X	0	l20_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	5	X	X	X	X	0	l20_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	6	X	X	X	X	0	l20_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	7	X	X	X	X	0	l20_1_sr1	1.00	5	1.00	1.00	1.50	2.00
+_dlr	l20_1	8	X	X	X	X	0	l20_1_sr2	1.00	5	1.00	1.00	1.50	2.00
+
+_dlv3	20	main	clearAll	400	800	14	1200	17	15425	21	30850	7	3	1	4	9	0|0|10|0|0|none|0.2|0.2|0.5|0.5|2|4|?|1|3|5|10|?|	l20_0,l20_1
