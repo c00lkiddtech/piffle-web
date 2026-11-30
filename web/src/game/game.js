@@ -124,6 +124,7 @@ export class PiffleGame {
           if (Math.abs(hit.nx) > Math.abs(hit.ny)) ball.vx *= -1;
           else ball.vy *= -1;
           ball.bounces++;
+          window.__piffleOnChirp?.();
           if (!isUnbreakable(block.type)) this._hitBlock(r, c, ball);
         }
       }
@@ -136,10 +137,12 @@ export class PiffleGame {
     if (isBallPickup(block.type)) {
       this._pendingBalls++;
       this.grid[row][col] = null;
+      window.__piffleOnBonus?.();
       return;
     }
     block.hp--;
     this.score++;
+    window.__piffleOnHit?.();
     if (block.hp <= 0) {
       this.grid[row][col] = null;
       if (isBombSquare(block.type))  this._bomb3x3(row, col);
@@ -198,14 +201,20 @@ export class PiffleGame {
   draw(imgs) {
     const { renderer: R, _layout: L } = this;
 
-    const bg = imgs.get('bg');
-    if (bg) R.drawImage(bg, 0, 0, L.W, L.H);
-    else R.clear('#1a1a2e');
+    // Draw background using risingPaintGradient.png (32x1 strip) stretched to full canvas
+    const gradImg = imgs.get('gradient');
+    if (gradImg) {
+      // Stretch the 32x1 gradient horizontally across full canvas
+      R.ctx.save();
+      R.ctx.drawImage(gradImg, 0, 0, L.W, L.H);
+      R.ctx.restore();
+    }
 
-    const blockImg = imgs.get('block');
-    const ballPickupImg = imgs.get('ball');
-    const bombImg = imgs.get('bomb');
+    const blockImg  = imgs.get('block');  // RoundedSquare.png
+    const catImg    = imgs.get('ball');   // BowlingBall.png — the cat ball
+    const bombImg   = imgs.get('bomb');   // ThickCross.png
 
+    // Draw grid blocks
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
         const block = this.grid[r]?.[c];
@@ -216,8 +225,10 @@ export class PiffleGame {
         const size = Math.min(bw, bh) - 4;
 
         if (isBallPickup(block.type)) {
-          if (ballPickupImg) R.drawImageCentered(ballPickupImg, cx, cy, size * 0.7, size * 0.7);
+          // Ball pickup — show cat ball sprite
+          if (catImg) R.drawImageCentered(catImg, cx, cy, size * 0.75, size * 0.75);
         } else if (isBomb(block.type)) {
+          // Bomb block — cross icon + HP
           if (bombImg) R.drawImageCentered(bombImg, cx, cy - size * 0.1, size * 0.8, size * 0.8);
           R.drawText(String(block.hp), cx, cy + size * 0.38, {
             font: `bold ${Math.round(size * 0.28)}px sans-serif`,
@@ -225,10 +236,12 @@ export class PiffleGame {
             align: 'center', baseline: 'middle'
           });
         } else {
+          // Normal block — colored fill + RoundedSquare overlay + HP
           if (blockImg) {
             R.ctx.save();
-            R.ctx.fillStyle = blockColor(block.type, block.color);
-            if (R.ctx.roundRect) R.ctx.roundRect(bx+1, by+1, bw, bh, 8);
+            const color = blockColor(block.type, block.color);
+            R.ctx.fillStyle = color;
+            if (R.ctx.roundRect) R.ctx.roundRect(bx+1, by+1, bw, bh, 10);
             else R.ctx.rect(bx+1, by+1, bw, bh);
             R.ctx.fill();
             R.ctx.globalCompositeOperation = 'multiply';
@@ -244,27 +257,29 @@ export class PiffleGame {
       }
     }
 
+    // Aim guide
     if (this.state === STATE.AIMING) {
       const walls = { left: 0, right: L.W, top: L.gridTop };
       const pts = predictPath(this.originX, this.originY, this.aimAngle, walls, L.gridTop, L.launchY, 80);
       R.ctx.save();
       R.ctx.setLineDash([6, 8]);
-      R.ctx.strokeStyle = 'rgba(255,255,255,0.45)';
-      R.ctx.lineWidth = 2;
+      R.ctx.strokeStyle = 'rgba(255,255,255,0.55)';
+      R.ctx.lineWidth = 2.5;
       R.ctx.beginPath();
       pts.forEach(([x, y], i) => i === 0 ? R.ctx.moveTo(x, y) : R.ctx.lineTo(x, y));
       R.ctx.stroke();
       R.ctx.restore();
     }
 
-    const ballImg = imgs.get('ball');
+    // Flying cat balls
     for (const b of this.balls) {
       if (!b.alive) continue;
-      if (ballImg) R.drawImageCentered(ballImg, b.x, b.y, BALL_R * 2, BALL_R * 2);
+      if (catImg) R.drawImageCentered(catImg, b.x, b.y, BALL_R * 2.2, BALL_R * 2.2);
     }
 
+    // Cat at launch origin
     if (this.state === STATE.AIMING) {
-      if (ballImg) R.drawImageCentered(ballImg, this.originX, this.originY, BALL_R * 2, BALL_R * 2);
+      if (catImg) R.drawImageCentered(catImg, this.originX, this.originY, BALL_R * 2.2, BALL_R * 2.2);
     }
 
     this._drawHUD();
@@ -272,6 +287,7 @@ export class PiffleGame {
 
   _drawHUD() {
     const { renderer: R, _layout: L } = this;
+
     R.drawText(`Score: ${this.score}`, 10, 28, {
       font: 'bold 20px sans-serif', fill: '#fff', stroke: '#0006', strokeWidth: 4
     });
@@ -307,5 +323,11 @@ export class PiffleGame {
         align: 'center', baseline: 'middle'
       });
     }
+
+    // Port credit — bottom left during gameplay only
+    R.drawText('Port by c00lkiddtech', 6, L.H - 6, {
+      font: '11px sans-serif', fill: 'rgba(255,255,255,0.4)',
+      stroke: 'rgba(0,0,0,0.3)', strokeWidth: 2
+    });
   }
 }
